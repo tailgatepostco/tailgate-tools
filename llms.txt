@@ -1,0 +1,21 @@
+# Tailgate Post Co. Free Tools
+
+> Free calculators and plain-English guides for local trades, home-service businesses, short-term rental hosts, small landlords, and handmade sellers. No email wall. Content is AI-assisted and disclosed on each page; calculators use the reader's own inputs and make no income promises.
+
+## Calculators
+- [Free calculators](https://tailgatepostco.github.io/tailgate-tools/): nine calculators covering estimate follow-up, maintenance-plan pricing, STR fee repricing, handmade pricing, missed calls, rental vacancy, past-customer win-back, social post time, and review pace.
+
+## Guides
+- [Guides hub](https://tailgatepostco.github.io/tailgate-tools/guides.html): all guides in one place.
+- [Estimate Follow-Up Guide for Local Trades](https://tailgatepostco.github.io/tailgate-tools/estimate-follow-up-guide.html): A respectful Day 0/2/5/10-14 follow-up cadence with copy-ready scripts.
+- [Maintenance Plan Pricing Guide](https://tailgatepostco.github.io/tailgate-tools/maintenance-plan-pricing-guide.html): True cost per visit, break-even members, and what to include or exclude.
+- [Google Reviews Guide for Local Businesses](https://tailgatepostco.github.io/tailgate-tools/google-reviews-guide.html): Ask every customer, no gating or incentives, with ask and reply scripts.
+- [Trades Social Media Guide](https://tailgatepostco.github.io/tailgate-tools/trades-social-media-guide.html): A sustainable three-post-per-week rotation with photo and permission rules.
+- [Booked-Call Guide for Home Services](https://tailgatepostco.github.io/tailgate-tools/booked-call-guide.html): Call triage, plain fee language, and consent-safe missed-call text-back.
+- [Past-Customer Win-Back Guide](https://tailgatepostco.github.io/tailgate-tools/win-back-guide.html): List cleaning, suppression, segmentation, and a three-touch wave with a stop promise.
+- [STR Host Fee Repricing Guide](https://tailgatepostco.github.io/tailgate-tools/str-host-guide.html): Verify your fee, use one multiplier, and apply it in one layer only.
+- [Small Landlord Turnover Guide](https://tailgatepostco.github.io/tailgate-tools/landlord-turnover-guide.html): Vacancy-cost math, turnover sequence, ledger categories, and tenant messages.
+- [Handmade Pricing Guide](https://tailgatepostco.github.io/tailgate-tools/handmade-pricing-guide.html): Fee stack, margin versus markup, and a keep/raise/retire product audit.
+
+## Store
+- [Tailgate Post Co. store](https://tailgatepostco.gumroad.com): free samples and paid template kits. Free samples are linked from each guide.

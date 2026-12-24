@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Tailgate Post Co. Free Guides</title>
+    <link>https://tailgatepostco.github.io/tailgate-tools/guides.html</link>
+    <atom:link href="https://tailgatepostco.github.io/tailgate-tools/feed.xml" rel="self" type="application/rss+xml" />
+    <description>Free plain-English guides and calculators for local trades, hosts, landlords, and handmade sellers. AI-assisted and disclosed; no income promises.</description>
+    <language>en-us</language>
+    <item>
+      <title>Estimate Follow-Up Guide for Local Trades</title>
+      <link>https://tailgatepostco.github.io/tailgate-tools/estimate-follow-up-guide.html</link>
+      <guid isPermaLink="true">https://tailgatepostco.github.io/tailgate-tools/estimate-follow-up-guide.html</guid>
+      <description>A respectful Day 0/2/5/10-14 follow-up cadence with copy-ready scripts. AI-assisted; no income promises.</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Maintenance Plan Pricing Guide</title>
+      <link>https://tailgatepostco.github.io/tailgate-tools/maintenance-plan-pricing-guide.html</link>
+      <guid isPermaLink="true">https://tailgatepostco.github.io/tailgate-tools/maintenance-plan-pricing-guide.html</guid>
+      <description>True cost per visit, break-even members, and what to include or exclude. AI-assisted; no income promises.</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Google Reviews Guide for Local Businesses</title>
+      <link>https://tailgatepostco.github.io/tailgate-tools/google-reviews-guide.html</link>
+      <guid isPermaLink="true">https://tailgatepostco.github.io/tailgate-tools/google-reviews-guide.html</guid>
+      <description>Ask every customer, no gating or incentives, with ask and reply scripts. AI-assisted; no income promises.</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Trades Social Media Guide</title>
+      <link>https://tailgatepostco.github.io/tailgate-tools/trades-social-media-guide.html</link>
+      <guid isPermaLink="true">https://tailgatepostco.github.io/tailgate-tools/trades-social-media-guide.html</guid>
+      <description>A sustainable three-post-per-week rotation with photo and permission rules. AI-assisted; no income promises.</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Booked-Call Guide for Home Services</title>
+      <link>https://tailgatepostco.github.io/tailgate-tools/booked-call-guide.html</link>
+      <guid isPermaLink="true">https://tailgatepostco.github.io/tailgate-tools/booked-call-guide.html</guid>
+      <description>Call triage, plain fee language, and consent-safe missed-call text-back. AI-assisted; no income promises.</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Past-Customer Win-Back Guide</title>
+      <link>https://tailgatepostco.github.io/tailgate-tools/win-back-guide.html</link>
+      <guid isPermaLink="true">https://tailgatepostco.github.io/tailgate-tools/win-back-guide.html</guid>
+      <description>List cleaning, suppression, segmentation, and a three-touch wave with a stop promise. AI-assisted; no income promises.</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>STR Host Fee Repricing Guide</title>
+      <link>https://tailgatepostco.github.io/tailgate-tools/str-host-guide.html</link>
+      <guid isPermaLink="true">https://tailgatepostco.github.io/tailgate-tools/str-host-guide.html</guid>
+      <description>Verify your fee, use one multiplier, and apply it in one layer only. AI-assisted; no income promises.</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Small Landlord Turnover Guide</title>
+      <link>https://tailgatepostco.github.io/tailgate-tools/landlord-turnover-guide.html</link>
+      <guid isPermaLink="true">https://tailgatepostco.github.io/tailgate-tools/landlord-turnover-guide.html</guid>
+      <description>Vacancy-cost math, turnover sequence, ledger categories, and tenant messages. AI-assisted; no income promises.</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Handmade Pricing Guide</title>
+      <link>https://tailgatepostco.github.io/tailgate-tools/handmade-pricing-guide.html</link>
+      <guid isPermaLink="true">https://tailgatepostco.github.io/tailgate-tools/handmade-pricing-guide.html</guid>
+      <description>Fee stack, margin versus markup, and a keep/raise/retire product audit. AI-assisted; no income promises.</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+  </channel>
+</rss>
