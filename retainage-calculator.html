@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Retainage Calculator: Progress Billing Net Due | Tailgate Post Co.</title>
+<meta name="description" content="Free retainage calculator for contractors: contract value, progress billing, and retainage rate in — amount withheld, net due this period, cumulative held, and share of profit tied up out. No signup, nothing stored.">
+<meta property="og:title" content="Retainage Calculator: What Is Actually Due This Period">
+<meta property="og:description" content="10% retainage on a 15%-margin job ties up two-thirds of the profit. See your net due, free, no signup.">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://tailgatepostco.github.io/tailgate-tools/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{--navy:#18202C;--orange:#D97720;--ink:#1c2430;--muted:#5a6572;--bg:#f7f5f1;--card:#fff;--line:#e3ded4}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
+header{background:var(--navy);color:#fff;padding:2.2rem 1.25rem}header .wrap,main .wrap{max-width:760px;margin:0 auto}
+header .brand{font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;color:#f0b27a;margin:0 0 .6rem}
+h1{font-size:2rem;line-height:1.2;margin:0 0 .8rem}header p{color:#cfd6df;margin:0}
+main{padding:2rem 1.25rem 3rem}h2{font-size:1.35rem;margin:2.2rem 0 .6rem;color:var(--navy)}h3{font-size:1.05rem;margin:1.4rem 0 .4rem}
+p,li{font-size:1.02rem}.muted{color:var(--muted)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1.1rem 1.25rem;margin:1rem 0}
+label{display:block;font-weight:600;margin:.9rem 0 .25rem}input{width:100%;padding:.65rem .75rem;border:1px solid var(--line);border-radius:8px;font-size:1rem}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.8rem;margin:1rem 0}
+.stat{background:#fbf7ef;border:1px solid var(--line);border-radius:10px;padding:.9rem}.stat b{display:block;font-size:1.45rem;color:var(--navy)}.stat span{font-size:.88rem;color:var(--muted)}
+table{width:100%;border-collapse:collapse;margin:1rem 0;background:var(--card)}th,td{border:1px solid var(--line);padding:.6rem .75rem;text-align:left;font-size:.98rem}th{background:var(--navy);color:#fff}
+a{color:#b35c12}.cta{display:inline-block;background:var(--orange);color:#fff;text-decoration:none;font-weight:600;padding:.75rem 1.2rem;border-radius:8px;margin:.4rem .5rem .4rem 0}
+.cta.secondary{background:var(--navy)}
+footer{border-top:1px solid var(--line);padding:1.5rem 1.25rem;color:var(--muted);font-size:.9rem}footer .wrap{max-width:760px;margin:0 auto}
+</style>
+<link rel="canonical" href="https://tailgatepostco.github.io/tailgate-tools/retainage-calculator.html">
+<meta property="og:url" content="https://tailgatepostco.github.io/tailgate-tools/retainage-calculator.html">
+<link rel="alternate" type="application/rss+xml" title="Tailgate Post Co. free tools" href="https://tailgatepostco.github.io/tailgate-tools/feed.xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is retainage?", "acceptedAnswer": {"@type": "Answer", "text": "Retainage is a percentage of each progress payment withheld until the job (or a defined milestone) is complete and accepted. On a $30,000 progress billing at 10% retainage, $3,000 is held and $27,000 is due this period."}}, {"@type": "Question", "name": "How much retainage will be held in total?", "acceptedAnswer": {"@type": "Answer", "text": "Multiply the contract value by the retainage rate. A $120,000 contract at 10% holds $12,000 in total by completion; at 5% it holds $6,000. Your contract controls the actual rate and release conditions."}}, {"@type": "Question", "name": "Why does retainage hurt cash flow so much?", "acceptedAnswer": {"@type": "Answer", "text": "Because it is often most of the profit. On a $120,000 job at a 15% margin, expected profit is $18,000 and 10% retainage is $12,000 \u2014 two-thirds of the profit tied up until release, while labor and material bills are due now."}}, {"@type": "Question", "name": "When is retainage released?", "acceptedAnswer": {"@type": "Answer", "text": "Whenever your contract says \u2014 commonly at substantial completion, final acceptance, or after lien waivers and closeout documents. Rules vary by contract, owner, and jurisdiction; this page is general information, not legal advice. Track the release trigger in writing from day one."}}]}</script>
+</head><body>
+<header><div class="wrap"><p class="brand">Tailgate Post Co. — Free Calculators</p>
+<h1>Retainage calculator: what is actually due this period</h1>
+<p>Retainage withholds a slice of every progress payment until the job is accepted. On a thin-margin job that slice can be most of your profit. This calculator shows the net due now, the total held, and how much of your expected profit is tied up.</p></div></header>
+<main><div class="wrap">
+<div class="card">
+<label for="contract">Total contract value ($)</label><input id="contract" type="number" min="0" step="1000" value="120000">
+<label for="before">Billed in prior periods ($)</label><input id="before" type="number" min="0" step="1000" value="45000">
+<label for="this">Billed this period ($)</label><input id="this" type="number" min="0" step="1000" value="30000">
+<label for="rate">Retainage rate in your contract (%)</label><input id="rate" type="number" min="0" max="50" step="0.5" value="10">
+<label for="margin">Expected job margin (%) — to size profit tied up</label><input id="margin" type="number" min="0" max="90" step="1" value="15">
+<div class="stats">
+<div class="stat"><b id="held">—</b><span>withheld this period</span></div>
+<div class="stat"><b id="net">—</b><span>net due this period</span></div>
+<div class="stat"><b id="cum">—</b><span>cumulative retainage held</span></div>
+<div class="stat"><b id="remain">—</b><span>contract left to bill</span></div>
+<div class="stat"><b id="total">—</b><span>total held at completion</span></div>
+<div class="stat"><b id="share">—</b><span>of expected profit tied up</span></div>
+</div>
+<p class="muted">Arithmetic from your contract terms, not legal advice. Rates, caps, and release triggers vary by contract, owner, and jurisdiction — the signed contract controls.</p>
+</div>
+<h2>The worked example (the defaults above)</h2>
+<p>A $120,000 contract, $45,000 billed in prior periods, $30,000 billed this period, 10% retainage, 15% expected margin. This period: $3,000 withheld, <strong>$27,000 net due</strong>. Cumulative billed is $75,000, so cumulative retainage held is $7,500, with $45,000 of contract left to bill. At completion the total held reaches $12,000 — against $18,000 of expected profit, that is <strong>66.7% of the profit tied up</strong> until release.</p>
+<h2>Rate sensitivity on the same contract</h2>
+<table><tr><th>Retainage rate</th><th>Withheld on $30,000 billing</th><th>Net due</th><th>Total held on $120,000</th></tr>
+<tr><td>5%</td><td>$1,500</td><td>$28,500</td><td>$6,000</td></tr>
+<tr><td>10%</td><td>$3,000</td><td>$27,000</td><td>$12,000</td></tr></table>
+<p>Halving the rate halves the cash trapped. If a contract lets you negotiate the rate, a step-down after a milestone, or release of retainage on completed portions, that clause is worth real money — price it before you sign, not after.</p>
+<h2>Rules that keep retainage from eating the job</h2>
+<ul>
+<li><strong>Track cumulative held separately.</strong> It is a receivable, not revenue you have collected. Mixing it into "billed" overstates your cash position.</li>
+<li><strong>Write the release trigger down.</strong> Substantial completion, final acceptance, lien waivers, closeout docs — whatever the contract says, calendar it and chase the paperwork early.</li>
+<li><strong>Bill on schedule.</strong> A late progress billing delays both the net due and the retainage clock. Factual, dated reminders beat end-of-job arguments.</li>
+<li><strong>Check stored-material and change-order terms.</strong> Some contracts withhold differently on stored materials or approved changes; bill each line the way the contract treats it.</li>
+<li><strong>Never invent terms after the fact.</strong> If the contract is silent or unclear, get the answer in writing before the next billing.</li>
+</ul>
+<h2>Chase the net due, factually</h2>
+<p>Once the net due is billed, the free <a href="invoice-reminder-generator.html">invoice reminder generator</a> writes the polite due-date and overdue notes — amounts and dates only, no invented fees. Checking whether the job itself is profitable? Try the <a href="job-profit-margin-calculator.html">job profit margin calculator</a>.</p>
+<h2>Frequently asked questions</h2>
+<h3>What is retainage?</h3><p>Retainage is a percentage of each progress payment withheld until the job (or a defined milestone) is complete and accepted. On a $30,000 progress billing at 10% retainage, $3,000 is held and $27,000 is due this period.</p><h3>How much retainage will be held in total?</h3><p>Multiply the contract value by the retainage rate. A $120,000 contract at 10% holds $12,000 in total by completion; at 5% it holds $6,000. Your contract controls the actual rate and release conditions.</p><h3>Why does retainage hurt cash flow so much?</h3><p>Because it is often most of the profit. On a $120,000 job at a 15% margin, expected profit is $18,000 and 10% retainage is $12,000 — two-thirds of the profit tied up until release, while labor and material bills are due now.</p><h3>When is retainage released?</h3><p>Whenever your contract says — commonly at substantial completion, final acceptance, or after lien waivers and closeout documents. Rules vary by contract, owner, and jurisdiction; this page is general information, not legal advice. Track the release trigger in writing from day one.</p>
+<h2>Related free tools</h2>
+<p><a href="material-markup-calculator.html">Material markup calculator</a> · <a href="contractor-break-even-calculator.html">Contractor break-even calculator</a> · <a href="guides.html">All free guides</a> · <a href="./">All free calculators</a></p>
+</div></main>
+<footer><div class="wrap"><p>Tailgate Post Co. — practical templates and free tools for trades, hosts, landlords and makers. This page was prepared with AI assistance and reviewed for accuracy; it is general information, not legal or financial advice. Your contract controls retainage.</p></div></footer>
+<script>
+const $=id=>document.getElementById(id);
+const money=n=>'$'+n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
+function calc(){
+ const contract=Math.max(0,+$('contract').value||0),before=Math.max(0,+$('before').value||0),amt=Math.max(0,+$('this').value||0);
+ const rate=Math.min(50,Math.max(0,+$('rate').value||0))/100,margin=Math.min(90,Math.max(0,+$('margin').value||0))/100;
+ const held=amt*rate,total=contract*rate,profit=contract*margin;
+ $('held').textContent=money(held);$('net').textContent=money(amt-held);
+ $('cum').textContent=money((before+amt)*rate);$('remain').textContent=money(Math.max(0,contract-before-amt));
+ $('total').textContent=money(total);$('share').textContent=profit>0?(total/profit*100).toFixed(1)+'%':'—';
+}
+document.querySelectorAll('input').forEach(i=>i.addEventListener('input',calc));calc();
+</script>
+</body></html>
