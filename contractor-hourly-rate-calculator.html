@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contractor Hourly Rate Calculator: What to Charge Per Hour | Tailgate Post Co.</title>
+<meta name="description" content="Free contractor hourly rate calculator: desired pay plus real overhead, divided by the hours you can actually bill, grossed up for profit margin. No signup, nothing stored.">
+<meta property="og:title" content="Contractor Hourly Rate Calculator">
+<meta property="og:description" content="Desired pay + overhead, divided by billable hours — not hours worked. Free, no signup.">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://tailgatepostco.github.io/tailgate-tools/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{--navy:#18202C;--orange:#D97720;--ink:#1c2430;--muted:#5a6572;--bg:#f7f5f1;--card:#fff;--line:#e3ded4}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
+header{background:var(--navy);color:#fff;padding:2.2rem 1.25rem}header .wrap,main .wrap{max-width:760px;margin:0 auto}
+header .brand{font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;color:#f0b27a;margin:0 0 .6rem}
+h1{font-size:2rem;line-height:1.2;margin:0 0 .8rem}header p{color:#cfd6df;margin:0}
+main{padding:2rem 1.25rem 3rem}h2{font-size:1.35rem;margin:2.2rem 0 .6rem;color:var(--navy)}h3{font-size:1.05rem;margin:1.4rem 0 .4rem}
+p,li{font-size:1.02rem}.muted{color:var(--muted)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1.1rem 1.25rem;margin:1rem 0}
+label{display:block;font-weight:600;margin:.9rem 0 .25rem}input{width:100%;padding:.65rem .75rem;border:1px solid var(--line);border-radius:8px;font-size:1rem}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.8rem;margin:1rem 0}
+.stat{background:#fbf7ef;border:1px solid var(--line);border-radius:10px;padding:.9rem}.stat b{display:block;font-size:1.45rem;color:var(--navy)}.stat span{font-size:.88rem;color:var(--muted)}
+table{width:100%;border-collapse:collapse;margin:1rem 0;background:var(--card)}th,td{border:1px solid var(--line);padding:.6rem .75rem;text-align:left;font-size:.98rem}th{background:var(--navy);color:#fff}
+a{color:#b35c12}.cta{display:inline-block;background:var(--orange);color:#fff;text-decoration:none;font-weight:600;padding:.75rem 1.2rem;border-radius:8px;margin:.4rem .5rem .4rem 0}
+.cta.secondary{background:var(--navy)}
+footer{border-top:1px solid var(--line);padding:1.5rem 1.25rem;color:var(--muted);font-size:.9rem}footer .wrap{max-width:760px;margin:0 auto}
+</style>
+<link rel="canonical" href="https://tailgatepostco.github.io/tailgate-tools/contractor-hourly-rate-calculator.html">
+<meta property="og:url" content="https://tailgatepostco.github.io/tailgate-tools/contractor-hourly-rate-calculator.html">
+<link rel="alternate" type="application/rss+xml" title="Tailgate Post Co. free tools" href="https://tailgatepostco.github.io/tailgate-tools/feed.xml">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I calculate my hourly rate as a contractor?","acceptedAnswer":{"@type":"Answer","text":"Add the annual pay you want to your annual business overhead, divide by the hours you can realistically bill in a year, then divide by one minus your target profit margin. Billable hours, not total hours worked, is the number that matters."}},{"@type":"Question","name":"What counts as overhead?","acceptedAnswer":{"@type":"Answer","text":"Costs that exist whether or not you are on a job: vehicle, insurance, tools and consumables, phone and software, licenses, marketing, accounting, and an allowance for taxes and benefits if your desired pay figure does not already include them."}},{"@type":"Question","name":"Why is my required rate higher than I expected?","acceptedAnswer":{"@type":"Answer","text":"Usually because billable hours are far fewer than hours worked. Estimating, travel, callbacks, admin, and slow weeks are real time that no invoice pays for directly, so each billable hour has to carry them."}},{"@type":"Question","name":"Should I quote the hourly rate to customers?","acceptedAnswer":{"@type":"Answer","text":"Many trades quote a flat job price built from this rate internally. The rate is your costing tool; the customer sees the total for the defined scope, plus how changes are priced."}}]}</script>
+</head>
+<body>
+<header><div class="wrap"><p class="brand">Tailgate Post Co. — Free Calculators</p>
+<h1>Contractor hourly rate calculator: what to charge per hour</h1>
+<p>Most underpricing is one mistake: dividing by the hours you work instead of the hours you can bill. This calculator uses billable hours, real overhead, and a profit margin — your inputs, instant math, nothing stored or sent.</p></div></header>
+<main><div class="wrap">
+<div class="card">
+<label for="pay">Desired annual pay ($)</label>
+<input id="pay" type="number" min="0" step="1000" value="70000">
+<label for="overhead">Annual business overhead ($)</label>
+<input id="overhead" type="number" min="0" step="1000" value="30000">
+<label for="hours">Billable hours per week</label>
+<input id="hours" type="number" min="0" max="80" step="1" value="30">
+<label for="weeks">Working weeks per year</label>
+<input id="weeks" type="number" min="0" max="52" step="1" value="48">
+<label for="margin">Target profit margin (%)</label>
+<input id="margin" type="number" min="0" max="90" step="1" value="20">
+<div class="stats">
+<div class="stat"><b id="rate">—</b><span>hourly rate to charge</span></div>
+<div class="stat"><b id="breakeven">—</b><span>break-even rate (no profit)</span></div>
+<div class="stat"><b id="billable">—</b><span>billable hours per year</span></div>
+<div class="stat"><b id="weekly">—</b><span>revenue needed per working week</span></div>
+</div>
+<p class="muted" id="note">Estimate from your inputs, not a promise. Materials, permits, subcontractors, and sales tax are normally priced on top of labor.</p>
+</div>
+<h2>The formula, in plain terms</h2>
+<p><strong>(Desired pay + annual overhead) ÷ billable hours per year ÷ (1 − profit margin)</strong></p>
+<p>With the defaults above: ($70,000 + $30,000) ÷ (30 × 48 = 1,440 hours) = $69.44 break-even, and $69.44 ÷ 0.80 = <strong>$86.81 per hour</strong> at a 20% margin. Change any input and the result updates.</p>
+<h2>What to count — and what people forget</h2>
+<table><tr><th>Input</th><th>Include</th><th>Common miss</th></tr>
+<tr><td>Desired pay</td><td>The salary you would pay yourself for doing the work</td><td>Treating whatever is left over as "pay"</td></tr>
+<tr><td>Overhead</td><td>Vehicle, insurance, tools, phone, software, licenses, marketing, accounting</td><td>Taxes and benefits, if not in your pay figure</td></tr>
+<tr><td>Billable hours</td><td>Hours a customer actually pays for</td><td>Counting estimating, travel, and admin as billable</td></tr>
+<tr><td>Margin</td><td>Profit the business keeps after pay and overhead</td><td>Confusing margin with markup (see below)</td></tr></table>
+<p><strong>Margin vs. markup:</strong> a 20% margin means profit is 20% of the price, so you divide by 0.80. Adding 20% on top (markup) gives a lower rate and a 16.7% margin. This calculator uses margin.</p>
+<h2>Using the rate without scaring customers</h2>
+<ul>
+<li><strong>Quote the job, cost it with the rate.</strong> Estimate hours honestly, multiply, add materials and a contingency you can defend.</li>
+<li><strong>Track actual hours for a month.</strong> If jobs consistently run long, the fix is estimating, not quietly eating the difference.</li>
+<li><strong>Revisit when overhead changes.</strong> A new truck payment or insurance renewal changes the rate whether you update it or not.</li>
+<li><strong>Slow weeks are already in the math</strong> if your weeks-per-year and billable-hours inputs are honest. Discounting below break-even to fill a gap is a decision, not an accident — make it on purpose.</li>
+</ul>
+<h2>Price the rest of the job</h2>
+<p>Once the rate is right, the money leaks are usually follow-up and unanswered calls. Run the <a href="index.html#follow-up">estimate follow-up ROI calculator</a> and the <a href="index.html#missed-call">missed-call revenue calculator</a>, or start with the free samples:</p>
+<p><a class="cta" href="https://tailgatepostco.gumroad.com/l/elujcg">Free estimate follow-up scripts</a>
+<a class="cta secondary" href="guides.html">All free guides and generators</a></p>
+<h2>Frequently asked questions</h2>
+<h3>How do I calculate my hourly rate as a contractor?</h3><p>Add the annual pay you want to your annual business overhead, divide by the hours you can realistically bill in a year, then divide by one minus your target profit margin. Billable hours, not total hours worked, is the number that matters.</p>
+<h3>What counts as overhead?</h3><p>Costs that exist whether or not you are on a job: vehicle, insurance, tools and consumables, phone and software, licenses, marketing, accounting, and an allowance for taxes and benefits if your desired pay figure does not already include them.</p>
+<h3>Why is my required rate higher than I expected?</h3><p>Usually because billable hours are far fewer than hours worked. Estimating, travel, callbacks, admin, and slow weeks are real time that no invoice pays for directly, so each billable hour has to carry them.</p>
+<h3>Should I quote the hourly rate to customers?</h3><p>Many trades quote a flat job price built from this rate internally. The rate is your costing tool; the customer sees the total for the defined scope, plus how changes are priced.</p>
+<h2>Related free tools</h2>
+<p><a href="maintenance-plan-pricing-guide.html">Maintenance plan pricing guide</a> · <a href="estimate-follow-up-guide.html">Estimate follow-up guide</a> · <a href="invoice-reminder-guide.html">Unpaid invoice reminder guide</a> · <a href="index.html">Free calculators</a></p>
+</div></main>
+<footer><div class="wrap"><p>Tailgate Post Co. — practical templates and free tools for trades, hosts, landlords and makers. This page was prepared with AI assistance and reviewed for accuracy; it is general information, not financial or tax advice. Your costs, taxes, and market decide your rate.</p></div></footer>
+<script>
+function money(n){return "$"+n.toLocaleString("en-US",{minimumFractionDigits:2,maximumFractionDigits:2});}
+function calc(){
+  var pay=Math.max(0,parseFloat(document.getElementById("pay").value)||0);
+  var oh=Math.max(0,parseFloat(document.getElementById("overhead").value)||0);
+  var hrs=Math.min(80,Math.max(0,parseFloat(document.getElementById("hours").value)||0));
+  var wks=Math.min(52,Math.max(0,parseFloat(document.getElementById("weeks").value)||0));
+  var m=Math.min(90,Math.max(0,parseFloat(document.getElementById("margin").value)||0))/100;
+  var billable=hrs*wks;
+  if(billable<=0){document.getElementById("rate").textContent="—";document.getElementById("breakeven").textContent="—";document.getElementById("billable").textContent="0";document.getElementById("weekly").textContent="—";return;}
+  var be=(pay+oh)/billable;
+  var rate=be/(1-m);
+  document.getElementById("rate").textContent=money(rate);
+  document.getElementById("breakeven").textContent=money(be);
+  document.getElementById("billable").textContent=billable.toLocaleString("en-US");
+  document.getElementById("weekly").textContent=money(rate*hrs);
+}
+["pay","overhead","hours","weeks","margin"].forEach(function(id){document.getElementById(id).addEventListener("input",calc);});
+calc();
+</script>
+</body></html>
