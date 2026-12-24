@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tailgatepostco.github.io/tailgate-tools/sitemap.xml
