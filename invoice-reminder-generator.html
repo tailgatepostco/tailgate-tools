@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Free Invoice Reminder Message Generator for Trades &amp; Small Business | Tailgate Post Co.</title>
+<meta name="description" content="Generate polite, copy-ready invoice reminder texts and emails — receipt check, due-date reminder, 7-day and 14-day overdue notes, and a payment-plan offer. Free, no signup, nothing stored.">
+<meta property="og:title" content="Free Invoice Reminder Message Generator">
+<meta property="og:description" content="Copy-ready invoice reminders from friendly to firm, generated in your browser. Nothing stored or sent.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://tailgatepostco.github.io/tailgate-tools/og-image.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Tailgate Post Co. — free calculators and practical guides for trades, hosts, landlords and makers">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://tailgatepostco.github.io/tailgate-tools/invoice-reminder-generator.html">
+<meta property="og:url" content="https://tailgatepostco.github.io/tailgate-tools/invoice-reminder-generator.html">
+<link rel="alternate" type="application/rss+xml" title="Tailgate Post Co. Free Guides" href="https://tailgatepostco.github.io/tailgate-tools/feed.xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Invoice Reminder Message Generator", "url": "https://tailgatepostco.github.io/tailgate-tools/invoice-reminder-generator.html", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "Tailgate Post Co."}}</script>
+<style>
+:root{--navy:#18202C;--orange:#D97720;--ink:#1c2430;--muted:#5a6572;--bg:#f7f5f1;--card:#fff;--line:#e3ded4}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+header{background:var(--navy);color:#fff;padding:2.2rem 1.25rem}.wrap{max-width:760px;margin:0 auto}
+.brand{font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;color:#f0b27a;margin:0 0 .6rem}h1{font-size:2rem;line-height:1.2;margin:0 0 .8rem}header p{color:#cfd6df;margin:0}
+main{padding:2rem 1.25rem 3rem}label{display:block;font-weight:600;margin:.9rem 0 .25rem}input{width:100%;padding:.65rem .8rem;border:1px solid var(--line);border-radius:8px;font-size:1rem;background:#fff}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1.1rem 1.25rem;margin:1rem 0}
+.script{background:#fbf7ef;border-left:4px solid var(--orange);padding:.9rem 1.1rem;border-radius:0 8px 8px 0;margin:.6rem 0;white-space:pre-line}
+button,.cta{display:inline-block;background:var(--orange);color:#fff;border:0;text-decoration:none;font-weight:600;padding:.65rem 1.1rem;border-radius:8px;margin:.3rem .4rem .3rem 0;cursor:pointer;font-size:.95rem}
+.cta.secondary{background:var(--navy)}a{color:#b35c12}.muted{color:var(--muted)}footer{border-top:1px solid var(--line);padding:1.5rem 1.25rem;color:var(--muted);font-size:.9rem}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "When should I send the first invoice reminder?", "acceptedAnswer": {"@type": "Answer", "text": "Send a friendly receipt check a few days after sending the invoice, a polite reminder on the due date, then firmer notes at about 7 and 14 days overdue. Space them out; daily chasing damages the relationship and rarely speeds payment."}}, {"@type": "Question", "name": "Can I charge a late fee I never mentioned before?", "acceptedAnswer": {"@type": "Answer", "text": "Only charge a late fee that was agreed in writing before the work \u2014 in your contract, estimate, or invoice terms \u2014 and that your local law allows. Never invent a fee after the fact. This is general business information, not legal advice."}}, {"@type": "Question", "name": "Is anything I type stored or sent anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. The generator runs entirely in your browser. Nothing you type is stored, sent to a server, or shared \u2014 close the tab and it is gone. Always check amounts, dates, and invoice numbers before sending."}}]}</script>
+</head><body>
+<header><div class="wrap"><p class="brand">Tailgate Post Co. — Free Tool</p>
+<h1>Invoice reminder message generator</h1>
+<p>Type the basics once, get a receipt check, a due-date reminder, firmer 7-day and 14-day overdue notes, and a payment-plan offer. Everything runs in your browser: nothing you type is stored or sent anywhere.</p></div></header>
+<main><div class="wrap">
+<div class="card">
+<label for="cust">Customer first name</label><input id="cust" placeholder="e.g. Maria" autocomplete="off">
+<label for="you">Your first name</label><input id="you" placeholder="e.g. Sam" autocomplete="off">
+<label for="co">Company</label><input id="co" placeholder="e.g. Sam's Plumbing" autocomplete="off">
+<label for="inv">Invoice number</label><input id="inv" placeholder="e.g. 1042" autocomplete="off">
+<label for="amt">Amount due</label><input id="amt" placeholder="e.g. $850" autocomplete="off">
+<label for="job">Work it covers (short)</label><input id="job" placeholder="e.g. water heater replacement" autocomplete="off">
+<label for="due">Due date</label><input id="due" placeholder="e.g. Friday, January 9" autocomplete="off">
+<label for="pay">How to pay (short)</label><input id="pay" placeholder="e.g. the payment link on the invoice, or check" autocomplete="off">
+<p class="muted">Keep it factual: only state amounts, dates, and consequences that are true and were agreed in writing. Do not invent late fees, deadlines, or legal threats. If the customer disputes the bill, pause reminders and sort out the dispute first.</p>
+</div>
+<div id="out"></div>
+<div class="card"><h2>Want the full system?</h2>
+<p><strong>Free first:</strong> three ready-to-send estimate follow-up scripts, no card required.</p>
+<p><a class="cta secondary" href="https://tailgatepostco.gumroad.com/l/elujcg">Get the 3 free scripts</a></p>
+<p><strong>The Estimate Follow-Up System ($39)</strong> — full cadence playbook, script library for text/email/voicemail, estimate tracker, and consent/opt-out guidance. The same spaced, polite cadence works for open estimates and open invoices.</p>
+<p><a class="cta" href="https://tailgatepostco.gumroad.com/l/jsodhb">See the full system on Gumroad</a></p>
+<p class="muted">Prefer the walkthrough? Read the <a href="estimate-follow-up-guide.html">estimate follow-up guide</a> or run your numbers in the <a href="index.html">free calculators</a>. Prices as listed at time of writing; check Gumroad for current pricing. General business information, not legal advice. No payment outcome is promised.</p></div>
+<div class="card"><h2>Related free tools</h2><ul><li><a href="estimate-follow-up-script-generator.html">Estimate follow-up script generator</a></li><li><a href="win-back-message-generator.html">Past-customer win-back message generator</a></li><li><a href="guides.html">All free calculators, guides and generators</a></li></ul></div>
+<div class="card"><h2>Frequently asked questions</h2><h3>When should I send the first invoice reminder?</h3><p>Send a friendly receipt check a few days after sending the invoice, a polite reminder on the due date, then firmer notes at about 7 and 14 days overdue. Space them out; daily chasing damages the relationship and rarely speeds payment.</p><h3>Can I charge a late fee I never mentioned before?</h3><p>Only charge a late fee that was agreed in writing before the work — in your contract, estimate, or invoice terms — and that your local law allows. Never invent a fee after the fact. This is general business information, not legal advice.</p><h3>Is anything I type stored or sent anywhere?</h3><p>No. The generator runs entirely in your browser. Nothing you type is stored, sent to a server, or shared — close the tab and it is gone. Always check amounts, dates, and invoice numbers before sending.</p></div>
+</div></main>
+<footer><div class="wrap"><p>Tailgate Post Co. — free tools and template kits for local trades, hosts, landlords and makers. This page and its templates were created with AI assistance. No outcome is promised; results depend on your market, pricing and follow-through.</p></div></footer>
+<script>
+const $=id=>document.getElementById(id);
+function v(id,fallback){const s=$(id).value.trim();return s||fallback;}
+function scripts(){
+ const c=v('cust','[Name]'),y=v('you','[You]'),co=v('co','[Company]'),inv=v('inv','[invoice #]'),amt=v('amt','[amount]'),j=v('job','[job]'),due=v('due','[due date]'),pay=v('pay','[how to pay]');
+ return [
+  ['Receipt check — a few days after sending (text)',`Hi ${c}, it's ${y} from ${co}. Just checking invoice ${inv} for ${amt} (${j}) landed okay — it's due ${due}, and you can pay by ${pay}. Shout if anything on it looks off.`],
+  ['Due-date reminder (email)',`Subject: Invoice ${inv} due today — ${amt}\n\nHi ${c},\n\nA friendly reminder that invoice ${inv} for ${amt}, covering the ${j}, is due ${due}. You can pay by ${pay}.\n\nIf you've already sent payment, thank you — please ignore this. If anything on the invoice doesn't look right, reply here and we'll sort it out.\n\nThanks,\n${y}\n${co}`],
+  ['7 days overdue — firmer (text + email opener)',`Hi ${c}, ${y} from ${co} following up on invoice ${inv} (${amt}, ${j}), which was due ${due}. Could you let me know when to expect payment? You can pay by ${pay}. If there's a problem with the work or the bill, tell me plainly and we'll deal with it.`],
+  ['14 days overdue — final polite notice (email)',`Subject: Invoice ${inv} now overdue — ${amt}\n\nHi ${c},\n\nInvoice ${inv} for ${amt} (${j}) was due ${due} and is still open. Please pay by ${pay}, or reply with a date you will pay by.\n\nIf cost is the issue, I'm open to splitting it into two payments — just reply and we'll agree dates in writing. If you believe the invoice is wrong, reply with what you dispute so we can resolve it.\n\nThanks,\n${y}\n${co}`],
+  ['Payment-plan offer (use only if you mean it)',`Hi ${c}, it's ${y} from ${co}. On invoice ${inv} (${amt}): if paying in full right now is tight, I can split it into two equal payments, half this week and half in two weeks, agreed here in writing. Reply yes and I'll confirm the exact amounts and dates — no extra fees from me for splitting it.`],
+  ['Thank-you once paid',`Hi ${c}, payment for invoice ${inv} received — thank you. Appreciate the work, and we're here if you need us again. — ${y}, ${co}`]
+ ];
+}
+function render(){
+ const out=$('out');out.innerHTML='';
+ scripts().forEach(([title,text])=>{
+  const card=document.createElement('div');card.className='card';
+  const h=document.createElement('h2');h.textContent=title;card.appendChild(h);
+  const s=document.createElement('div');s.className='script';s.textContent=text;card.appendChild(s);
+  const b=document.createElement('button');b.type='button';b.textContent='Copy message';
+  b.onclick=async()=>{try{await navigator.clipboard.writeText(text);}catch(e){const t=document.createElement('textarea');t.value=text;document.body.appendChild(t);t.select();document.execCommand('copy');t.remove();}b.textContent='Copied';setTimeout(()=>b.textContent='Copy message',1500);};
+  card.appendChild(b);out.appendChild(card);
+ });
+}
+['cust','you','co','inv','amt','job','due','pay'].forEach(id=>$(id).addEventListener('input',render));
+render();
+</script></body></html>

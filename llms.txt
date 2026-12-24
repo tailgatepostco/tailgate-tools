@@ -29,3 +29,4 @@
 - STR Guest Message Generator: https://tailgatepostco.github.io/tailgate-tools/str-guest-message-generator.html
 - Tenant Message Generator for Small Landlords: https://tailgatepostco.github.io/tailgate-tools/landlord-tenant-message-generator.html
 - Handmade Listing Copy Generator: https://tailgatepostco.github.io/tailgate-tools/handmade-listing-generator.html
+- Invoice Reminder Message Generator: https://tailgatepostco.github.io/tailgate-tools/invoice-reminder-generator.html
