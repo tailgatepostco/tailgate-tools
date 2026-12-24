@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minimum Service Call Fee Calculator: Trip Fee &amp; Diagnostic Fee | Tailgate Post Co.</title>
+<meta name="description" content="Free minimum service call fee calculator: loaded hourly rate, round-trip drive time, minimum on-site time, miles, and dispatch cost in — true visit cost and the trip or diagnostic fee that covers it out. No signup, nothing stored.">
+<meta property="og:title" content="Minimum Service Call Fee Calculator">
+<meta property="og:description" content="What does showing up actually cost — drive time, minimum on-site time, vehicle, dispatch — and what fee covers it? Free, no signup.">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://tailgatepostco.github.io/tailgate-tools/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{--navy:#18202C;--orange:#D97720;--ink:#1c2430;--muted:#5a6572;--bg:#f7f5f1;--card:#fff;--line:#e3ded4}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
+header{background:var(--navy);color:#fff;padding:2.2rem 1.25rem}header .wrap,main .wrap{max-width:760px;margin:0 auto}
+header .brand{font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;color:#f0b27a;margin:0 0 .6rem}
+h1{font-size:2rem;line-height:1.2;margin:0 0 .8rem}header p{color:#cfd6df;margin:0}
+main{padding:2rem 1.25rem 3rem}h2{font-size:1.35rem;margin:2.2rem 0 .6rem;color:var(--navy)}h3{font-size:1.05rem;margin:1.4rem 0 .4rem}
+p,li{font-size:1.02rem}.muted{color:var(--muted)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1.1rem 1.25rem;margin:1rem 0}
+label{display:block;font-weight:600;margin:.9rem 0 .25rem}input{width:100%;padding:.65rem .75rem;border:1px solid var(--line);border-radius:8px;font-size:1rem}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.8rem;margin:1rem 0}
+.stat{background:#fbf7ef;border:1px solid var(--line);border-radius:10px;padding:.9rem}.stat b{display:block;font-size:1.45rem;color:var(--navy)}.stat span{font-size:.88rem;color:var(--muted)}
+table{width:100%;border-collapse:collapse;margin:1rem 0;background:var(--card)}th,td{border:1px solid var(--line);padding:.6rem .75rem;text-align:left;font-size:.98rem}th{background:var(--navy);color:#fff}
+a{color:#b35c12}.cta{display:inline-block;background:var(--orange);color:#fff;text-decoration:none;font-weight:600;padding:.75rem 1.2rem;border-radius:8px;margin:.4rem .5rem .4rem 0}
+.cta.secondary{background:var(--navy)}
+footer{border-top:1px solid var(--line);padding:1.5rem 1.25rem;color:var(--muted);font-size:.9rem}footer .wrap{max-width:760px;margin:0 auto}
+</style>
+<link rel="canonical" href="https://tailgatepostco.github.io/tailgate-tools/service-call-fee-calculator.html">
+<meta property="og:url" content="https://tailgatepostco.github.io/tailgate-tools/service-call-fee-calculator.html">
+<link rel="alternate" type="application/rss+xml" title="Tailgate Post Co. free tools" href="https://tailgatepostco.github.io/tailgate-tools/feed.xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I calculate a minimum service call fee?", "acceptedAnswer": {"@type": "Answer", "text": "Add round-trip drive time and minimum on-site time, multiply by your loaded hourly rate, then add vehicle cost (miles times cost per mile) and dispatch or admin cost per visit. Divide that true cost by one minus your target margin. Example: 1.25 hours at $75 plus $11.70 vehicle and $10 dispatch is $115.45 cost, so a 20% margin fee is $144.31."}}, {"@type": "Question", "name": "Should the service call fee be waived if the customer buys the repair?", "acceptedAnswer": {"@type": "Answer", "text": "Only if the repair margin reliably covers the visit cost. Waiving a $144.31 fee on a job that converts 40% of the time at $650 with 30% margin returns about $78 of expected job profit per visit, which does not cover a $115.45 visit cost. Run your own conversion and margin before promising a waiver."}}, {"@type": "Question", "name": "Is a trip fee the same as a diagnostic fee?", "acceptedAnswer": {"@type": "Answer", "text": "Not exactly. A trip fee covers getting there; a diagnostic fee also covers the minimum on-site time to find the problem. This calculator includes both, so state plainly on the phone what your fee includes and whether any of it applies to the repair."}}, {"@type": "Question", "name": "Why does an $89 service call fee lose money?", "acceptedAnswer": {"@type": "Answer", "text": "It may not in your market, but with the example inputs the visit costs $115.45 before profit, so $89 leaves a $26.45 shortfall on every visit that does not convert. Shorter drives, a lower loaded rate, or high repair conversion can change that; the inputs decide."}}]}</script>
+</head><body>
+<header><div class="wrap"><p class="brand">Tailgate Post Co. — Free Calculators</p>
+<h1>Minimum service call fee calculator: what showing up actually costs</h1>
+<p>A trip fee copied from a competitor ignores your drive time, your loaded rate, and your dispatch cost. This calculator prices the visit itself — then shows the fee that covers it at your target margin.</p></div></header>
+<main><div class="wrap">
+<div class="card">
+<label for="rate">Loaded hourly rate ($/hour — pay, burden, overhead, profit; see the hourly rate calculator)</label><input id="rate" type="number" min="0" step="5" value="75">
+<label for="drive">Round-trip drive time (hours)</label><input id="drive" type="number" min="0" step="0.25" value="0.5">
+<label for="onsite">Minimum on-site time (hours — diagnosis / first block)</label><input id="onsite" type="number" min="0" step="0.25" value="0.75">
+<label for="miles">Round-trip miles</label><input id="miles" type="number" min="0" step="1" value="18">
+<label for="permile">Vehicle cost per mile ($ — fuel, wear, insurance share)</label><input id="permile" type="number" min="0" step="0.05" value="0.65">
+<label for="admin">Dispatch / admin cost per visit ($)</label><input id="admin" type="number" min="0" step="5" value="10">
+<label for="margin">Target margin on the fee (%)</label><input id="margin" type="number" min="0" max="90" step="5" value="20">
+<div class="stats">
+<div class="stat"><b id="labor">—</b><span>labor cost (drive + on site)</span></div>
+<div class="stat"><b id="vehicle">—</b><span>vehicle cost</span></div>
+<div class="stat"><b id="cost">—</b><span>true cost per visit</span></div>
+<div class="stat"><b id="fee">—</b><span>minimum fee at target margin</span></div>
+<div class="stat"><b id="profit">—</b><span>margin dollars in that fee</span></div>
+<div class="stat"><b id="hours">—</b><span>total hours committed</span></div>
+</div>
+<p class="muted">Estimate from your inputs, not a market rate and not a promise. Use your own loaded rate and real drive times by zone; a fee that works across town may lose money at the edge of your service area.</p>
+</div>
+<h2>The worked example (the defaults above)</h2>
+<p>Drive 0.5 hours plus 0.75 hours on site is <strong>1.25 hours</strong>; at a $75 loaded rate that is <strong>$93.75</strong> of labor. Add 18 miles at $0.65 (<strong>$11.70</strong>) and $10 dispatch, and the visit costs <strong>$115.45</strong> before profit. Grossed up for a 20% margin ($115.45 ÷ 0.80), the minimum fee is <strong>$144.31</strong>. An $89 fee against those inputs leaves a <strong>$26.45 shortfall</strong> on every visit that does not turn into paid work.</p>
+<h2>Distance is the fee</h2>
+<table><tr><th>Round-trip drive</th><th>Miles</th><th>True cost</th><th>Fee at 20% margin</th></tr>
+<tr><td>0.25 h</td><td>8</td><td>$90.20</td><td>$112.75</td></tr>
+<tr><td>0.5 h</td><td>18</td><td>$115.45</td><td>$144.31</td></tr>
+<tr><td>1 h</td><td>36</td><td>$164.65</td><td>$205.81</td></tr>
+<tr><td>1.5 h</td><td>60</td><td>$217.75</td><td>$272.19</td></tr></table>
+<p>Same tech, same minimum on-site block — the far edge of the service area costs about 2.4× the near edge. That is the case for zone pricing or a stated service radius, quoted plainly on the phone before the truck rolls. The <a href="booked-call-guide.html">booked-call guide</a> has the fee language; the <a href="contractor-hourly-rate-calculator.html">hourly rate calculator</a> builds the loaded rate this page starts from.</p>
+<h2>Rules that keep the fee honest</h2>
+<ul>
+<li><strong>Say what the fee includes.</strong> Trip only, or trip plus diagnosis, and whether any part applies to the repair — stated before booking, not at the door.</li>
+<li><strong>Waive only on math, not hope.</strong> Waiving the fee bets the visit cost on repair conversion × job margin. At 40% conversion, a $650 job, and 30% margin, expected job profit is about $78 per visit — under the $115.45 example cost.</li>
+<li><strong>Price zones, not vibes.</strong> Two or three drive-time zones beat one fee that overcharges neighbors and subsidizes the far edge.</li>
+<li><strong>Minimum on-site time is real.</strong> Even a five-minute fix consumed the drive, the slot, and the dispatch. The minimum block is what you sold.</li>
+<li><strong>Revisit when inputs move.</strong> Fuel, insurance, and wages move the true cost; a fee set once and forgotten drifts into a loss.</li>
+</ul>
+<h2>Say the fee without losing the booking</h2>
+<p>The fee is only half the job — the other half is saying it clearly on the call:</p>
+<p><a class="cta" href="https://tailgatepostco.gumroad.com/l/pzcvf">Free Booked-Call scripts</a>
+<a class="cta secondary" href="booked-call-guide.html">Booked-call guide</a></p>
+<h2>Frequently asked questions</h2>
+<h3>How do I calculate a minimum service call fee?</h3><p>Add round-trip drive time and minimum on-site time, multiply by your loaded hourly rate, then add vehicle cost (miles times cost per mile) and dispatch or admin cost per visit. Divide that true cost by one minus your target margin. Example: 1.25 hours at $75 plus $11.70 vehicle and $10 dispatch is $115.45 cost, so a 20% margin fee is $144.31.</p><h3>Should the service call fee be waived if the customer buys the repair?</h3><p>Only if the repair margin reliably covers the visit cost. Waiving a $144.31 fee on a job that converts 40% of the time at $650 with 30% margin returns about $78 of expected job profit per visit, which does not cover a $115.45 visit cost. Run your own conversion and margin before promising a waiver.</p><h3>Is a trip fee the same as a diagnostic fee?</h3><p>Not exactly. A trip fee covers getting there; a diagnostic fee also covers the minimum on-site time to find the problem. This calculator includes both, so state plainly on the phone what your fee includes and whether any of it applies to the repair.</p><h3>Why does an $89 service call fee lose money?</h3><p>It may not in your market, but with the example inputs the visit costs $115.45 before profit, so $89 leaves a $26.45 shortfall on every visit that does not convert. Shorter drives, a lower loaded rate, or high repair conversion can change that; the inputs decide.</p>
+<h2>Related free tools</h2>
+<p><a href="booked-call-guide.html">Booked-call guide</a> · <a href="contractor-hourly-rate-calculator.html">Contractor hourly rate calculator</a> · <a href="job-profit-margin-calculator.html">Job profit margin calculator</a> · <a href="index.html">Free calculators</a></p>
+</div></main>
+<footer><div class="wrap"><p>Tailgate Post Co. — practical templates and free tools for trades, hosts, landlords and makers. This page was prepared with AI assistance and reviewed for accuracy; it is general information, not financial advice. Your loaded rate, drive times, and market decide your fee.</p></div></footer>
+<script>
+function money(n){return (n<0?"-$":"$")+Math.abs(n).toLocaleString("en-US",{minimumFractionDigits:2,maximumFractionDigits:2});}
+function num(id){return Math.max(0,parseFloat(document.getElementById(id).value)||0);}
+function calc(){
+  var rate=num("rate"),drive=num("drive"),onsite=num("onsite"),miles=num("miles"),permile=num("permile"),admin=num("admin"),margin=Math.min(90,num("margin"))/100;
+  var labor=(drive+onsite)*rate, vehicle=miles*permile, cost=labor+vehicle+admin, fee=cost/(1-margin);
+  document.getElementById("labor").textContent=money(labor);
+  document.getElementById("vehicle").textContent=money(vehicle);
+  document.getElementById("cost").textContent=money(cost);
+  document.getElementById("fee").textContent=money(fee);
+  document.getElementById("profit").textContent=money(fee-cost);
+  document.getElementById("hours").textContent=(drive+onsite).toFixed(2);
+}
+["rate","drive","onsite","miles","permile","admin","margin"].forEach(function(id){document.getElementById(id).addEventListener("input",calc);});
+calc();
+</script>
+</body></html>
