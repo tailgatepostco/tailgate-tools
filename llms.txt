@@ -40,3 +40,4 @@
 - Contractor Break-Even Calculator: https://tailgatepostco.github.io/tailgate-tools/contractor-break-even-calculator.html
 - Contractor Break-Even Guide: https://tailgatepostco.github.io/tailgate-tools/contractor-break-even-guide.html
 - Labor Burden Calculator: https://tailgatepostco.github.io/tailgate-tools/labor-burden-calculator.html
+- Labor Burden Guide: https://tailgatepostco.github.io/tailgate-tools/labor-burden-guide.html
