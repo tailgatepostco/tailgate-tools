@@ -104,5 +104,6 @@
       <description>Six copy-ready social posts from your own job details: finished job, tip, behind the scenes, seasonal, review thank-you and booking. AI-assisted; no reach or income promises.</description>
       <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
     </item>
-  </channel>
+    <item><title>Free STR Guest Message Generator for Hosts</title><link>https://tailgatepostco.github.io/tailgate-tools/str-guest-message-generator.html</link><guid>https://tailgatepostco.github.io/tailgate-tools/str-guest-message-generator.html</guid><description>Copy-ready booking, check-in, checkout and honest review-request messages, generated in your browser.</description><pubDate>Thu, 24 Dec 2026 08:45:00 -0600</pubDate></item>
+</channel>
 </rss>

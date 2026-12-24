@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Free Short-Term Rental Guest Message Generator for Hosts | Tailgate Post Co.</title>
+<meta name="description" content="Generate copy-ready short-term rental guest messages: booking confirmation, pre-arrival, check-in, mid-stay, checkout and review request. Free, no signup, nothing stored or sent.">
+<meta property="og:title" content="Free STR Guest Message Generator for Hosts">
+<meta property="og:description" content="Copy-ready booking, check-in, checkout and review messages — generated in your browser, nothing stored.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://tailgatepostco.github.io/tailgate-tools/og-image.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Tailgate Post Co. — free calculators and practical guides for trades, hosts, landlords and makers">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://tailgatepostco.github.io/tailgate-tools/str-guest-message-generator.html">
+<meta property="og:url" content="https://tailgatepostco.github.io/tailgate-tools/str-guest-message-generator.html">
+<link rel="alternate" type="application/rss+xml" title="Tailgate Post Co. Free Guides" href="https://tailgatepostco.github.io/tailgate-tools/feed.xml">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"STR Guest Message Generator","url":"https://tailgatepostco.github.io/tailgate-tools/str-guest-message-generator.html","applicationCategory":"BusinessApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Tailgate Post Co."}}</script>
+<style>
+:root{--navy:#18202C;--orange:#D97720;--ink:#1c2430;--muted:#5a6572;--bg:#f7f5f1;--card:#fff;--line:#e3ded4}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+header{background:var(--navy);color:#fff;padding:2.2rem 1.25rem}.wrap{max-width:760px;margin:0 auto}
+.brand{font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;color:#f0b27a;margin:0 0 .6rem}h1{font-size:2rem;line-height:1.2;margin:0 0 .8rem}header p{color:#cfd6df;margin:0}
+main{padding:2rem 1.25rem 3rem}label{display:block;font-weight:600;margin:.9rem 0 .25rem}input{width:100%;padding:.65rem .8rem;border:1px solid var(--line);border-radius:8px;font-size:1rem;background:#fff}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1.1rem 1.25rem;margin:1rem 0}
+.script{background:#fbf7ef;border-left:4px solid var(--orange);padding:.9rem 1.1rem;border-radius:0 8px 8px 0;margin:.6rem 0;white-space:pre-line}
+button,.cta{display:inline-block;background:var(--orange);color:#fff;border:0;text-decoration:none;font-weight:600;padding:.65rem 1.1rem;border-radius:8px;margin:.3rem .4rem .3rem 0;cursor:pointer;font-size:.95rem}
+.cta.secondary{background:var(--navy)}a{color:#b35c12}.muted{color:var(--muted)}footer{border-top:1px solid var(--line);padding:1.5rem 1.25rem;color:var(--muted);font-size:.9rem}
+</style></head><body>
+<header><div class="wrap"><p class="brand">Tailgate Post Co. — Free Tool</p>
+<h1>Short-term rental guest message generator</h1>
+<p>Type the basics once, get booking confirmation, pre-arrival, check-in, mid-stay, checkout, and honest review-request messages. Everything runs in your browser: nothing you type is stored or sent anywhere.</p></div></header>
+<main><div class="wrap">
+<div class="card">
+<label for="guest">Guest first name</label><input id="guest" placeholder="e.g. Alex" autocomplete="off">
+<label for="host">Your first name</label><input id="host" placeholder="e.g. Sam" autocomplete="off">
+<label for="place">Place name (as listed)</label><input id="place" placeholder="e.g. Maple Street Cottage" autocomplete="off">
+<label for="area">Area / neighbourhood</label><input id="area" placeholder="e.g. near the riverwalk" autocomplete="off">
+<label for="checkin">Check-in time and method</label><input id="checkin" placeholder="e.g. from 4pm, keypad on the side door" autocomplete="off">
+<label for="checkout">Checkout time</label><input id="checkout" placeholder="e.g. 11am" autocomplete="off">
+<label for="tip">One true local tip</label><input id="tip" placeholder="e.g. the bakery two streets over opens at 7am" autocomplete="off">
+<label for="rule">One house rule that matters most</label><input id="rule" placeholder="e.g. quiet hours after 10pm so the neighbours stay friendly" autocomplete="off">
+<p class="muted">Keep messages honest and platform-safe: only promise amenities, times, and access you will actually provide; send access codes through the booking platform's own messaging, not here; never offer anything in exchange for a review, never ask only happy guests, and never pressure a guest about stars. Edit every line into your own voice and delete anything that is not true for your place.</p>
+</div>
+<div id="out"></div>
+<div class="card"><h2>Want the full host system?</h2>
+<p>The <strong>STR Host Kit + free sample</strong> is in the store — repricing math for host-fee changes, guest message templates, and a turnover checklist. (If you are reading this before the kit's listing goes live, check the storefront.)</p>
+<p><a class="cta secondary" href="https://tailgatepostco.gumroad.com">Browse the Tailgate Post Co. store</a></p>
+<p class="muted">Prefer the walkthrough? Read the <a href="str-host-guide.html">STR host fee repricing guide</a> or run the numbers in the <a href="index.html#str">free STR fee repricing calculator</a>. No booking, occupancy, rating, or income outcome is promised.</p></div>
+</div></main>
+<footer><div class="wrap"><p>Tailgate Post Co. — free tools and template kits for local trades, hosts, landlords and makers. This page and its templates were created with AI assistance. No outcome is promised; results depend on your market, pricing and follow-through.</p></div></footer>
+<script>
+const $=id=>document.getElementById(id);
+function v(id,fallback){const s=$(id).value.trim();return s||fallback;}
+function scripts(){
+ const g=v('guest','[Guest]'),h=v('host','[Host]'),p=v('place','[Place]'),ar=v('area','[area]'),ci=v('checkin','[check-in time and method]'),co=v('checkout','[checkout time]'),tip=v('tip','[one true local tip]'),rule=v('rule','[your most important house rule]');
+ return [
+  ['Booking confirmation (send when the booking is confirmed)',`Hi ${g}, thanks for booking ${p} ${ar} — I'm ${h}, your host. I'll send check-in details closer to your arrival. If your plans or guest count change, just message me here so I can set the place up right.`],
+  ['Pre-arrival (send 1–2 days before)',`Hi ${g}, looking forward to hosting you at ${p}. Check-in is ${ci}. One local tip: ${tip}. Anything you need for arrival — early bag drop, parking questions, a crib — ask now and I'll tell you honestly what I can do.`],
+  ['Check-in day (send the morning of arrival; put codes in the platform thread)',`Hi ${g}, ${p} will be ready for check-in ${ci}. Your access details are in this booking thread — please keep them to your group. The one rule that matters most: ${rule}. Message me here if anything is not as described and I'll sort it.`],
+  ['Mid-stay check-in (send once, the morning after arrival)',`Hi ${g}, hope your first night at ${p} went well. Anything not working as it should, or anything you need? I'd rather fix it during your stay than hear about it after.`],
+  ['Checkout reminder (send the evening before)',`Hi ${g}, hope you've had a good stay at ${p}. Checkout is ${co}. Before you head out: dishes in the sink or dishwasher, rubbish in the bin, lights and heating/AC off, and lock up as you found it. No need to strip beds unless the listing asked for it. Safe travels home.`],
+  ['Review request (send after checkout; no incentives, no pressure)',`Hi ${g}, thanks for staying at ${p}. If you have a minute, an honest review helps future guests know what to expect — whatever your experience was. And if anything fell short, tell me here too so I can fix it for the next guest. — ${h}`]
+ ];
+}
+function render(){
+ const out=$('out');out.innerHTML='';
+ scripts().forEach(([title,text])=>{
+  const card=document.createElement('div');card.className='card';
+  const h=document.createElement('h2');h.textContent=title;card.appendChild(h);
+  const s=document.createElement('div');s.className='script';s.textContent=text;card.appendChild(s);
+  const b=document.createElement('button');b.type='button';b.textContent='Copy text';
+  b.onclick=async()=>{try{await navigator.clipboard.writeText(text);}catch(e){const t=document.createElement('textarea');t.value=text;document.body.appendChild(t);t.select();document.execCommand('copy');t.remove();}b.textContent='Copied';setTimeout(()=>b.textContent='Copy text',1500);};
+  card.appendChild(b);out.appendChild(card);
+ });
+}
+['guest','host','place','area','checkin','checkout','tip','rule'].forEach(id=>$(id).addEventListener('input',render));
+render();
+</script></body></html>
