@@ -21,3 +21,4 @@
 - [Tailgate Post Co. store](https://tailgatepostco.gumroad.com): free samples and paid template kits. Free samples are linked from each guide.
 - Estimate Follow-Up Script Generator: https://tailgatepostco.github.io/tailgate-tools/estimate-follow-up-script-generator.html
 - Review Request Script Generator: https://tailgatepostco.github.io/tailgate-tools/review-request-script-generator.html
+- Missed-Call Text-Back Script Generator: https://tailgatepostco.github.io/tailgate-tools/missed-call-text-back-generator.html
