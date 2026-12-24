@@ -30,3 +30,4 @@
 - Tenant Message Generator for Small Landlords: https://tailgatepostco.github.io/tailgate-tools/landlord-tenant-message-generator.html
 - Handmade Listing Copy Generator: https://tailgatepostco.github.io/tailgate-tools/handmade-listing-generator.html
 - Invoice Reminder Message Generator: https://tailgatepostco.github.io/tailgate-tools/invoice-reminder-generator.html
+- Booked-Call Script Generator: https://tailgatepostco.github.io/tailgate-tools/booked-call-script-generator.html
