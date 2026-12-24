@@ -36,3 +36,4 @@
 - Job Profit Margin Guide: https://tailgatepostco.github.io/tailgate-tools/job-profit-margin-guide.html
 - Invoice Reminder Guide: https://tailgatepostco.github.io/tailgate-tools/invoice-reminder-guide.html
 - Job Profit Margin Calculator: https://tailgatepostco.github.io/tailgate-tools/job-profit-margin-calculator.html
+- Missed-Call Text-Back Guide: https://tailgatepostco.github.io/tailgate-tools/missed-call-text-back-guide.html
