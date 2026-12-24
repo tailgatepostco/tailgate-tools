@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contractor Close Rate Calculator: Bids Needed Per Month | Tailgate Post Co.</title>
+<meta name="description" content="Free contractor close rate calculator: jobs wanted, close rate, average job value, and estimating time in — bids needed, estimating hours, and cost per won job out. No signup, nothing stored.">
+<meta property="og:title" content="Contractor Close Rate Calculator">
+<meta property="og:description" content="How many bids does your schedule actually require? And what does each won job cost you in estimating time? Free, no signup.">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://tailgatepostco.github.io/tailgate-tools/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{--navy:#18202C;--orange:#D97720;--ink:#1c2430;--muted:#5a6572;--bg:#f7f5f1;--card:#fff;--line:#e3ded4}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
+header{background:var(--navy);color:#fff;padding:2.2rem 1.25rem}header .wrap,main .wrap{max-width:760px;margin:0 auto}
+header .brand{font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;color:#f0b27a;margin:0 0 .6rem}
+h1{font-size:2rem;line-height:1.2;margin:0 0 .8rem}header p{color:#cfd6df;margin:0}
+main{padding:2rem 1.25rem 3rem}h2{font-size:1.35rem;margin:2.2rem 0 .6rem;color:var(--navy)}h3{font-size:1.05rem;margin:1.4rem 0 .4rem}
+p,li{font-size:1.02rem}.muted{color:var(--muted)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1.1rem 1.25rem;margin:1rem 0}
+label{display:block;font-weight:600;margin:.9rem 0 .25rem}input{width:100%;padding:.65rem .75rem;border:1px solid var(--line);border-radius:8px;font-size:1rem}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.8rem;margin:1rem 0}
+.stat{background:#fbf7ef;border:1px solid var(--line);border-radius:10px;padding:.9rem}.stat b{display:block;font-size:1.45rem;color:var(--navy)}.stat span{font-size:.88rem;color:var(--muted)}
+table{width:100%;border-collapse:collapse;margin:1rem 0;background:var(--card)}th,td{border:1px solid var(--line);padding:.6rem .75rem;text-align:left;font-size:.98rem}th{background:var(--navy);color:#fff}
+a{color:#b35c12}.cta{display:inline-block;background:var(--orange);color:#fff;text-decoration:none;font-weight:600;padding:.75rem 1.2rem;border-radius:8px;margin:.4rem .5rem .4rem 0}
+.cta.secondary{background:var(--navy)}
+footer{border-top:1px solid var(--line);padding:1.5rem 1.25rem;color:var(--muted);font-size:.9rem}footer .wrap{max-width:760px;margin:0 auto}
+</style>
+<link rel="canonical" href="https://tailgatepostco.github.io/tailgate-tools/contractor-close-rate-calculator.html">
+<meta property="og:url" content="https://tailgatepostco.github.io/tailgate-tools/contractor-close-rate-calculator.html">
+<link rel="alternate" type="application/rss+xml" title="Tailgate Post Co. free tools" href="https://tailgatepostco.github.io/tailgate-tools/feed.xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I calculate my contractor close rate?", "acceptedAnswer": {"@type": "Answer", "text": "Divide jobs won by bids submitted over the same period. Winning 20 of 80 bids is a 25% close rate. Count only bids you actually submitted, and use a long enough window that one slow month does not distort it."}}, {"@type": "Question", "name": "How many bids do I need to win a set number of jobs?", "acceptedAnswer": {"@type": "Answer", "text": "Divide jobs wanted by your close rate as a decimal. Wanting 20 jobs at a 25% close rate means submitting about 80 bids. It is an average, not a guarantee for any single month."}}, {"@type": "Question", "name": "What does estimating time cost per won job?", "acceptedAnswer": {"@type": "Answer", "text": "Multiply bids submitted by hours per estimate and by the value of that time, then divide by jobs won. At 80 bids, 1.5 hours each, and $75 per hour, estimating costs $9,000 to win 20 jobs, or $450 per won job."}}, {"@type": "Question", "name": "Is a higher close rate always better?", "acceptedAnswer": {"@type": "Answer", "text": "Not by itself. A very high close rate can mean prices are too low or you only bid sure things, while a low rate can mean poor-fit leads or slow follow-up. Judge close rate together with job margin and lead quality."}}]}</script>
+</head><body>
+<header><div class="wrap"><p class="brand">Tailgate Post Co. — Free Calculators</p>
+<h1>Contractor close rate calculator: how many bids your schedule really needs</h1>
+<p>Wanting 20 jobs a month is not a plan until you divide by your close rate. This calculator turns jobs wanted into bids needed, then prices the estimating hours hiding behind every won job.</p></div></header>
+<main><div class="wrap">
+<div class="card">
+<label for="jobs">Jobs you want to win per month</label><input id="jobs" type="number" min="0" step="1" value="20">
+<label for="rate">Close rate — bids won (%)</label><input id="rate" type="number" min="0" max="100" step="1" value="25">
+<label for="avg">Average job value ($)</label><input id="avg" type="number" min="0" step="100" value="4500">
+<label for="hours">Hours per estimate — site visit, takeoff, write-up, follow-up</label><input id="hours" type="number" min="0" step="0.25" value="1.5">
+<label for="value">Value of estimating time ($/hour)</label><input id="value" type="number" min="0" step="5" value="75">
+<div class="stats">
+<div class="stat"><b id="bids">—</b><span>bids needed / month</span></div>
+<div class="stat"><b id="esth">—</b><span>estimating hours / month</span></div>
+<div class="stat"><b id="estcost">—</b><span>estimating cost / month</span></div>
+<div class="stat"><b id="perwon">—</b><span>estimating cost / won job</span></div>
+<div class="stat"><b id="booked">—</b><span>booked revenue / month</span></div>
+<div class="stat"><b id="perbid">—</b><span>expected revenue / bid</span></div>
+</div>
+<p class="muted">Estimate from your inputs, not a promise. Averages smooth over good and bad months — use your own won/submitted counts over at least a quarter, and segment by lead source if referral and cold leads close at very different rates.</p>
+</div>
+<h2>The worked example (the defaults above)</h2>
+<p>Winning <strong>20 jobs</strong> at a <strong>25%</strong> close rate means submitting <strong>80 bids</strong>. At 1.5 hours per estimate that is <strong>120 estimating hours</strong> a month — three full work weeks — worth <strong>$9,000</strong> at $75/hour, or <strong>$450 of estimating cost inside every won job</strong>. Booked revenue is 20 × $4,500 = <strong>$90,000</strong>, so each bid submitted carries $1,125 of expected revenue. If the schedule feels impossible, the bid load is usually why.</p>
+<h2>Close rate moves the bid load fast</h2>
+<table><tr><th>Close rate</th><th>Bids for 20 jobs</th><th>Estimating hours</th><th>Cost / won job</th></tr>
+<tr><td>15%</td><td>133.3</td><td>200.0</td><td>$750.00</td></tr>
+<tr><td>25%</td><td>80.0</td><td>120.0</td><td>$450.00</td></tr>
+<tr><td>35%</td><td>57.1</td><td>85.7</td><td>$321.43</td></tr>
+<tr><td>50%</td><td>40.0</td><td>60.0</td><td>$225.00</td></tr></table>
+<p>Same 20 jobs, same estimator — moving from 15% to 35% hands back about 114 hours a month. That is why follow-up speed and lead fit beat raw bid volume: see the <a href="estimate-follow-up-guide.html">estimate follow-up guide</a> for a cadence, and check whether the jobs you do win carry margin with the <a href="job-profit-margin-calculator.html">job profit margin calculator</a>.</p>
+<h2>Rules that keep the number honest</h2>
+<ul>
+<li><strong>Count submitted bids, not inquiries.</strong> Close rate is won ÷ submitted. Leads you never quoted belong in a separate qualification rate.</li>
+<li><strong>Segment before you average.</strong> Referrals, repeat customers, and cold web leads rarely close at the same rate; one blended number hides where bids are wasted.</li>
+<li><strong>Estimating time includes follow-up.</strong> Site visit, takeoff, write-up, and chasing the answer all count — that is the real cost per won job.</li>
+<li><strong>A sky-high close rate is a pricing question.</strong> Winning almost everything can mean prices are low; pair this with the <a href="contractor-hourly-rate-calculator.html">hourly rate calculator</a> before celebrating.</li>
+<li><strong>Capacity caps the plan.</strong> If bids needed exceed the hours available to estimate them, the fix is close rate, job size, or fewer, better-fit bids — not longer weeks forever.</li>
+</ul>
+<h2>Win more of the bids you already write</h2>
+<p>Every estimate you have already sent is cheaper to revive than a new lead is to buy:</p>
+<p><a class="cta" href="https://tailgatepostco.gumroad.com/l/elujcg">Free estimate follow-up scripts</a>
+<a class="cta secondary" href="estimate-follow-up-guide.html">Estimate follow-up guide</a></p>
+<h2>Frequently asked questions</h2>
+<h3>How do I calculate my contractor close rate?</h3><p>Divide jobs won by bids submitted over the same period. Winning 20 of 80 bids is a 25% close rate. Count only bids you actually submitted, and use a long enough window that one slow month does not distort it.</p><h3>How many bids do I need to win a set number of jobs?</h3><p>Divide jobs wanted by your close rate as a decimal. Wanting 20 jobs at a 25% close rate means submitting about 80 bids. It is an average, not a guarantee for any single month.</p><h3>What does estimating time cost per won job?</h3><p>Multiply bids submitted by hours per estimate and by the value of that time, then divide by jobs won. At 80 bids, 1.5 hours each, and $75 per hour, estimating costs $9,000 to win 20 jobs, or $450 per won job.</p><h3>Is a higher close rate always better?</h3><p>Not by itself. A very high close rate can mean prices are too low or you only bid sure things, while a low rate can mean poor-fit leads or slow follow-up. Judge close rate together with job margin and lead quality.</p>
+<h2>Related free tools</h2>
+<p><a href="estimate-follow-up-guide.html">Estimate follow-up guide</a> · <a href="job-profit-margin-calculator.html">Job profit margin calculator</a> · <a href="contractor-break-even-calculator.html">Contractor break-even calculator</a> · <a href="index.html">Free calculators</a></p>
+</div></main>
+<footer><div class="wrap"><p>Tailgate Post Co. — practical templates and free tools for trades, hosts, landlords and makers. This page was prepared with AI assistance and reviewed for accuracy; it is general information, not financial advice. Your close rate and market decide your bid load.</p></div></footer>
+<script>
+function money(n){return (n<0?"-$":"$")+Math.abs(n).toLocaleString("en-US",{minimumFractionDigits:2,maximumFractionDigits:2});}
+function num(id){return Math.max(0,parseFloat(document.getElementById(id).value)||0);}
+function calc(){
+  var jobs=num("jobs"),rate=Math.min(100,num("rate"))/100,avg=num("avg"),hours=num("hours"),value=num("value");
+  var bids=rate>0?jobs/rate:0;
+  var esth=bids*hours, estcost=esth*value;
+  document.getElementById("bids").textContent=rate>0?bids.toFixed(1):"—";
+  document.getElementById("esth").textContent=rate>0?esth.toFixed(1):"—";
+  document.getElementById("estcost").textContent=rate>0?money(estcost):"—";
+  document.getElementById("perwon").textContent=(rate>0&&jobs>0)?money(estcost/jobs):"—";
+  document.getElementById("booked").textContent=money(jobs*avg);
+  document.getElementById("perbid").textContent=money(rate*avg);
+}
+["jobs","rate","avg","hours","value"].forEach(function(id){document.getElementById(id).addEventListener("input",calc);});
+calc();
+</script>
+</body></html>
