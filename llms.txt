@@ -38,3 +38,4 @@
 - Job Profit Margin Calculator: https://tailgatepostco.github.io/tailgate-tools/job-profit-margin-calculator.html
 - Missed-Call Text-Back Guide: https://tailgatepostco.github.io/tailgate-tools/missed-call-text-back-guide.html
 - Contractor Break-Even Calculator: https://tailgatepostco.github.io/tailgate-tools/contractor-break-even-calculator.html
+- Contractor Break-Even Guide: https://tailgatepostco.github.io/tailgate-tools/contractor-break-even-guide.html
