@@ -44,3 +44,4 @@
 - Contractor Close Rate Calculator: https://tailgatepostco.github.io/tailgate-tools/contractor-close-rate-calculator.html
 - Contractor Close Rate Guide: https://tailgatepostco.github.io/tailgate-tools/contractor-close-rate-guide.html
 - Minimum Service Call Fee Calculator: https://tailgatepostco.github.io/tailgate-tools/service-call-fee-calculator.html
+- Service Call Fee Guide: https://tailgatepostco.github.io/tailgate-tools/service-call-fee-guide.html
