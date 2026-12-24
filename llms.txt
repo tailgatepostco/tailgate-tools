@@ -19,3 +19,4 @@
 
 ## Store
 - [Tailgate Post Co. store](https://tailgatepostco.gumroad.com): free samples and paid template kits. Free samples are linked from each guide.
+- Estimate Follow-Up Script Generator: https://tailgatepostco.github.io/tailgate-tools/estimate-follow-up-script-generator.html

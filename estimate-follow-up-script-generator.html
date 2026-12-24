@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Free Estimate Follow-Up Script Generator for Trades | Tailgate Post Co.</title>
+<meta name="description" content="Generate polite, copy-ready estimate follow-up texts for day 2, 5, 10 and 21. Free, no signup, nothing you type is stored or sent.">
+<meta property="og:title" content="Free Estimate Follow-Up Script Generator">
+<meta property="og:description" content="Polite copy-ready follow-up texts for open estimates — generated in your browser, nothing stored.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://tailgatepostco.github.io/tailgate-tools/og-image.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Tailgate Post Co. — free calculators and practical guides for trades, hosts, landlords and makers">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://tailgatepostco.github.io/tailgate-tools/estimate-follow-up-script-generator.html">
+<meta property="og:url" content="https://tailgatepostco.github.io/tailgate-tools/estimate-follow-up-script-generator.html">
+<link rel="alternate" type="application/rss+xml" title="Tailgate Post Co. Free Guides" href="https://tailgatepostco.github.io/tailgate-tools/feed.xml">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Estimate Follow-Up Script Generator","url":"https://tailgatepostco.github.io/tailgate-tools/estimate-follow-up-script-generator.html","applicationCategory":"BusinessApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Tailgate Post Co."}}</script>
+<style>
+:root{--navy:#18202C;--orange:#D97720;--ink:#1c2430;--muted:#5a6572;--bg:#f7f5f1;--card:#fff;--line:#e3ded4}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+header{background:var(--navy);color:#fff;padding:2.2rem 1.25rem}.wrap{max-width:760px;margin:0 auto}
+.brand{font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;color:#f0b27a;margin:0 0 .6rem}h1{font-size:2rem;line-height:1.2;margin:0 0 .8rem}header p{color:#cfd6df;margin:0}
+main{padding:2rem 1.25rem 3rem}label{display:block;font-weight:600;margin:.9rem 0 .25rem}input{width:100%;padding:.65rem .8rem;border:1px solid var(--line);border-radius:8px;font-size:1rem;background:#fff}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1.1rem 1.25rem;margin:1rem 0}
+.script{background:#fbf7ef;border-left:4px solid var(--orange);padding:.9rem 1.1rem;border-radius:0 8px 8px 0;margin:.6rem 0}
+button,.cta{display:inline-block;background:var(--orange);color:#fff;border:0;text-decoration:none;font-weight:600;padding:.65rem 1.1rem;border-radius:8px;margin:.3rem .4rem .3rem 0;cursor:pointer;font-size:.95rem}
+.cta.secondary{background:var(--navy)}a{color:#b35c12}.muted{color:var(--muted)}footer{border-top:1px solid var(--line);padding:1.5rem 1.25rem;color:var(--muted);font-size:.9rem}
+</style></head><body>
+<header><div class="wrap"><p class="brand">Tailgate Post Co. — Free Tool</p>
+<h1>Estimate follow-up script generator</h1>
+<p>Type the basics once, get four polite follow-up messages — receipt check, budget option, scheduling nudge, and a clean close-out. Everything runs in your browser: nothing you type is stored or sent anywhere.</p></div></header>
+<main><div class="wrap">
+<div class="card">
+<label for="cust">Customer first name</label><input id="cust" placeholder="e.g. Maria" autocomplete="off">
+<label for="you">Your first name</label><input id="you" placeholder="e.g. Sam" autocomplete="off">
+<label for="co">Company</label><input id="co" placeholder="e.g. Sam's Plumbing" autocomplete="off">
+<label for="job">Job (short)</label><input id="job" placeholder="e.g. water heater replacement" autocomplete="off">
+<label for="phase">Smaller first phase (optional, for day 5)</label><input id="phase" placeholder="e.g. the repair first, replacement later" autocomplete="off">
+<label for="when">Real booking window (optional, for day 10)</label><input id="when" placeholder="e.g. the week of the 12th" autocomplete="off">
+<p class="muted">Only use a booking window that is actually true — never invent scarcity. Only follow up with people who asked you for an estimate, and stop immediately if they ask you to.</p>
+</div>
+<div id="out"></div>
+<div class="card"><h2>Want the full system?</h2>
+<p><strong>Free first:</strong> three ready-to-send follow-up scripts, no card required.</p>
+<p><a class="cta secondary" href="https://tailgatepostco.gumroad.com/l/elujcg">Get the 3 free scripts</a></p>
+<p><strong>The Estimate Follow-Up System ($39)</strong> — full cadence playbook, script library for text/email/voicemail, estimate tracker, and consent/opt-out guidance.</p>
+<p><a class="cta" href="https://tailgatepostco.gumroad.com/l/jsodhb">See the full system on Gumroad</a></p>
+<p class="muted">Prefer the walkthrough? Read the <a href="estimate-follow-up-guide.html">estimate follow-up guide</a> or run your numbers in the <a href="index.html#follow-up">free ROI calculator</a>. Prices as listed at time of writing; check Gumroad for current pricing. General business information, not legal advice.</p></div>
+</div></main>
+<footer><div class="wrap"><p>Tailgate Post Co. — free tools and template kits for local trades, hosts, landlords and makers. This page and its templates were created with AI assistance. No outcome is promised; results depend on your market, pricing and follow-through.</p></div></footer>
+<script>
+const $=id=>document.getElementById(id);
+function v(id,fallback){const s=$(id).value.trim();return s||fallback;}
+function scripts(){
+ const c=v('cust','[Name]'),y=v('you','[You]'),co=v('co','[Company]'),j=v('job','[job]'),ph=v('phase','a smaller first phase'),w=v('when','[timeframe]');
+ return [
+  ['Day 2 — receipt check',`Hi ${c}, it's ${y} from ${co} — just making sure the estimate for ${j} came through okay. Happy to walk through any line item. No rush on a decision.`],
+  ['Day 5 — budget option',`Hi ${c}, if the full ${j} is more than you planned to spend right now, I can split it into phases — ${ph} first, the rest when you're ready. Want me to price that version?`],
+  ['Day 10 — scheduling nudge',`Hi ${c}, I'm booking ${w} for ${j} work. If you'd like a spot held, I can pencil you in — and if timing's not right, no problem at all, just let me know.`],
+  ['Day 21 — polite close-out',`Hi ${c}, I'll close this estimate out on my end so I'm not bugging you. If ${j} comes back up, reply here and I'll refresh the pricing. Thanks for considering us.`]
+ ];
+}
+function render(){
+ const out=$('out');out.innerHTML='';
+ scripts().forEach(([title,text])=>{
+  const card=document.createElement('div');card.className='card';
+  const h=document.createElement('h2');h.textContent=title;card.appendChild(h);
+  const s=document.createElement('div');s.className='script';s.textContent=text;card.appendChild(s);
+  const b=document.createElement('button');b.type='button';b.textContent='Copy message';
+  b.onclick=async()=>{try{await navigator.clipboard.writeText(text);}catch(e){const t=document.createElement('textarea');t.value=text;document.body.appendChild(t);t.select();document.execCommand('copy');t.remove();}b.textContent='Copied';setTimeout(()=>b.textContent='Copy message',1500);};
+  card.appendChild(b);out.appendChild(card);
+ });
+}
+['cust','you','co','job','phase','when'].forEach(id=>$(id).addEventListener('input',render));
+render();
+</script></body></html>
