@@ -33,3 +33,4 @@
 - Booked-Call Script Generator: https://tailgatepostco.github.io/tailgate-tools/booked-call-script-generator.html
 - Contractor Hourly Rate Calculator: https://tailgatepostco.github.io/tailgate-tools/contractor-hourly-rate-calculator.html
 - Invoice Reminder Guide: https://tailgatepostco.github.io/tailgate-tools/invoice-reminder-guide.html
+- Job Profit Margin Calculator: https://tailgatepostco.github.io/tailgate-tools/job-profit-margin-calculator.html

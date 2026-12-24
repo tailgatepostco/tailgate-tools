@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Job Profit Margin Calculator for Contractors: Margin vs Markup | Tailgate Post Co.</title>
+<meta name="description" content="Free job profit margin calculator for contractors: enter the quoted price, labor, materials, and other job costs to see true profit, margin, markup, and the price needed for your target margin. No signup, nothing stored.">
+<meta property="og:title" content="Job Profit Margin Calculator for Contractors">
+<meta property="og:description" content="Quoted price minus real job costs — see your true margin, markup, and profit per labor hour. Free, no signup.">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://tailgatepostco.github.io/tailgate-tools/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{--navy:#18202C;--orange:#D97720;--ink:#1c2430;--muted:#5a6572;--bg:#f7f5f1;--card:#fff;--line:#e3ded4}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
+header{background:var(--navy);color:#fff;padding:2.2rem 1.25rem}header .wrap,main .wrap{max-width:760px;margin:0 auto}
+header .brand{font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;color:#f0b27a;margin:0 0 .6rem}
+h1{font-size:2rem;line-height:1.2;margin:0 0 .8rem}header p{color:#cfd6df;margin:0}
+main{padding:2rem 1.25rem 3rem}h2{font-size:1.35rem;margin:2.2rem 0 .6rem;color:var(--navy)}h3{font-size:1.05rem;margin:1.4rem 0 .4rem}
+p,li{font-size:1.02rem}.muted{color:var(--muted)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1.1rem 1.25rem;margin:1rem 0}
+label{display:block;font-weight:600;margin:.9rem 0 .25rem}input{width:100%;padding:.65rem .75rem;border:1px solid var(--line);border-radius:8px;font-size:1rem}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.8rem;margin:1rem 0}
+.stat{background:#fbf7ef;border:1px solid var(--line);border-radius:10px;padding:.9rem}.stat b{display:block;font-size:1.45rem;color:var(--navy)}.stat span{font-size:.88rem;color:var(--muted)}
+table{width:100%;border-collapse:collapse;margin:1rem 0;background:var(--card)}th,td{border:1px solid var(--line);padding:.6rem .75rem;text-align:left;font-size:.98rem}th{background:var(--navy);color:#fff}
+a{color:#b35c12}.cta{display:inline-block;background:var(--orange);color:#fff;text-decoration:none;font-weight:600;padding:.75rem 1.2rem;border-radius:8px;margin:.4rem .5rem .4rem 0}
+.cta.secondary{background:var(--navy)}
+footer{border-top:1px solid var(--line);padding:1.5rem 1.25rem;color:var(--muted);font-size:.9rem}footer .wrap{max-width:760px;margin:0 auto}
+</style>
+<link rel="canonical" href="https://tailgatepostco.github.io/tailgate-tools/job-profit-margin-calculator.html">
+<meta property="og:url" content="https://tailgatepostco.github.io/tailgate-tools/job-profit-margin-calculator.html">
+<link rel="alternate" type="application/rss+xml" title="Tailgate Post Co. free tools" href="https://tailgatepostco.github.io/tailgate-tools/feed.xml">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I calculate profit margin on a job?","acceptedAnswer":{"@type":"Answer","text":"Subtract all job costs (labor at a loaded rate, materials, and other direct costs) from the price, then divide the profit by the price. Margin is profit as a share of price, not of cost."}},{"@type":"Question","name":"What is the difference between margin and markup?","acceptedAnswer":{"@type":"Answer","text":"Markup is profit divided by cost; margin is profit divided by price. A 50 percent markup is a 33.3 percent margin, and a 20 percent markup is only a 16.7 percent margin."}},{"@type":"Question","name":"What labor rate should I use in job costing?","acceptedAnswer":{"@type":"Answer","text":"A loaded rate: wages plus payroll taxes, insurance, and benefits, and ideally an allocation for overhead. Costing your own labor at zero makes every job look profitable."}},{"@type":"Question","name":"How do I price a job for a target margin?","acceptedAnswer":{"@type":"Answer","text":"Divide total job cost by one minus the target margin. For a 30 percent margin, divide cost by 0.70. Adding 30 percent on top of cost gives a lower margin than 30 percent."}}]}</script>
+</head>
+<body>
+<header><div class="wrap"><p class="brand">Tailgate Post Co. — Free Calculators</p>
+<h1>Job profit margin calculator for contractors</h1>
+<p>Busy is not the same as profitable. Enter the quoted price and the real costs of one job — labor at a loaded rate, materials, everything else — and see the true margin before you commit, not after the invoice.</p></div></header>
+<main><div class="wrap">
+<div class="card">
+<label for="price">Quoted / invoiced price ($)</label>
+<input id="price" type="number" min="0" step="50" value="4800">
+<label for="hours">Labor hours on the job</label>
+<input id="hours" type="number" min="0" step="1" value="24">
+<label for="rate">Loaded labor rate ($/hour)</label>
+<input id="rate" type="number" min="0" step="5" value="65">
+<label for="materials">Materials ($)</label>
+<input id="materials" type="number" min="0" step="50" value="1400">
+<label for="other">Other job costs — permits, rentals, disposal, subs ($)</label>
+<input id="other" type="number" min="0" step="50" value="250">
+<label for="target">Target profit margin (%)</label>
+<input id="target" type="number" min="0" max="90" step="1" value="30">
+<div class="stats">
+<div class="stat"><b id="profit">—</b><span>job profit</span></div>
+<div class="stat"><b id="margin">—</b><span>profit margin (of price)</span></div>
+<div class="stat"><b id="markup">—</b><span>markup (on cost)</span></div>
+<div class="stat"><b id="perhour">—</b><span>profit per labor hour</span></div>
+<div class="stat"><b id="cost">—</b><span>total job cost</span></div>
+<div class="stat"><b id="needed">—</b><span>price needed for target margin</span></div>
+</div>
+<p class="muted">Estimate from your inputs, not a promise. If overhead is not inside your loaded labor rate, this margin is overstated — see below.</p>
+</div>
+<h2>The worked example (the defaults above)</h2>
+<p>Labor 24 hours × $65 = $1,560. Materials $1,400, other costs $250. Total cost <strong>$3,210</strong> on a $4,800 price, so profit is <strong>$1,590</strong> — a <strong>33.1% margin</strong>, a 49.5% markup, and $66.25 of profit per labor hour. To hit exactly a 30% margin on those costs, the price would be $3,210 ÷ 0.70 = <strong>$4,585.71</strong>.</p>
+<h2>Margin vs. markup — the expensive confusion</h2>
+<p>Markup divides profit by <em>cost</em>; margin divides profit by <em>price</em>. They are never the same number:</p>
+<table><tr><th>If you add this markup</th><th>You actually keep this margin</th></tr>
+<tr><td>10%</td><td>9.1%</td></tr>
+<tr><td>20%</td><td>16.7%</td></tr>
+<tr><td>30%</td><td>23.1%</td></tr>
+<tr><td>50%</td><td>33.3%</td></tr>
+<tr><td>100%</td><td>50.0%</td></tr></table>
+<p>Want a specific margin? Divide cost by (1 − margin). That is what the "price needed" figure above does.</p>
+<h2>Costing rules that keep the number honest</h2>
+<ul>
+<li><strong>Never cost your own labor at $0.</strong> Use a loaded rate — wages plus payroll taxes, insurance, and benefits. The <a href="contractor-hourly-rate-calculator.html">hourly rate calculator</a> builds that rate from your pay, overhead, and billable hours.</li>
+<li><strong>Count the hours the job actually takes</strong> — travel, setup, cleanup, and the callback you hope won't happen — not just time with tools in hand.</li>
+<li><strong>Materials at what you paid</strong>, including the extra trip and the wasted cut, not the estimate you wished for.</li>
+<li><strong>Run it twice: before quoting and after finishing.</strong> The gap between the two runs is your estimating lesson for the next job.</li>
+<li><strong>A thin margin is a decision, not an accident.</strong> Filling a slow week below target can be right; doing it without knowing the number is how busy shops go broke.</li>
+</ul>
+<h2>Protect the margin after you quote</h2>
+<p>A good margin on paper still leaks through unanswered calls, un-followed estimates, and late invoices. Start with the free tools and samples:</p>
+<p><a class="cta" href="https://tailgatepostco.gumroad.com/l/elujcg">Free estimate follow-up scripts</a>
+<a class="cta secondary" href="guides.html">All free guides and generators</a></p>
+<h2>Frequently asked questions</h2>
+<h3>How do I calculate profit margin on a job?</h3><p>Subtract all job costs (labor at a loaded rate, materials, and other direct costs) from the price, then divide the profit by the price. Margin is profit as a share of price, not of cost.</p>
+<h3>What is the difference between margin and markup?</h3><p>Markup is profit divided by cost; margin is profit divided by price. A 50% markup is a 33.3% margin, and a 20% markup is only a 16.7% margin.</p>
+<h3>What labor rate should I use in job costing?</h3><p>A loaded rate: wages plus payroll taxes, insurance, and benefits, and ideally an allocation for overhead. Costing your own labor at zero makes every job look profitable.</p>
+<h3>How do I price a job for a target margin?</h3><p>Divide total job cost by one minus the target margin. For a 30% margin, divide cost by 0.70. Adding 30% on top of cost gives a lower margin than 30%.</p>
+<h2>Related free tools</h2>
+<p><a href="contractor-hourly-rate-calculator.html">Contractor hourly rate calculator</a> · <a href="estimate-follow-up-guide.html">Estimate follow-up guide</a> · <a href="invoice-reminder-guide.html">Unpaid invoice reminder guide</a> · <a href="index.html">Free calculators</a></p>
+</div></main>
+<footer><div class="wrap"><p>Tailgate Post Co. — practical templates and free tools for trades, hosts, landlords and makers. This page was prepared with AI assistance and reviewed for accuracy; it is general information, not financial or tax advice. Your costs and market decide your prices.</p></div></footer>
+<script>
+function money(n){return (n<0?"-$":"$")+Math.abs(n).toLocaleString("en-US",{minimumFractionDigits:2,maximumFractionDigits:2});}
+function pct(n){return n.toFixed(1)+"%";}
+function num(id){return Math.max(0,parseFloat(document.getElementById(id).value)||0);}
+function calc(){
+  var price=num("price"), hours=num("hours"), rate=num("rate");
+  var cost=hours*rate+num("materials")+num("other");
+  var profit=price-cost;
+  var target=Math.min(90,num("target"))/100;
+  document.getElementById("profit").textContent=money(profit);
+  document.getElementById("margin").textContent=price>0?pct(profit/price*100):"—";
+  document.getElementById("markup").textContent=cost>0?pct(profit/cost*100):"—";
+  document.getElementById("perhour").textContent=hours>0?money(profit/hours):"—";
+  document.getElementById("cost").textContent=money(cost);
+  document.getElementById("needed").textContent=money(cost/(1-target));
+}
+["price","hours","rate","materials","other","target"].forEach(function(id){document.getElementById(id).addEventListener("input",calc);});
+calc();
+</script>
+</body></html>
