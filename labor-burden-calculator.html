@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Labor Burden Calculator: True Cost Per Billable Hour | Tailgate Post Co.</title>
+<meta name="description" content="Free labor burden calculator for contractors: wage, payroll taxes, workers comp, unemployment, benefits, and billable hours in — burden rate and true cost per billable hour out. No signup, nothing stored.">
+<meta property="og:title" content="Labor Burden Calculator">
+<meta property="og:description" content="A $28/hr tech does not cost $28 an hour. Find the true cost per billable hour. Free, no signup.">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://tailgatepostco.github.io/tailgate-tools/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{--navy:#18202C;--orange:#D97720;--ink:#1c2430;--muted:#5a6572;--bg:#f7f5f1;--card:#fff;--line:#e3ded4}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
+header{background:var(--navy);color:#fff;padding:2.2rem 1.25rem}header .wrap,main .wrap{max-width:760px;margin:0 auto}
+header .brand{font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;color:#f0b27a;margin:0 0 .6rem}
+h1{font-size:2rem;line-height:1.2;margin:0 0 .8rem}header p{color:#cfd6df;margin:0}
+main{padding:2rem 1.25rem 3rem}h2{font-size:1.35rem;margin:2.2rem 0 .6rem;color:var(--navy)}h3{font-size:1.05rem;margin:1.4rem 0 .4rem}
+p,li{font-size:1.02rem}.muted{color:var(--muted)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1.1rem 1.25rem;margin:1rem 0}
+label{display:block;font-weight:600;margin:.9rem 0 .25rem}input{width:100%;padding:.65rem .75rem;border:1px solid var(--line);border-radius:8px;font-size:1rem}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.8rem;margin:1rem 0}
+.stat{background:#fbf7ef;border:1px solid var(--line);border-radius:10px;padding:.9rem}.stat b{display:block;font-size:1.45rem;color:var(--navy)}.stat span{font-size:.88rem;color:var(--muted)}
+table{width:100%;border-collapse:collapse;margin:1rem 0;background:var(--card)}th,td{border:1px solid var(--line);padding:.6rem .75rem;text-align:left;font-size:.98rem}th{background:var(--navy);color:#fff}
+a{color:#b35c12}.cta{display:inline-block;background:var(--orange);color:#fff;text-decoration:none;font-weight:600;padding:.75rem 1.2rem;border-radius:8px;margin:.4rem .5rem .4rem 0}
+.cta.secondary{background:var(--navy)}
+footer{border-top:1px solid var(--line);padding:1.5rem 1.25rem;color:var(--muted);font-size:.9rem}footer .wrap{max-width:760px;margin:0 auto}
+</style>
+<link rel="canonical" href="https://tailgatepostco.github.io/tailgate-tools/labor-burden-calculator.html">
+<meta property="og:url" content="https://tailgatepostco.github.io/tailgate-tools/labor-burden-calculator.html">
+<link rel="alternate" type="application/rss+xml" title="Tailgate Post Co. free tools" href="https://tailgatepostco.github.io/tailgate-tools/feed.xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is labor burden?", "acceptedAnswer": {"@type": "Answer", "text": "Labor burden is everything an employee costs beyond the hourly wage: employer payroll taxes, workers comp, unemployment insurance, benefits, and paid time off. Divide total annual cost by billable hours to get the true cost per billable hour."}}, {"@type": "Question", "name": "How do I calculate my labor burden rate?", "acceptedAnswer": {"@type": "Answer", "text": "Add the percentage costs (payroll taxes, workers comp, unemployment) applied to annual wages, plus flat annual benefits. Divide that burden total by annual wages for the burden rate, then divide total cost by billable hours for the rate you must recover in pricing."}}, {"@type": "Question", "name": "Why divide by billable hours instead of paid hours?", "acceptedAnswer": {"@type": "Answer", "text": "Customers only pay for billable hours. Drive time, callbacks, training, and paid time off still cost money, so spreading total cost over billable hours shows what each sold hour must carry."}}, {"@type": "Question", "name": "What burden percentage is normal?", "acceptedAnswer": {"@type": "Answer", "text": "It varies widely by trade, state, and workers comp class. Use your own payroll reports and insurance bills rather than a benchmark; this calculator's defaults are illustrative only."}}]}</script>
+</head><body>
+<header><div class="wrap"><p class="brand">Tailgate Post Co. — Free Calculators</p>
+<h1>Labor burden calculator: what an employee really costs per billable hour</h1>
+<p>The wage is only the first line. Payroll taxes, workers comp, unemployment insurance, benefits, and paid-but-not-billable time ride on top — and customers only pay for billable hours. Enter your own figures to see the rate each sold hour has to carry.</p></div></header>
+<main><div class="wrap">
+<div class="card">
+<label for="wage">Hourly wage ($)</label><input id="wage" type="number" min="0" step="0.50" value="28">
+<label for="paid">Paid hours per year</label><input id="paid" type="number" min="0" step="40" value="2080">
+<label for="billable">Billable hours per year (after drive time, callbacks, PTO, training)</label><input id="billable" type="number" min="0" step="40" value="1560">
+<label for="payroll">Employer payroll taxes (% of wages)</label><input id="payroll" type="number" min="0" step="0.05" value="7.65">
+<label for="wc">Workers comp (% of wages)</label><input id="wc" type="number" min="0" step="0.5" value="8">
+<label for="ui">Unemployment insurance (% of wages)</label><input id="ui" type="number" min="0" step="0.1" value="2.5">
+<label for="benefits">Benefits and other flat costs per year — health, retirement match, phone, uniforms ($)</label><input id="benefits" type="number" min="0" step="100" value="4200">
+<div class="stats">
+<div class="stat"><b id="perbillable">—</b><span>true cost / billable hour</span></div>
+<div class="stat"><b id="rate">—</b><span>labor burden rate</span></div>
+<div class="stat"><b id="total">—</b><span>total annual cost</span></div>
+<div class="stat"><b id="burden">—</b><span>annual burden dollars</span></div>
+<div class="stat"><b id="perpaid">—</b><span>cost / paid hour</span></div>
+<div class="stat"><b id="gap">—</b><span>above the wage, per billable hour</span></div>
+</div>
+<p class="muted">Estimate from your inputs, not payroll or tax advice. Defaults are illustrative — replace every percentage with your own payroll reports and insurance bills, which vary by state, trade, and workers comp class.</p>
+</div>
+<h2>The worked example (the defaults above)</h2>
+<p>A tech at $28/hr for 2,080 paid hours earns <strong>$58,240</strong> in wages. Payroll taxes, workers comp, and unemployment at a combined 18.15% add $10,570.56, and $4,200 of benefits brings burden to <strong>$14,770.56</strong> — a <strong>25.4%</strong> burden rate and <strong>$73,010.56</strong> total annual cost. Spread over 1,560 billable hours, that is <strong>$46.80 per billable hour</strong>, or $18.80 above the wage. Price labor at $28 and every sold hour starts $18.80 underwater before overhead or profit.</p>
+<h2>Workers comp class moves the number fast</h2>
+<table><tr><th>Workers comp</th><th>Total annual cost</th><th>Burden rate</th><th>Cost / billable hour</th></tr>
+<tr><td>3% of wages</td><td>$70,098.56</td><td>20.4%</td><td>$44.93</td></tr>
+<tr><td>8% of wages</td><td>$73,010.56</td><td>25.4%</td><td>$46.80</td></tr>
+<tr><td>15% of wages</td><td>$77,087.36</td><td>32.4%</td><td>$49.41</td></tr></table>
+<p>Same tech, same wage — the comp class alone swings the billable-hour cost by $4.48. Roofing and tree work do not carry office rates, and a single claim can move your modifier. Feed the result into the <a href="contractor-hourly-rate-calculator.html">hourly rate calculator</a> as your labor cost, and check finished jobs with the <a href="job-profit-margin-calculator.html">job profit margin calculator</a>.</p>
+<h2>Rules that keep the number honest</h2>
+<ul>
+<li><strong>Billable hours are the denominator that matters.</strong> Cost per paid hour ($35.10 in the example) flatters you; customers never buy the drive time.</li>
+<li><strong>Paid time off is already in paid hours.</strong> If PTO sits inside the 2,080, do not add it again as a benefit line.</li>
+<li><strong>Use actual percentages, not benchmarks.</strong> Your payroll provider and comp audit already know your rates; a generic table does not.</li>
+<li><strong>Overtime changes the math.</strong> Premium hours raise wages faster than billable output; run a separate pass if overtime is routine.</li>
+<li><strong>Burden is not overhead.</strong> Rent, trucks, and software still need recovering on top — that is what the <a href="contractor-break-even-calculator.html">break-even calculator</a> is for.</li>
+</ul>
+<h2>Price the hour you actually sell</h2>
+<p>Once labor cost is real, the next leaks are unanswered calls and un-followed estimates:</p>
+<p><a class="cta" href="https://tailgatepostco.gumroad.com/l/elujcg">Free estimate follow-up scripts</a>
+<a class="cta secondary" href="guides.html">All free guides and generators</a></p>
+<h2>Frequently asked questions</h2>
+<h3>What is labor burden?</h3><p>Labor burden is everything an employee costs beyond the hourly wage: employer payroll taxes, workers comp, unemployment insurance, benefits, and paid time off. Divide total annual cost by billable hours to get the true cost per billable hour.</p><h3>How do I calculate my labor burden rate?</h3><p>Add the percentage costs (payroll taxes, workers comp, unemployment) applied to annual wages, plus flat annual benefits. Divide that burden total by annual wages for the burden rate, then divide total cost by billable hours for the rate you must recover in pricing.</p><h3>Why divide by billable hours instead of paid hours?</h3><p>Customers only pay for billable hours. Drive time, callbacks, training, and paid time off still cost money, so spreading total cost over billable hours shows what each sold hour must carry.</p><h3>What burden percentage is normal?</h3><p>It varies widely by trade, state, and workers comp class. Use your own payroll reports and insurance bills rather than a benchmark; this calculator's defaults are illustrative only.</p>
+<h2>Related free tools</h2>
+<p><a href="contractor-hourly-rate-calculator.html">Contractor hourly rate calculator</a> · <a href="job-profit-margin-calculator.html">Job profit margin calculator</a> · <a href="contractor-break-even-calculator.html">Contractor break-even calculator</a> · <a href="index.html">Free calculators</a></p>
+</div></main>
+<footer><div class="wrap"><p>Tailgate Post Co. — practical templates and free tools for trades, hosts, landlords and makers. This page was prepared with AI assistance and reviewed for accuracy; it is general information, not financial, payroll, or tax advice. Your costs and market decide your prices.</p></div></footer>
+<script>
+function money(n){return (n<0?"-$":"$")+Math.abs(n).toLocaleString("en-US",{minimumFractionDigits:2,maximumFractionDigits:2});}
+function num(id){return Math.max(0,parseFloat(document.getElementById(id).value)||0);}
+function calc(){
+  var wage=num("wage"),paid=num("paid"),billable=num("billable");
+  var wages=wage*paid;
+  var burden=wages*(num("payroll")+num("wc")+num("ui"))/100+num("benefits");
+  var total=wages+burden;
+  document.getElementById("total").textContent=money(total);
+  document.getElementById("burden").textContent=money(burden);
+  document.getElementById("rate").textContent=wages>0?(burden/wages*100).toFixed(1)+"%":"—";
+  document.getElementById("perpaid").textContent=paid>0?money(total/paid):"—";
+  document.getElementById("perbillable").textContent=billable>0?money(total/billable):"—";
+  document.getElementById("gap").textContent=billable>0?money(total/billable-wage):"—";
+}
+["wage","paid","billable","payroll","wc","ui","benefits"].forEach(function(id){document.getElementById(id).addEventListener("input",calc);});
+calc();
+</script>
+</body></html>
