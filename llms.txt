@@ -42,3 +42,4 @@
 - Labor Burden Calculator: https://tailgatepostco.github.io/tailgate-tools/labor-burden-calculator.html
 - Labor Burden Guide: https://tailgatepostco.github.io/tailgate-tools/labor-burden-guide.html
 - Contractor Close Rate Calculator: https://tailgatepostco.github.io/tailgate-tools/contractor-close-rate-calculator.html
+- Contractor Close Rate Guide: https://tailgatepostco.github.io/tailgate-tools/contractor-close-rate-guide.html
