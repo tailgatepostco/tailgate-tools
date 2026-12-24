@@ -24,3 +24,4 @@
 - Missed-Call Text-Back Script Generator: https://tailgatepostco.github.io/tailgate-tools/missed-call-text-back-generator.html
 - Past-Customer Win-Back Message Generator: https://tailgatepostco.github.io/tailgate-tools/win-back-message-generator.html
 - Maintenance Plan Pitch Script Generator: https://tailgatepostco.github.io/tailgate-tools/maintenance-plan-script-generator.html
+- Trades Social Media Post Generator: https://tailgatepostco.github.io/tailgate-tools/trades-social-post-generator.html
