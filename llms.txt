@@ -46,3 +46,4 @@
 - Minimum Service Call Fee Calculator: https://tailgatepostco.github.io/tailgate-tools/service-call-fee-calculator.html
 - Service Call Fee Guide: https://tailgatepostco.github.io/tailgate-tools/service-call-fee-guide.html
 - Material Markup Calculator: https://tailgatepostco.github.io/tailgate-tools/material-markup-calculator.html
+- Material Markup Guide: https://tailgatepostco.github.io/tailgate-tools/material-markup-guide.html
