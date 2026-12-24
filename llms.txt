@@ -3,7 +3,7 @@
 > Free calculators and plain-English guides for local trades, home-service businesses, short-term rental hosts, small landlords, and handmade sellers. No email wall. Content is AI-assisted and disclosed on each page; calculators use the reader's own inputs and make no income promises.
 
 ## Calculators
-- [Free calculators](https://tailgatepostco.github.io/tailgate-tools/): fifteen calculators covering estimate follow-up, maintenance-plan pricing, STR fee repricing, handmade pricing, missed calls, rental vacancy, past-customer win-back, social post time, review pace, contractor hourly rate, job profit margin, contractor break-even, labor burden, contractor close rate, and minimum service call fee.
+- [Free calculators](https://tailgatepostco.github.io/tailgate-tools/): sixteen calculators covering estimate follow-up, maintenance-plan pricing, STR fee repricing, handmade pricing, missed calls, rental vacancy, past-customer win-back, social post time, review pace, contractor hourly rate, job profit margin, contractor break-even, labor burden, contractor close rate, minimum service call fee, and material markup vs margin.
 
 ## Guides
 - [Guides hub](https://tailgatepostco.github.io/tailgate-tools/guides.html): all guides in one place.
@@ -45,3 +45,4 @@
 - Contractor Close Rate Guide: https://tailgatepostco.github.io/tailgate-tools/contractor-close-rate-guide.html
 - Minimum Service Call Fee Calculator: https://tailgatepostco.github.io/tailgate-tools/service-call-fee-calculator.html
 - Service Call Fee Guide: https://tailgatepostco.github.io/tailgate-tools/service-call-fee-guide.html
+- Material Markup Calculator: https://tailgatepostco.github.io/tailgate-tools/material-markup-calculator.html
