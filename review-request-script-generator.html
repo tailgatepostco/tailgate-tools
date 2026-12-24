@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Free Review Request Script Generator for Local Businesses | Tailgate Post Co.</title>
+<meta name="description" content="Generate polite, copy-ready review request texts and emails, plus reply templates. Free, no signup, nothing you type is stored or sent. Ask every customer — no gating, no incentives.">
+<meta property="og:title" content="Free Review Request Script Generator">
+<meta property="og:description" content="Copy-ready review ask texts, a gentle reminder, and reply templates — generated in your browser, nothing stored.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://tailgatepostco.github.io/tailgate-tools/og-image.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Tailgate Post Co. — free calculators and practical guides for trades, hosts, landlords and makers">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://tailgatepostco.github.io/tailgate-tools/review-request-script-generator.html">
+<meta property="og:url" content="https://tailgatepostco.github.io/tailgate-tools/review-request-script-generator.html">
+<link rel="alternate" type="application/rss+xml" title="Tailgate Post Co. Free Guides" href="https://tailgatepostco.github.io/tailgate-tools/feed.xml">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Review Request Script Generator","url":"https://tailgatepostco.github.io/tailgate-tools/review-request-script-generator.html","applicationCategory":"BusinessApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Tailgate Post Co."}}</script>
+<style>
+:root{--navy:#18202C;--orange:#D97720;--ink:#1c2430;--muted:#5a6572;--bg:#f7f5f1;--card:#fff;--line:#e3ded4}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+header{background:var(--navy);color:#fff;padding:2.2rem 1.25rem}.wrap{max-width:760px;margin:0 auto}
+.brand{font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;color:#f0b27a;margin:0 0 .6rem}h1{font-size:2rem;line-height:1.2;margin:0 0 .8rem}header p{color:#cfd6df;margin:0}
+main{padding:2rem 1.25rem 3rem}label{display:block;font-weight:600;margin:.9rem 0 .25rem}input{width:100%;padding:.65rem .8rem;border:1px solid var(--line);border-radius:8px;font-size:1rem;background:#fff}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1.1rem 1.25rem;margin:1rem 0}
+.script{background:#fbf7ef;border-left:4px solid var(--orange);padding:.9rem 1.1rem;border-radius:0 8px 8px 0;margin:.6rem 0;white-space:pre-line}
+button,.cta{display:inline-block;background:var(--orange);color:#fff;border:0;text-decoration:none;font-weight:600;padding:.65rem 1.1rem;border-radius:8px;margin:.3rem .4rem .3rem 0;cursor:pointer;font-size:.95rem}
+.cta.secondary{background:var(--navy)}a{color:#b35c12}.muted{color:var(--muted)}footer{border-top:1px solid var(--line);padding:1.5rem 1.25rem;color:var(--muted);font-size:.9rem}
+</style></head><body>
+<header><div class="wrap"><p class="brand">Tailgate Post Co. — Free Tool</p>
+<h1>Review request script generator</h1>
+<p>Type the basics once, get a same-day ask text, an email version, one gentle reminder, and two reply templates. Everything runs in your browser: nothing you type is stored or sent anywhere.</p></div></header>
+<main><div class="wrap">
+<div class="card">
+<label for="cust">Customer first name</label><input id="cust" placeholder="e.g. Maria" autocomplete="off">
+<label for="you">Your first name</label><input id="you" placeholder="e.g. Sam" autocomplete="off">
+<label for="co">Company</label><input id="co" placeholder="e.g. Sam's Plumbing" autocomplete="off">
+<label for="job">Job just finished (short)</label><input id="job" placeholder="e.g. water heater replacement" autocomplete="off">
+<label for="link">Your direct Google review link</label><input id="link" placeholder="Paste your review link" autocomplete="off">
+<p class="muted">Ask <strong>every</strong> customer the same way. Do not screen for happy customers first (review gating), do not offer discounts or gifts for reviews, and do not tell customers what rating to leave — all of that violates Google policy and can get reviews removed. One reminder maximum, then stop.</p>
+</div>
+<div id="out"></div>
+<div class="card"><h2>Want the full system?</h2>
+<p><strong>Free first:</strong> the GBP checklist, no card required.</p>
+<p><a class="cta secondary" href="https://tailgatepostco.gumroad.com/l/awyiuka">Get the free GBP checklist</a></p>
+<p><strong>The GBP + Reviews Engine ($29)</strong> — profile setup checklist, per-trade profile guidance, the ask-and-reply system, a posts/Q&amp;A cadence, compliance red flags, and a review tracker.</p>
+<p><a class="cta" href="https://tailgatepostco.gumroad.com/l/uigqw">See the full system on Gumroad</a></p>
+<p class="muted">Prefer the walkthrough? Read the <a href="google-reviews-guide.html">Google reviews guide</a> or check your pace in the <a href="index.html">free review-pace calculator</a>. Prices as listed at time of writing; check Gumroad for current pricing. General business information, not legal advice. No review count or rating outcome is promised.</p></div>
+</div></main>
+<footer><div class="wrap"><p>Tailgate Post Co. — free tools and template kits for local trades, hosts, landlords and makers. This page and its templates were created with AI assistance. No outcome is promised; results depend on your market, pricing and follow-through.</p></div></footer>
+<script>
+const $=id=>document.getElementById(id);
+function v(id,fallback){const s=$(id).value.trim();return s||fallback;}
+function scripts(){
+ const c=v('cust','[Name]'),y=v('you','[You]'),co=v('co','[Company]'),j=v('job','[job]'),l=v('link','[your review link]');
+ return [
+  ['Same-day ask — text',`Hi ${c}, it's ${y} from ${co}. Thanks for having us out for the ${j} today. If you have a minute, an honest Google review really helps a small crew like ours: ${l} — either way, thanks for the work.`],
+  ['Same-day ask — email',`Subject: Thanks, ${c} — one quick favour\n\nHi ${c},\n\nThanks for choosing ${co} for the ${j}. We ask every customer the same thing: if you have a minute, please leave an honest Google review about how it went — good or bad, we read every one and use them to get better.\n\nLeave a review: ${l}\n\nThanks again,\n${y}\n${co}`],
+  ['One gentle reminder (3–5 days later, then stop)',`Hi ${c}, ${y} from ${co} — no pressure at all, just floating my note from earlier this week back up. If you meant to leave a review for the ${j}, here's the link: ${l}. If not, no worries and I won't ask again.`],
+  ['Reply template — positive review',`Thank you, ${c} — glad the ${j} went well. We appreciate you taking the time to say so, and we're here if you need us again. — ${y}, ${co}`],
+  ['Reply template — critical review',`${c}, thank you for telling us plainly — I'm sorry the ${j} fell short of what you expected. I'd like to understand what happened and make it right where we can. Please call or reply here and ask for ${y}. — ${co}`]
+ ];
+}
+function render(){
+ const out=$('out');out.innerHTML='';
+ scripts().forEach(([title,text])=>{
+  const card=document.createElement('div');card.className='card';
+  const h=document.createElement('h2');h.textContent=title;card.appendChild(h);
+  const s=document.createElement('div');s.className='script';s.textContent=text;card.appendChild(s);
+  const b=document.createElement('button');b.type='button';b.textContent='Copy message';
+  b.onclick=async()=>{try{await navigator.clipboard.writeText(text);}catch(e){const t=document.createElement('textarea');t.value=text;document.body.appendChild(t);t.select();document.execCommand('copy');t.remove();}b.textContent='Copied';setTimeout(()=>b.textContent='Copy message',1500);};
+  card.appendChild(b);out.appendChild(card);
+ });
+}
+['cust','you','co','job','link'].forEach(id=>$(id).addEventListener('input',render));
+render();
+</script></body></html>
