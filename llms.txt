@@ -50,3 +50,4 @@
 - Retainage Calculator: https://tailgatepostco.github.io/tailgate-tools/retainage-calculator.html
 - Retainage Guide: https://tailgatepostco.github.io/tailgate-tools/retainage-guide.html
 - Change Order Calculator: https://tailgatepostco.github.io/tailgate-tools/change-order-calculator.html
+- Change Order Guide: https://tailgatepostco.github.io/tailgate-tools/change-order-guide.html
