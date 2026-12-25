@@ -52,3 +52,4 @@
 - Change Order Calculator: https://tailgatepostco.github.io/tailgate-tools/change-order-calculator.html
 - Change Order Guide: https://tailgatepostco.github.io/tailgate-tools/change-order-guide.html
 - Deposit & Payment Schedule Calculator: https://tailgatepostco.github.io/tailgate-tools/deposit-payment-schedule-calculator.html
+- Deposit & Payment Schedule Guide: https://tailgatepostco.github.io/tailgate-tools/deposit-payment-schedule-guide.html
