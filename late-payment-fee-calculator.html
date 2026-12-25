@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contractor Late Payment Fee Calculator | Tailgate Post Co.</title>
+<meta name="description" content="Free late payment fee calculator for contractors: overdue invoice, monthly interest rate, and days late in — interest accrued, per-day cost, total due, and flat-fee comparison out. No signup, nothing stored.">
+<meta property="og:title" content="Late Payment Fee Calculator for Contractors">
+<meta property="og:description" content="$8,400 at 1.5% per month for 47 days late accrues $197.40 — $4.20 a day. Calculate interest, total due, and the flat-fee alternative free.">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://tailgatepostco.github.io/tailgate-tools/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{--navy:#18202C;--orange:#D97720;--ink:#1c2430;--muted:#5a6572;--bg:#f7f5f1;--card:#fff;--line:#e3ded4}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
+header{background:var(--navy);color:#fff;padding:2.2rem 1.25rem}header .wrap,main .wrap{max-width:760px;margin:0 auto}
+header .brand{font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;color:#f0b27a;margin:0 0 .6rem}
+h1{font-size:2rem;line-height:1.2;margin:0 0 .8rem}header p{color:#cfd6df;margin:0}
+main{padding:2rem 1.25rem 3rem}h2{font-size:1.35rem;margin:2.2rem 0 .6rem;color:var(--navy)}h3{font-size:1.05rem;margin:1.4rem 0 .4rem}
+p,li{font-size:1.02rem}.muted{color:var(--muted)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1.1rem 1.25rem;margin:1rem 0}
+label{display:block;font-weight:600;margin:.9rem 0 .25rem}input{width:100%;padding:.65rem .75rem;border:1px solid var(--line);border-radius:8px;font-size:1rem}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.8rem;margin:1rem 0}
+.stat{background:#fbf7ef;border:1px solid var(--line);border-radius:10px;padding:.9rem}.stat b{display:block;font-size:1.45rem;color:var(--navy)}.stat span{font-size:.88rem;color:var(--muted)}
+table{width:100%;border-collapse:collapse;margin:1rem 0;background:var(--card)}th,td{border:1px solid var(--line);padding:.6rem .75rem;text-align:left;font-size:.98rem}th{background:var(--navy);color:#fff}
+a{color:#b35c12}.cta{display:inline-block;background:var(--orange);color:#fff;text-decoration:none;font-weight:600;padding:.75rem 1.2rem;border-radius:8px;margin:.4rem .5rem .4rem 0}
+.cta.secondary{background:var(--navy)}
+footer{border-top:1px solid var(--line);padding:1.5rem 1.25rem;color:var(--muted);font-size:.9rem}footer .wrap{max-width:760px;margin:0 auto}
+</style>
+<link rel="canonical" href="https://tailgatepostco.github.io/tailgate-tools/late-payment-fee-calculator.html">
+<meta property="og:url" content="https://tailgatepostco.github.io/tailgate-tools/late-payment-fee-calculator.html">
+<link rel="alternate" type="application/rss+xml" title="Tailgate Post Co. free tools" href="https://tailgatepostco.github.io/tailgate-tools/feed.xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do you calculate a late payment fee on an invoice?", "acceptedAnswer": {"@type": "Answer", "text": "Multiply the overdue amount by the monthly rate, then by days late divided by 30 for simple interest. Example: $8,400 at 1.5% per month for 47 days is $8,400 x 0.015 x 47/30 = $197.40, for a total due of $8,597.40. Only charge a fee your contract actually provides for and local law allows."}}, {"@type": "Question", "name": "Is 1.5% per month the same as 18% per year?", "acceptedAnswer": {"@type": "Answer", "text": "As a simple rate, 1.5% x 12 = 18% per year. The day-count basis changes the cents: $8,400 for 47 days is $197.40 on a monthly/30 basis and $194.70 at 18% divided by 365 days. Use the basis your contract states."}}, {"@type": "Question", "name": "Flat late fee or monthly interest \u2014 which is bigger?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on how late payment is. A flat 5% fee on $8,400 is $420 immediately, while 1.5% monthly interest reaches $197.40 at 47 days and $378.00 at 90 days. Compare both before choosing contract language, and check any legal cap."}}, {"@type": "Question", "name": "Can I add a late fee if the contract never mentioned one?", "acceptedAnswer": {"@type": "Answer", "text": "Do not assume so. Late fees and interest usually need to be agreed in advance, and rules and caps vary by state, customer type, and contract. This calculator is arithmetic only, not legal advice \u2014 check your contract and local rules before invoicing a fee."}}]}</script>
+</head><body>
+<header><div class="wrap"><p class="brand">Tailgate Post Co. — Free Calculators</p>
+<h1>Late payment fee calculator: what an overdue invoice accrues</h1>
+<p>An unpaid invoice is an interest-free loan to your customer. This calculator turns the overdue amount, your contract's monthly rate, and days late into interest accrued, the per-day cost of waiting, and the total due — plus what a flat percentage fee would charge instead.</p></div></header>
+<main><div class="wrap">
+<div class="card">
+<label for="amount">Overdue invoice amount ($)</label><input id="amount" type="number" min="0" step="50" value="8400">
+<label for="rate">Late interest rate (% per month, simple)</label><input id="rate" type="number" min="0" step="0.25" value="1.5">
+<label for="days">Days late (past due date)</label><input id="days" type="number" min="0" step="1" value="47">
+<label for="grace">Grace period before interest starts (days)</label><input id="grace" type="number" min="0" step="1" value="0">
+<label for="flat">Flat late fee alternative (% of invoice, for comparison)</label><input id="flat" type="number" min="0" step="0.5" value="5">
+<div class="stats">
+<div class="stat"><b id="interest">—</b><span>interest accrued</span></div>
+<div class="stat"><b id="perday">—</b><span>cost per extra day late</span></div>
+<div class="stat"><b id="total">—</b><span>total due now</span></div>
+<div class="stat"><b id="flatamt">—</b><span>flat fee instead</span></div>
+<div class="stat"><b id="billable">—</b><span>billable days after grace</span></div>
+<div class="stat"><b id="annual">—</b><span>simple annual equivalent</span></div>
+</div>
+<p class="muted" id="warn">Simple interest on a monthly/30 day-count basis. Only charge what your contract provides for and local law allows — this is arithmetic, not legal advice.</p>
+</div>
+<h2>The worked example (the defaults above)</h2>
+<p>An <strong>$8,400</strong> invoice at <strong>1.5% per month</strong> accrues $8,400 × 0.015 = $126.00 per 30 days, or <strong>$4.20 per day</strong>. At <strong>47 days late</strong> that is $4.20 × 47 = <strong>$197.40</strong> of interest, for a total due of <strong>$8,597.40</strong>. A flat 5% late fee would charge $420.00 on day one — more than double the interest at 47 days, and still more than the $378.00 of interest at 90 days.</p>
+<h2>Same $8,400 invoice, longer waits</h2>
+<table><tr><th>Days late</th><th>Interest at 1.5%/month</th><th>Total due</th></tr>
+<tr><td>30</td><td>$126.00</td><td>$8,526.00</td></tr>
+<tr><td>47</td><td>$197.40</td><td>$8,597.40</td></tr>
+<tr><td>60</td><td>$252.00</td><td>$8,652.00</td></tr>
+<tr><td>90</td><td>$378.00</td><td>$8,778.00</td></tr></table>
+<p class="muted">Rate choice matters as much as patience: at 47 days, 1% monthly accrues $131.60 and 2% accrues $263.20 on the same invoice. Whatever rate you pick belongs in the contract before work starts, not invented on the overdue invoice.</p>
+<h2>Rules before you charge a cent</h2>
+<ul>
+<li><strong>Contract first.</strong> The rate, grace period, and when interest starts should be in the signed agreement; a fee that appears only after payment is late invites a dispute you may lose.</li>
+<li><strong>Check caps.</strong> Maximum late fees and interest vary by state and by residential vs. commercial work. This page does not know your rules.</li>
+<li><strong>State the day-count basis.</strong> Monthly/30 and annual/365 differ by a few dollars ($197.40 vs. $194.70 in the example) — pick one in the contract so the math is never the argument.</li>
+<li><strong>Remind before you penalize.</strong> A dated reminder with the amount, due date, and accrued interest collects better than a surprise. Use the <a href="invoice-reminder-generator.html">invoice reminder generator</a> and the <a href="invoice-reminder-guide.html">invoice reminder guide</a>.</li>
+<li><strong>Prevent the next one.</strong> A <a href="deposit-payment-schedule-calculator.html">deposit and milestone schedule</a> shrinks the amount that can ever sit overdue at the end.</li>
+</ul>
+<h2>Frequently asked questions</h2>
+<h3>How do you calculate a late payment fee on an invoice?</h3><p>Multiply the overdue amount by the monthly rate, then by days late divided by 30 for simple interest. Example: $8,400 at 1.5% per month for 47 days is $8,400 x 0.015 x 47/30 = $197.40, for a total due of $8,597.40. Only charge a fee your contract actually provides for and local law allows.</p><h3>Is 1.5% per month the same as 18% per year?</h3><p>As a simple rate, 1.5% x 12 = 18% per year. The day-count basis changes the cents: $8,400 for 47 days is $197.40 on a monthly/30 basis and $194.70 at 18% divided by 365 days. Use the basis your contract states.</p><h3>Flat late fee or monthly interest — which is bigger?</h3><p>It depends on how late payment is. A flat 5% fee on $8,400 is $420 immediately, while 1.5% monthly interest reaches $197.40 at 47 days and $378.00 at 90 days. Compare both before choosing contract language, and check any legal cap.</p><h3>Can I add a late fee if the contract never mentioned one?</h3><p>Do not assume so. Late fees and interest usually need to be agreed in advance, and rules and caps vary by state, customer type, and contract. This calculator is arithmetic only, not legal advice — check your contract and local rules before invoicing a fee.</p>
+<h2>Related free tools</h2>
+<p><a href="invoice-reminder-generator.html">Invoice reminder generator</a> · <a href="deposit-payment-schedule-calculator.html">Deposit &amp; payment schedule calculator</a> · <a href="guides.html">All free guides</a> · <a href="./">All free calculators</a></p>
+<p><a class="cta" href="https://tailgatepostco.gumroad.com/l/pzcvf">Free booked-call sample</a> <a class="cta secondary" href="https://tailgatepostco.gumroad.com/">Browse the Tailgate Post Co. store</a></p>
+</div></main>
+<footer><div class="wrap"><p>Tailgate Post Co. — practical templates and free tools for trades, hosts, landlords and makers. This page was prepared with AI assistance and reviewed for accuracy; it is general information, not legal or financial advice. Late-fee rules vary — check your contract and local rules.</p></div></footer>
+<script>
+const $=id=>document.getElementById(id);
+const money=n=>'$'+n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
+function calc(){
+ const amount=Math.max(0,+$('amount').value||0);
+ const rate=Math.max(0,+$('rate').value||0)/100;
+ const days=Math.max(0,Math.round(+$('days').value||0));
+ const grace=Math.max(0,Math.round(+$('grace').value||0));
+ const flat=Math.max(0,+$('flat').value||0)/100;
+ const billable=Math.max(0,days-grace);
+ const perday=amount*rate/30;
+ const interest=perday*billable;
+ $('interest').textContent=money(interest);
+ $('perday').textContent=money(perday);
+ $('total').textContent=money(amount+interest);
+ $('flatamt').textContent=money(amount*flat);
+ $('billable').textContent=billable;
+ $('annual').textContent=(rate*1200).toFixed(1)+'%';
+ $('warn').textContent=billable===0&&days>0?'Still inside the grace period — no interest accrues yet. Simple interest, monthly/30 basis; only charge what your contract and local law allow.':'Simple interest on a monthly/30 day-count basis. Only charge what your contract provides for and local law allows — this is arithmetic, not legal advice.';
+}
+document.querySelectorAll('input').forEach(i=>i.addEventListener('input',calc));calc();
+</script>
+</body></html>
