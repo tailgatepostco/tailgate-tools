@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Equipment Rent vs Buy Calculator for Contractors | Tailgate Post Co.</title>
+<meta name="description" content="Free rent vs buy calculator for contractor equipment: purchase price, rental rate, months used per year, ownership costs, life, and resale in — annual cost of each, break-even usage, and payback out. No signup, nothing stored.">
+<meta property="og:title" content="Equipment Rent vs Buy Calculator for Contractors">
+<meta property="og:description" content="An $18,500 machine used 3 months a year: $4,350/year to rent vs about $3,197.86/year to own. Break-even is 2.21 months of use a year. Calculate yours free.">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://tailgatepostco.github.io/tailgate-tools/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{--navy:#18202C;--orange:#D97720;--ink:#1c2430;--muted:#5a6572;--bg:#f7f5f1;--card:#fff;--line:#e3ded4}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
+header{background:var(--navy);color:#fff;padding:2.2rem 1.25rem}header .wrap,main .wrap{max-width:760px;margin:0 auto}
+header .brand{font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;color:#f0b27a;margin:0 0 .6rem}
+h1{font-size:2rem;line-height:1.2;margin:0 0 .8rem}header p{color:#cfd6df;margin:0}
+main{padding:2rem 1.25rem 3rem}h2{font-size:1.35rem;margin:2.2rem 0 .6rem;color:var(--navy)}h3{font-size:1.05rem;margin:1.4rem 0 .4rem}
+p,li{font-size:1.02rem}.muted{color:var(--muted)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1.1rem 1.25rem;margin:1rem 0}
+label{display:block;font-weight:600;margin:.9rem 0 .25rem}input{width:100%;padding:.65rem .75rem;border:1px solid var(--line);border-radius:8px;font-size:1rem}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.8rem;margin:1rem 0}
+.stat{background:#fbf7ef;border:1px solid var(--line);border-radius:10px;padding:.9rem}.stat b{display:block;font-size:1.45rem;color:var(--navy)}.stat span{font-size:.88rem;color:var(--muted)}
+table{width:100%;border-collapse:collapse;margin:1rem 0;background:var(--card)}th,td{border:1px solid var(--line);padding:.6rem .75rem;text-align:left;font-size:.98rem}th{background:var(--navy);color:#fff}
+a{color:#b35c12}.cta{display:inline-block;background:var(--orange);color:#fff;text-decoration:none;font-weight:600;padding:.75rem 1.2rem;border-radius:8px;margin:.4rem .5rem .4rem 0}
+.cta.secondary{background:var(--navy)}
+footer{border-top:1px solid var(--line);padding:1.5rem 1.25rem;color:var(--muted);font-size:.9rem}footer .wrap{max-width:760px;margin:0 auto}
+</style>
+<link rel="canonical" href="https://tailgatepostco.github.io/tailgate-tools/equipment-rent-vs-buy-calculator.html">
+<meta property="og:url" content="https://tailgatepostco.github.io/tailgate-tools/equipment-rent-vs-buy-calculator.html">
+<link rel="alternate" type="application/rss+xml" title="Tailgate Post Co. free tools" href="https://tailgatepostco.github.io/tailgate-tools/feed.xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Should a contractor rent or buy equipment?", "acceptedAnswer": {"@type": "Answer", "text": "Compare annual cost at your real usage. An $18,500 machine rented at $1,450/month and used 3 months a year costs $4,350 a year to rent. Owning it over 7 years with 35% resale value and 8% of price per year in maintenance, insurance, and storage costs about $3,197.86 a year. At that usage buying wins by about $1,152.14 a year; below about 2.21 months of use a year, renting wins."}}, {"@type": "Question", "name": "How do you calculate the break-even usage for buying equipment?", "acceptedAnswer": {"@type": "Answer", "text": "Divide the annual cost of ownership by the monthly rental rate. In the example, $3,197.86 a year to own divided by $1,450 a month to rent is 2.21 months. Use the machine more than that each year and buying is cheaper on these assumptions; use it less and renting is cheaper."}}, {"@type": "Question", "name": "What costs belong in equipment ownership besides the price?", "acceptedAnswer": {"@type": "Answer", "text": "Maintenance and repairs, insurance, storage, transport, financing interest, and downtime when it breaks \u2014 plus the resale value you recover at the end. This calculator bundles the running costs as a percentage of purchase price per year (8% in the example, $1,480) so you can test your own figure. It does not model taxes or financing; check those separately."}}, {"@type": "Question", "name": "How long until bought equipment pays for itself versus renting?", "acceptedAnswer": {"@type": "Answer", "text": "Divide the purchase price by the annual rent avoided minus annual ownership running costs. In the example: $18,500 divided by ($4,350 rent avoided - $1,480 running costs) is about 6.45 years, before counting the $6,475 resale value at year 7. If you will not keep and use it that long, renting usually wins."}}]}</script>
+</head><body>
+<header><div class="wrap"><p class="brand">Tailgate Post Co. — Free Calculators</p>
+<h1>Equipment rent vs buy calculator: how much use justifies owning?</h1>
+<p>Renting looks expensive per month and buying looks expensive all at once. The honest comparison is annual cost at your real usage — including maintenance, insurance, storage, and what the machine is worth when you sell it.</p></div></header>
+<main><div class="wrap">
+<div class="card">
+<label for="price">Purchase price ($)</label><input id="price" type="number" min="0" step="100" value="18500">
+<label for="rent">Rental rate ($/month)</label><input id="rent" type="number" min="0" step="10" value="1450">
+<label for="months">Months used per year</label><input id="months" type="number" min="0" max="12" step="0.5" value="3">
+<label for="ownpct">Ownership running costs (% of price per year: maintenance, insurance, storage)</label><input id="ownpct" type="number" min="0" step="1" value="8">
+<label for="life">Years you would keep it</label><input id="life" type="number" min="1" step="1" value="7">
+<label for="resale">Resale value at the end (% of price)</label><input id="resale" type="number" min="0" max="100" step="5" value="35">
+<div class="stats">
+<div class="stat"><b id="annualrent">—</b><span>renting cost per year</span></div>
+<div class="stat"><b id="annualown">—</b><span>owning cost per year</span></div>
+<div class="stat"><b id="diff">—</b><span>annual difference</span></div>
+<div class="stat"><b id="breakeven">—</b><span>break-even use (months/year)</span></div>
+<div class="stat"><b id="payback">—</b><span>payback vs renting (years)</span></div>
+<div class="stat"><b id="verdict">—</b><span>cheaper at your usage</span></div>
+</div>
+<p class="muted" id="warn">Estimate only: taxes, financing interest, downtime, transport, and rental delivery/damage-waiver fees are not modeled. Test your own running-cost and resale percentages before deciding.</p>
+</div>
+<h2>The worked example (the defaults above)</h2>
+<p>An <strong>$18,500</strong> machine rented at <strong>$1,450/month</strong> and used <strong>3 months a year</strong> costs $1,450 × 3 = <strong>$4,350/year to rent</strong>. Owning it for <strong>7 years</strong>, reselling at <strong>35%</strong> ($6,475), with running costs of <strong>8% of price</strong> ($1,480/year): depreciation is ($18,500 − $6,475) ÷ 7 = $1,717.86/year, so total ownership is $1,717.86 + $1,480 = <strong>$3,197.86/year</strong>. Buying wins by <strong>$1,152.14/year</strong> at that usage — over 7 years, $30,450 renting vs $22,385 owning, a <strong>$8,065</strong> difference.</p>
+<p>The decision number is <strong>break-even usage</strong>: $3,197.86 ÷ $1,450 = <strong>2.21 months a year</strong>. Use it more than that and buying is cheaper on these assumptions; less, and the rental yard is carrying the maintenance and storage for you. Payback on the purchase price alone is $18,500 ÷ ($4,350 − $1,480) ≈ <strong>6.45 years</strong>, before counting resale.</p>
+<h2>Same machine, different usage</h2>
+<table><tr><th>Use per year</th><th>Renting / year</th><th>Owning / year</th><th>Cheaper by</th></tr>
+<tr><td>1 month</td><td>$1,450.00</td><td>$3,197.86</td><td>Rent by $1,747.86</td></tr>
+<tr><td>2 months</td><td>$2,900.00</td><td>$3,197.86</td><td>Rent by $297.86</td></tr>
+<tr><td>3 months</td><td>$4,350.00</td><td>$3,197.86</td><td>Buy by $1,152.14</td></tr>
+<tr><td>4 months</td><td>$5,800.00</td><td>$3,197.86</td><td>Buy by $2,602.14</td></tr>
+<tr><td>6 months</td><td>$8,700.00</td><td>$3,197.86</td><td>Buy by $5,502.14</td></tr></table>
+<p class="muted">Price sensitivity at the same rent and terms: a $9,500 machine costs about $1,642.14/year to own (break-even 1.13 months); a $32,000 machine about $5,531.43/year (break-even 3.81 months). Whichever way you go, the cost belongs in the job price — see the <a href="job-profit-margin-calculator.html">job profit margin calculator</a>.</p>
+<h2>Rules before you buy</h2>
+<ul>
+<li><strong>Use honest usage.</strong> Count months the machine actually worked last year, not months you hope to sell. Optimistic usage is how yards fill up with parked iron.</li>
+<li><strong>Price the whole rental.</strong> Delivery, pickup, damage waiver, fuel, and minimum terms raise the true rental rate; add them to the monthly figure.</li>
+<li><strong>Price the whole ownership.</strong> Repairs, insurance, storage, trailer/transport, and downtime. If 8% feels low for older equipment, raise it and watch break-even move.</li>
+<li><strong>Mind the cash.</strong> Cheaper per year is not the same as affordable this quarter. A purchase that starves payroll loses to renting even when the math favors buying — check it against your <a href="contractor-break-even-calculator.html">break-even</a>.</li>
+<li><strong>Bill equipment to jobs either way.</strong> Owned machines still cost money on every job; charge an internal rental rate so estimates carry it, the same discipline as <a href="material-markup-calculator.html">material markup</a>.</li>
+</ul>
+<h2>Frequently asked questions</h2>
+<h3>Should a contractor rent or buy equipment?</h3><p>Compare annual cost at your real usage. An $18,500 machine rented at $1,450/month and used 3 months a year costs $4,350 a year to rent. Owning it over 7 years with 35% resale value and 8% of price per year in maintenance, insurance, and storage costs about $3,197.86 a year. At that usage buying wins by about $1,152.14 a year; below about 2.21 months of use a year, renting wins.</p><h3>How do you calculate the break-even usage for buying equipment?</h3><p>Divide the annual cost of ownership by the monthly rental rate. In the example, $3,197.86 a year to own divided by $1,450 a month to rent is 2.21 months. Use the machine more than that each year and buying is cheaper on these assumptions; use it less and renting is cheaper.</p><h3>What costs belong in equipment ownership besides the price?</h3><p>Maintenance and repairs, insurance, storage, transport, financing interest, and downtime when it breaks — plus the resale value you recover at the end. This calculator bundles the running costs as a percentage of purchase price per year (8% in the example, $1,480) so you can test your own figure. It does not model taxes or financing; check those separately.</p><h3>How long until bought equipment pays for itself versus renting?</h3><p>Divide the purchase price by the annual rent avoided minus annual ownership running costs. In the example: $18,500 divided by ($4,350 rent avoided - $1,480 running costs) is about 6.45 years, before counting the $6,475 resale value at year 7. If you will not keep and use it that long, renting usually wins.</p>
+<h2>Related free tools</h2>
+<p><a href="job-profit-margin-calculator.html">Job profit margin calculator</a> · <a href="contractor-break-even-calculator.html">Contractor break-even calculator</a> · <a href="material-markup-calculator.html">Material markup vs margin calculator</a> · <a href="overtime-cost-calculator.html">Overtime cost calculator</a> · <a href="guides.html">All free guides</a> · <a href="./">All free calculators</a></p>
+<p><a class="cta" href="https://tailgatepostco.gumroad.com/">Browse the Tailgate Post Co. store</a></p>
+</div></main>
+<footer><div class="wrap"><p>Tailgate Post Co. — practical templates and free tools for trades, hosts, landlords and makers. This page was prepared with AI assistance and reviewed for accuracy; it is general information, not financial or tax advice. Equipment costs and resale values vary — test your own numbers.</p></div></footer>
+<script>
+const $=id=>document.getElementById(id);
+const money=n=>'$'+n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
+function calc(){
+ const price=Math.max(0,+$('price').value||0);
+ const rent=Math.max(0,+$('rent').value||0);
+ const months=Math.min(12,Math.max(0,+$('months').value||0));
+ const ownpct=Math.max(0,+$('ownpct').value||0)/100;
+ const life=Math.max(1,+$('life').value||1);
+ const resale=Math.min(100,Math.max(0,+$('resale').value||0))/100;
+ const annualRent=rent*months;
+ const running=price*ownpct;
+ const annualOwn=(price-price*resale)/life+running;
+ const diff=annualRent-annualOwn;
+ $('annualrent').textContent=money(annualRent);
+ $('annualown').textContent=money(annualOwn);
+ $('diff').textContent=(diff>=0?'Buy saves ':'Rent saves ')+money(Math.abs(diff));
+ $('breakeven').textContent=rent>0?(annualOwn/rent).toFixed(2)+' mo':'—';
+ const net=annualRent-running;
+ $('payback').textContent=net>0?(price/net).toFixed(2)+' yr':'never';
+ $('verdict').textContent=diff>0?'Buy':(diff<0?'Rent':'Tie');
+ $('warn').textContent=months===0?'No usage entered — renting costs $0 and always wins. Enter the months you actually used equipment like this last year. Estimate only; taxes and financing are not modeled.':'Estimate only: taxes, financing interest, downtime, transport, and rental delivery/damage-waiver fees are not modeled. Test your own running-cost and resale percentages before deciding.';
+}
+document.querySelectorAll('input').forEach(i=>i.addEventListener('input',calc));calc();
+</script>
+</body></html>

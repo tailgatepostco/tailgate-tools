@@ -57,3 +57,4 @@
 - Late Payment Fee Guide: https://tailgatepostco.github.io/tailgate-tools/late-payment-fee-guide.html
 - Overtime Cost Calculator: https://tailgatepostco.github.io/tailgate-tools/overtime-cost-calculator.html
 - Overtime Cost Guide: https://tailgatepostco.github.io/tailgate-tools/overtime-cost-guide.html
+- Equipment Rent vs Buy Calculator: https://tailgatepostco.github.io/tailgate-tools/equipment-rent-vs-buy-calculator.html
