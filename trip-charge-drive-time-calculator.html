@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trip Charge &amp; Drive Time Calculator for Contractors | Tailgate Post Co.</title>
+<meta name="description" content="Free trip charge calculator: round-trip miles, drive minutes, loaded labor rate, and vehicle cost per mile in — true cost per trip, what your current fee covers, and the annual shortfall out. No signup, nothing stored.">
+<meta property="og:title" content="Trip Charge &amp; Drive Time Calculator for Contractors">
+<meta property="og:description" content="55 minutes and 34 miles at $72/hour loaded costs $90.48 a trip. A $49 trip fee covers about 54% — a $23,892.48/year shortfall at 12 trips a week. Calculate yours free.">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://tailgatepostco.github.io/tailgate-tools/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{--navy:#18202C;--orange:#D97720;--ink:#1c2430;--muted:#5a6572;--bg:#f7f5f1;--card:#fff;--line:#e3ded4}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
+header{background:var(--navy);color:#fff;padding:2.2rem 1.25rem}header .wrap,main .wrap{max-width:760px;margin:0 auto}
+header .brand{font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;color:#f0b27a;margin:0 0 .6rem}
+h1{font-size:2rem;line-height:1.2;margin:0 0 .8rem}header p{color:#cfd6df;margin:0}
+main{padding:2rem 1.25rem 3rem}h2{font-size:1.35rem;margin:2.2rem 0 .6rem;color:var(--navy)}h3{font-size:1.05rem;margin:1.4rem 0 .4rem}
+p,li{font-size:1.02rem}.muted{color:var(--muted)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1.1rem 1.25rem;margin:1rem 0}
+label{display:block;font-weight:600;margin:.9rem 0 .25rem}input{width:100%;padding:.65rem .75rem;border:1px solid var(--line);border-radius:8px;font-size:1rem}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.8rem;margin:1rem 0}
+.stat{background:#fbf7ef;border:1px solid var(--line);border-radius:10px;padding:.9rem}.stat b{display:block;font-size:1.45rem;color:var(--navy)}.stat span{font-size:.88rem;color:var(--muted)}
+table{width:100%;border-collapse:collapse;margin:1rem 0;background:var(--card)}th,td{border:1px solid var(--line);padding:.6rem .75rem;text-align:left;font-size:.98rem}th{background:var(--navy);color:#fff}
+a{color:#b35c12}.cta{display:inline-block;background:var(--orange);color:#fff;text-decoration:none;font-weight:600;padding:.75rem 1.2rem;border-radius:8px;margin:.4rem .5rem .4rem 0}
+.cta.secondary{background:var(--navy)}
+footer{border-top:1px solid var(--line);padding:1.5rem 1.25rem;color:var(--muted);font-size:.9rem}footer .wrap{max-width:760px;margin:0 auto}
+</style>
+<link rel="canonical" href="https://tailgatepostco.github.io/tailgate-tools/trip-charge-drive-time-calculator.html">
+<meta property="og:url" content="https://tailgatepostco.github.io/tailgate-tools/trip-charge-drive-time-calculator.html">
+<link rel="alternate" type="application/rss+xml" title="Tailgate Post Co. free tools" href="https://tailgatepostco.github.io/tailgate-tools/feed.xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much should a contractor charge for drive time?", "acceptedAnswer": {"@type": "Answer", "text": "Charge at least what the trip costs: drive minutes at your loaded labor rate plus miles at your vehicle cost per mile. Example: 55 minutes round trip at $72/hour loaded is $66.00 of labor, plus 34 miles at $0.72 is $24.48 of vehicle cost, for $90.48 per trip before any profit. A $49 trip fee covers only about 54% of that."}}, {"@type": "Question", "name": "Is a $49 trip fee enough?", "acceptedAnswer": {"@type": "Answer", "text": "Usually not for anything beyond a short drive. In the example above the true cost is $90.48, so a $49 fee leaves a $41.48 shortfall per trip. At 12 trips a week for 48 weeks that is $23,892.48 a year absorbed by the business. Shorter drives cost less: 15 minutes at the same rate and mileage is $42.48."}}, {"@type": "Question", "name": "Should drive time be billed at the full labor rate?", "acceptedAnswer": {"@type": "Answer", "text": "Bill it at your loaded rate - wage plus burden and overhead - because the tech in the truck cannot bill another job. Whether you show it as a trip fee, fold it into the job price, or waive it inside a service radius is a pricing choice; knowing the $90.48 cost is what makes that choice deliberate."}}, {"@type": "Question", "name": "What vehicle cost per mile should I use?", "acceptedAnswer": {"@type": "Answer", "text": "Use your own all-in figure: fuel, tires, maintenance, insurance, and depreciation divided by annual miles. The example uses $0.72 per mile as an editable placeholder, not a recommendation. At 34 miles that is $24.48 per trip; at $0.50 it would be $17.00 and at $1.00 it would be $34.00."}}]}</script>
+</head><body>
+<header><div class="wrap"><p class="brand">Tailgate Post Co. · Free Tools</p>
+<h1>Trip Charge &amp; Drive Time Calculator</h1>
+<p>What a trip to the job actually costs — drive labor plus vehicle — and whether your trip fee covers it. Runs in your browser; nothing is stored or sent.</p></div></header>
+<main><div class="wrap">
+<div class="card">
+<label for="miles">Round-trip miles</label><input id="miles" type="number" value="34" min="0" step="1">
+<label for="mins">Round-trip drive minutes (all techs ride along)</label><input id="mins" type="number" value="55" min="0" step="1">
+<label for="rate">Loaded labor rate per hour ($, wage + burden + overhead)</label><input id="rate" type="number" value="72" min="0" step="1">
+<label for="veh">Vehicle cost per mile ($, fuel + wear + insurance + depreciation)</label><input id="veh" type="number" value="0.72" min="0" step="0.01">
+<label for="techs">Techs in the truck</label><input id="techs" type="number" value="1" min="1" step="1">
+<label for="fee">Your current trip / dispatch fee ($)</label><input id="fee" type="number" value="49" min="0" step="1">
+<label for="trips">Trips per week</label><input id="trips" type="number" value="12" min="0" step="1">
+<label for="weeks">Working weeks per year</label><input id="weeks" type="number" value="48" min="0" max="52" step="1">
+<div class="stats">
+<div class="stat"><b id="total">$90.48</b><span>true cost per trip</span></div>
+<div class="stat"><b id="labor">$66.00</b><span>drive labor</span></div>
+<div class="stat"><b id="vehicle">$24.48</b><span>vehicle cost</span></div>
+<div class="stat"><b id="cover">54%</b><span>of cost your fee covers</span></div>
+<div class="stat"><b id="short">$41.48</b><span>shortfall per trip</span></div>
+<div class="stat"><b id="annual">$23,892.48</b><span>annual shortfall</span></div>
+</div>
+<p class="muted" id="warn"></p>
+</div>
+<h2>The worked example</h2>
+<p>A 34-mile round trip taking 55 minutes, one tech at a $72/hour loaded rate, vehicle at $0.72/mile: drive labor is 55/60 × $72 = <strong>$66.00</strong>, vehicle is 34 × $0.72 = <strong>$24.48</strong>, total <strong>$90.48 per trip</strong> — about $2.66 per mile all-in. A $49 trip fee covers roughly 54% of that, leaving <strong>$41.48</strong> absorbed on every trip. At 12 trips a week for 48 weeks (576 trips), driving costs $52,116.48 a year, fees recover $28,224, and the gap is <strong>$23,892.48 a year</strong>.</p>
+<h2>Drive time is the expensive part</h2>
+<table><tr><th>Round-trip drive</th><th>Labor at $72/hr</th><th>+ 34 mi vehicle</th><th>True cost</th></tr>
+<tr><td>15 min</td><td>$18.00</td><td>$24.48</td><td>$42.48</td></tr>
+<tr><td>30 min</td><td>$36.00</td><td>$24.48</td><td>$60.48</td></tr>
+<tr><td>45 min</td><td>$54.00</td><td>$24.48</td><td>$78.48</td></tr>
+<tr><td>55 min</td><td>$66.00</td><td>$24.48</td><td>$90.48</td></tr>
+<tr><td>75 min</td><td>$90.00</td><td>$24.48</td><td>$114.48</td></tr>
+<tr><td>90 min</td><td>$108.00</td><td>$24.48</td><td>$132.48</td></tr></table>
+<p>Every extra 15 minutes in the truck is $18 at this rate, before the odometer moves. A second tech riding along doubles the labor line: the 55-minute trip becomes $156.48. Rate matters too — the same trip at $50/hour loaded is $70.31, at $95/hour it is $111.56.</p>
+<h2>How to use the number</h2>
+<ul>
+<li><strong>Set a service radius with a price on it.</strong> Waive or discount the fee inside the radius where cost is small; charge the real number outside it. The calculator tells you where that line sits.</li>
+<li><strong>Fold it in or show it — but count it.</strong> Estimates that ignore drive time quietly donate the shortfall. Add it to the job cost the same way you add <a href="material-markup-calculator.html">materials</a>.</li>
+<li><strong>Use your loaded rate, not the wage.</strong> If you do not know it, run the <a href="labor-burden-calculator.html">labor burden calculator</a> and the <a href="contractor-hourly-rate-calculator.html">hourly rate calculator</a> first.</li>
+<li><strong>Pair it with the service call fee.</strong> The trip gets the tech there; the <a href="service-call-fee-calculator.html">minimum service call fee</a> covers diagnosis time on site. They are separate costs.</li>
+</ul>
+<h2>Frequently asked questions</h2>
+<h3>How much should a contractor charge for drive time?</h3><p>Charge at least what the trip costs: drive minutes at your loaded labor rate plus miles at your vehicle cost per mile. Example: 55 minutes round trip at $72/hour loaded is $66.00 of labor, plus 34 miles at $0.72 is $24.48 of vehicle cost, for $90.48 per trip before any profit. A $49 trip fee covers only about 54% of that.</p><h3>Is a $49 trip fee enough?</h3><p>Usually not for anything beyond a short drive. In the example above the true cost is $90.48, so a $49 fee leaves a $41.48 shortfall per trip. At 12 trips a week for 48 weeks that is $23,892.48 a year absorbed by the business. Shorter drives cost less: 15 minutes at the same rate and mileage is $42.48.</p><h3>Should drive time be billed at the full labor rate?</h3><p>Bill it at your loaded rate - wage plus burden and overhead - because the tech in the truck cannot bill another job. Whether you show it as a trip fee, fold it into the job price, or waive it inside a service radius is a pricing choice; knowing the $90.48 cost is what makes that choice deliberate.</p><h3>What vehicle cost per mile should I use?</h3><p>Use your own all-in figure: fuel, tires, maintenance, insurance, and depreciation divided by annual miles. The example uses $0.72 per mile as an editable placeholder, not a recommendation. At 34 miles that is $24.48 per trip; at $0.50 it would be $17.00 and at $1.00 it would be $34.00.</p>
+<h2>Related free tools</h2>
+<p><a href="service-call-fee-calculator.html">Minimum service call fee calculator</a> · <a href="labor-burden-calculator.html">Labor burden calculator</a> · <a href="contractor-hourly-rate-calculator.html">Contractor hourly rate calculator</a> · <a href="equipment-rent-vs-buy-calculator.html">Equipment rent vs buy calculator</a> · <a href="guides.html">All free guides</a> · <a href="./">All free calculators</a></p>
+<p><a class="cta" href="https://tailgatepostco.gumroad.com/">Browse the Tailgate Post Co. store</a></p>
+</div></main>
+<footer><div class="wrap"><p>Tailgate Post Co. — practical templates and free tools for trades, hosts, landlords and makers. This page was prepared with AI assistance and reviewed for accuracy; it is general information, not financial or tax advice. Rates and vehicle costs vary — test your own numbers.</p></div></footer>
+<script>
+const $=id=>document.getElementById(id);
+const money=n=>'$'+n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
+function calc(){
+ const miles=Math.max(0,+$('miles').value||0), mins=Math.max(0,+$('mins').value||0);
+ const rate=Math.max(0,+$('rate').value||0), veh=Math.max(0,+$('veh').value||0);
+ const techs=Math.max(1,+$('techs').value||1), fee=Math.max(0,+$('fee').value||0);
+ const trips=Math.max(0,+$('trips').value||0), weeks=Math.min(52,Math.max(0,+$('weeks').value||0));
+ const labor=mins/60*rate*techs, vehicle=miles*veh, total=labor+vehicle;
+ const short=Math.max(0,total-fee);
+ $('total').textContent=money(total); $('labor').textContent=money(labor); $('vehicle').textContent=money(vehicle);
+ $('cover').textContent=total>0?Math.round(fee/total*100)+'%':'—';
+ $('short').textContent=money(short); $('annual').textContent=money(short*trips*weeks);
+ $('warn').textContent=total===0?'Enter miles or drive minutes to see the true trip cost. Estimate only; parking, tolls, and return trips for parts are not modeled.':'Estimate only: parking, tolls, traffic variance, and return trips for parts or callbacks are not modeled. Use your own loaded rate and all-in vehicle cost per mile.';
+}
+document.querySelectorAll('input').forEach(i=>i.addEventListener('input',calc));calc();
+</script>
+</body></html>
