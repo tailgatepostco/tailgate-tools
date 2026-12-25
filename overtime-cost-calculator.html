@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contractor Overtime Cost Calculator | Tailgate Post Co.</title>
+<meta name="description" content="Free overtime cost calculator for contractors: wage, labor burden, regular and overtime hours in — loaded rate, weekly cost, overtime premium, and blended hourly cost out. No signup, nothing stored.">
+<meta property="og:title" content="Overtime Cost Calculator for Contractors">
+<meta property="og:description" content="$32/hour at 28% burden is $40.96 loaded; 40 regular + 8 overtime hours cost $2,129.92, of which $163.84 is the premium. Calculate yours free.">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://tailgatepostco.github.io/tailgate-tools/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{--navy:#18202C;--orange:#D97720;--ink:#1c2430;--muted:#5a6572;--bg:#f7f5f1;--card:#fff;--line:#e3ded4}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
+header{background:var(--navy);color:#fff;padding:2.2rem 1.25rem}header .wrap,main .wrap{max-width:760px;margin:0 auto}
+header .brand{font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;color:#f0b27a;margin:0 0 .6rem}
+h1{font-size:2rem;line-height:1.2;margin:0 0 .8rem}header p{color:#cfd6df;margin:0}
+main{padding:2rem 1.25rem 3rem}h2{font-size:1.35rem;margin:2.2rem 0 .6rem;color:var(--navy)}h3{font-size:1.05rem;margin:1.4rem 0 .4rem}
+p,li{font-size:1.02rem}.muted{color:var(--muted)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1.1rem 1.25rem;margin:1rem 0}
+label{display:block;font-weight:600;margin:.9rem 0 .25rem}input{width:100%;padding:.65rem .75rem;border:1px solid var(--line);border-radius:8px;font-size:1rem}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.8rem;margin:1rem 0}
+.stat{background:#fbf7ef;border:1px solid var(--line);border-radius:10px;padding:.9rem}.stat b{display:block;font-size:1.45rem;color:var(--navy)}.stat span{font-size:.88rem;color:var(--muted)}
+table{width:100%;border-collapse:collapse;margin:1rem 0;background:var(--card)}th,td{border:1px solid var(--line);padding:.6rem .75rem;text-align:left;font-size:.98rem}th{background:var(--navy);color:#fff}
+a{color:#b35c12}.cta{display:inline-block;background:var(--orange);color:#fff;text-decoration:none;font-weight:600;padding:.75rem 1.2rem;border-radius:8px;margin:.4rem .5rem .4rem 0}
+.cta.secondary{background:var(--navy)}
+footer{border-top:1px solid var(--line);padding:1.5rem 1.25rem;color:var(--muted);font-size:.9rem}footer .wrap{max-width:760px;margin:0 auto}
+</style>
+<link rel="canonical" href="https://tailgatepostco.github.io/tailgate-tools/overtime-cost-calculator.html">
+<meta property="og:url" content="https://tailgatepostco.github.io/tailgate-tools/overtime-cost-calculator.html">
+<link rel="alternate" type="application/rss+xml" title="Tailgate Post Co. free tools" href="https://tailgatepostco.github.io/tailgate-tools/feed.xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do you calculate overtime cost for an employee?", "acceptedAnswer": {"@type": "Answer", "text": "Load the wage first: $32.00/hour at 28% burden is $40.96/hour loaded. Forty regular hours cost $1,638.40; 8 overtime hours at time-and-a-half cost 8 x $40.96 x 1.5 = $491.52. Total for the 48-hour week is $2,129.92, a blended $44.37 per hour."}}, {"@type": "Question", "name": "What is the overtime premium, exactly?", "acceptedAnswer": {"@type": "Answer", "text": "Only the extra fraction above straight time. At time-and-a-half the premium is 0.5 x loaded rate per overtime hour: 0.5 x $40.96 x 8 = $163.84 in the example. The other $327.68 of the overtime pay is straight-time cost you would owe for those hours at any rate."}}, {"@type": "Question", "name": "Does labor burden apply to overtime pay?", "acceptedAnswer": {"@type": "Answer", "text": "Payroll taxes generally do; some benefits are capped or flat and do not scale with the premium. This calculator applies your burden percentage to the full overtime rate as a simple estimate \u2014 check which of your burden items actually scale before using it for payroll."}}, {"@type": "Question", "name": "When is overtime cheaper than hiring?", "acceptedAnswer": {"@type": "Answer", "text": "Compare the weekly premium against the fixed cost of another hire. Eight overtime hours a week for one employee carries a $163.84 premium in the example \u2014 $8,519.68 over 52 weeks. If a part-time hire's recruiting, training, insurance, and idle time cost more than that, overtime wins on cost alone; fatigue, quality, and turnover are separate costs this math does not count."}}]}</script>
+</head><body>
+<header><div class="wrap"><p class="brand">Tailgate Post Co. — Free Calculators</p>
+<h1>Overtime cost calculator: what the extra hours really cost</h1>
+<p>Time-and-a-half is not the whole story — burden rides on top of it. This calculator loads the wage, prices regular and overtime hours separately, and isolates the premium: the only part of overtime that is truly extra compared with straight time.</p></div></header>
+<main><div class="wrap">
+<div class="card">
+<label for="wage">Employee wage ($/hour)</label><input id="wage" type="number" min="0" step="0.5" value="32">
+<label for="burden">Labor burden (% on top of wage)</label><input id="burden" type="number" min="0" step="1" value="28">
+<label for="reg">Regular hours this week</label><input id="reg" type="number" min="0" step="1" value="40">
+<label for="ot">Overtime hours this week</label><input id="ot" type="number" min="0" step="1" value="8">
+<label for="mult">Overtime multiplier (1.5 = time-and-a-half, 2 = double time)</label><input id="mult" type="number" min="1" step="0.25" value="1.5">
+<label for="crew">Employees on this schedule</label><input id="crew" type="number" min="1" step="1" value="1">
+<div class="stats">
+<div class="stat"><b id="loaded">—</b><span>loaded hourly rate</span></div>
+<div class="stat"><b id="total">—</b><span>total weekly labor cost</span></div>
+<div class="stat"><b id="otcost">—</b><span>overtime hours cost</span></div>
+<div class="stat"><b id="premium">—</b><span>overtime premium (extra vs straight time)</span></div>
+<div class="stat"><b id="blended">—</b><span>blended cost per hour</span></div>
+<div class="stat"><b id="annual">—</b><span>premium if repeated 52 weeks</span></div>
+</div>
+<p class="muted" id="warn">Burden is applied to the full overtime rate as an estimate; some benefits do not scale with the premium. Overtime rules and exemptions vary — this is arithmetic, not payroll or legal advice.</p>
+</div>
+<h2>The worked example (the defaults above)</h2>
+<p>A <strong>$32.00/hour</strong> employee at <strong>28% burden</strong> costs $32.00 × 1.28 = <strong>$40.96/hour loaded</strong>. Forty regular hours cost $1,638.40. Eight overtime hours at time-and-a-half cost 8 × $40.96 × 1.5 = <strong>$491.52</strong>. The 48-hour week totals <strong>$2,129.92</strong>, a blended <strong>$44.37/hour</strong>.</p>
+<p>The number that matters for decisions is smaller: the <strong>premium</strong> is only the extra half — 0.5 × $40.96 × 8 = <strong>$163.84</strong>. The same 48 hours at straight time would cost $1,966.08. Repeated every week, that premium is $163.84 × 52 = <strong>$8,519.68 a year</strong> for one employee — the figure to compare against hiring, subcontracting, or raising the price of rush work.</p>
+<h2>Same employee, different overtime loads</h2>
+<table><tr><th>Schedule</th><th>Weekly cost</th><th>Premium</th><th>Blended $/hour</th></tr>
+<tr><td>40 regular, no overtime</td><td>$1,638.40</td><td>$0.00</td><td>$40.96</td></tr>
+<tr><td>40 + 4 at time-and-a-half</td><td>$1,884.16</td><td>$81.92</td><td>$42.82</td></tr>
+<tr><td>40 + 8 at time-and-a-half</td><td>$2,129.92</td><td>$163.84</td><td>$44.37</td></tr>
+<tr><td>40 + 8 at double time</td><td>$2,293.76</td><td>$327.68</td><td>$47.79</td></tr></table>
+<p class="muted">Scale check: a four-person crew on the 40 + 8 schedule costs $8,519.68 for the week, $655.36 of it premium. Price rush and after-hours work off the blended rate, not the base wage — see the <a href="service-call-fee-calculator.html">service call fee calculator</a>.</p>
+<h2>Rules before you schedule it</h2>
+<ul>
+<li><strong>Know your burden.</strong> The loaded rate drives everything; build it honestly with the <a href="labor-burden-calculator.html">labor burden calculator</a> instead of guessing a percentage.</li>
+<li><strong>Check which burden scales.</strong> Payroll taxes follow the premium; flat benefits and capped items may not. Applying full burden slightly overstates cost — safer than understating it.</li>
+<li><strong>Confirm the rule that applies.</strong> Overtime thresholds, daily-overtime states, exemptions, and union or prevailing-wage terms vary. This page does not know your rules.</li>
+<li><strong>Compare against the alternative.</strong> Weekly premium × weeks is the budget for a hire, a sub, or a schedule change. Chronic overtime also costs quality and retention, which no calculator here counts.</li>
+<li><strong>Bill it where you can.</strong> Customer-caused rush work belongs in a <a href="change-order-calculator.html">change order</a> priced at the blended rate, agreed before the extra hours happen.</li>
+</ul>
+<h2>Frequently asked questions</h2>
+<h3>How do you calculate overtime cost for an employee?</h3><p>Load the wage first: $32.00/hour at 28% burden is $40.96/hour loaded. Forty regular hours cost $1,638.40; 8 overtime hours at time-and-a-half cost 8 x $40.96 x 1.5 = $491.52. Total for the 48-hour week is $2,129.92, a blended $44.37 per hour.</p><h3>What is the overtime premium, exactly?</h3><p>Only the extra fraction above straight time. At time-and-a-half the premium is 0.5 x loaded rate per overtime hour: 0.5 x $40.96 x 8 = $163.84 in the example. The other $327.68 of the overtime pay is straight-time cost you would owe for those hours at any rate.</p><h3>Does labor burden apply to overtime pay?</h3><p>Payroll taxes generally do; some benefits are capped or flat and do not scale with the premium. This calculator applies your burden percentage to the full overtime rate as a simple estimate — check which of your burden items actually scale before using it for payroll.</p><h3>When is overtime cheaper than hiring?</h3><p>Compare the weekly premium against the fixed cost of another hire. Eight overtime hours a week for one employee carries a $163.84 premium in the example — $8,519.68 over 52 weeks. If a part-time hire's recruiting, training, insurance, and idle time cost more than that, overtime wins on cost alone; fatigue, quality, and turnover are separate costs this math does not count.</p>
+<h2>Related free tools</h2>
+<p><a href="labor-burden-calculator.html">Labor burden calculator</a> · <a href="contractor-hourly-rate-calculator.html">Contractor hourly rate calculator</a> · <a href="service-call-fee-calculator.html">Minimum service call fee calculator</a> · <a href="guides.html">All free guides</a> · <a href="./">All free calculators</a></p>
+<p><a class="cta" href="https://tailgatepostco.gumroad.com/l/pzcvf">Free booked-call sample</a> <a class="cta secondary" href="https://tailgatepostco.gumroad.com/">Browse the Tailgate Post Co. store</a></p>
+</div></main>
+<footer><div class="wrap"><p>Tailgate Post Co. — practical templates and free tools for trades, hosts, landlords and makers. This page was prepared with AI assistance and reviewed for accuracy; it is general information, not payroll, legal, or financial advice. Overtime rules vary — check the rules that apply to your crew.</p></div></footer>
+<script>
+const $=id=>document.getElementById(id);
+const money=n=>'$'+n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
+function calc(){
+ const wage=Math.max(0,+$('wage').value||0);
+ const burden=Math.max(0,+$('burden').value||0)/100;
+ const reg=Math.max(0,+$('reg').value||0);
+ const ot=Math.max(0,+$('ot').value||0);
+ const mult=Math.max(1,+$('mult').value||1);
+ const crew=Math.max(1,Math.round(+$('crew').value||1));
+ const loaded=wage*(1+burden);
+ const otcost=ot*loaded*mult*crew;
+ const premium=ot*loaded*(mult-1)*crew;
+ const total=(reg*loaded*crew)+otcost;
+ const hours=(reg+ot)*crew;
+ $('loaded').textContent=money(loaded);
+ $('total').textContent=money(total);
+ $('otcost').textContent=money(otcost);
+ $('premium').textContent=money(premium);
+ $('blended').textContent=hours>0?money(total/hours):'—';
+ $('annual').textContent=money(premium*52);
+ $('warn').textContent=ot===0?'No overtime hours entered — the premium is $0 and the blended rate equals the loaded rate. Burden applied to the full overtime rate as an estimate; not payroll or legal advice.':'Burden is applied to the full overtime rate as an estimate; some benefits do not scale with the premium. Overtime rules and exemptions vary — this is arithmetic, not payroll or legal advice.';
+}
+document.querySelectorAll('input').forEach(i=>i.addEventListener('input',calc));calc();
+</script>
+</body></html>

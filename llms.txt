@@ -55,3 +55,4 @@
 - Deposit & Payment Schedule Guide: https://tailgatepostco.github.io/tailgate-tools/deposit-payment-schedule-guide.html
 - Late Payment Fee Calculator: https://tailgatepostco.github.io/tailgate-tools/late-payment-fee-calculator.html
 - Late Payment Fee Guide: https://tailgatepostco.github.io/tailgate-tools/late-payment-fee-guide.html
+- Overtime Cost Calculator: https://tailgatepostco.github.io/tailgate-tools/overtime-cost-calculator.html
