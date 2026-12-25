@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Change Order Pricing Calculator for Contractors | Tailgate Post Co.</title>
+<meta name="description" content="Free change order calculator: extra labor, materials, equipment, and delay days in — direct cost, markup, price to quote, and true margin out. No signup, nothing stored.">
+<meta property="og:title" content="Change Order Calculator: Price the Extra Before You Do It">
+<meta property="og:description" content="$4,400 of direct cost at 15% markup is a $5,060 change order — and a 13.04% margin, not 15%. Price yours free.">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://tailgatepostco.github.io/tailgate-tools/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{--navy:#18202C;--orange:#D97720;--ink:#1c2430;--muted:#5a6572;--bg:#f7f5f1;--card:#fff;--line:#e3ded4}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
+header{background:var(--navy);color:#fff;padding:2.2rem 1.25rem}header .wrap,main .wrap{max-width:760px;margin:0 auto}
+header .brand{font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;color:#f0b27a;margin:0 0 .6rem}
+h1{font-size:2rem;line-height:1.2;margin:0 0 .8rem}header p{color:#cfd6df;margin:0}
+main{padding:2rem 1.25rem 3rem}h2{font-size:1.35rem;margin:2.2rem 0 .6rem;color:var(--navy)}h3{font-size:1.05rem;margin:1.4rem 0 .4rem}
+p,li{font-size:1.02rem}.muted{color:var(--muted)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1.1rem 1.25rem;margin:1rem 0}
+label{display:block;font-weight:600;margin:.9rem 0 .25rem}input{width:100%;padding:.65rem .75rem;border:1px solid var(--line);border-radius:8px;font-size:1rem}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.8rem;margin:1rem 0}
+.stat{background:#fbf7ef;border:1px solid var(--line);border-radius:10px;padding:.9rem}.stat b{display:block;font-size:1.45rem;color:var(--navy)}.stat span{font-size:.88rem;color:var(--muted)}
+table{width:100%;border-collapse:collapse;margin:1rem 0;background:var(--card)}th,td{border:1px solid var(--line);padding:.6rem .75rem;text-align:left;font-size:.98rem}th{background:var(--navy);color:#fff}
+a{color:#b35c12}.cta{display:inline-block;background:var(--orange);color:#fff;text-decoration:none;font-weight:600;padding:.75rem 1.2rem;border-radius:8px;margin:.4rem .5rem .4rem 0}
+.cta.secondary{background:var(--navy)}
+footer{border-top:1px solid var(--line);padding:1.5rem 1.25rem;color:var(--muted);font-size:.9rem}footer .wrap{max-width:760px;margin:0 auto}
+</style>
+<link rel="canonical" href="https://tailgatepostco.github.io/tailgate-tools/change-order-calculator.html">
+<meta property="og:url" content="https://tailgatepostco.github.io/tailgate-tools/change-order-calculator.html">
+<link rel="alternate" type="application/rss+xml" title="Tailgate Post Co. free tools" href="https://tailgatepostco.github.io/tailgate-tools/feed.xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do you price a change order?", "acceptedAnswer": {"@type": "Answer", "text": "Add every direct cost the change causes \u2014 extra labor hours at your loaded rate, materials, equipment, and any schedule-delay cost \u2014 then apply your markup. Example: $1,200 labor + $2,400 materials + $300 equipment + $500 delay cost = $4,400 direct; at 15% markup the price is $5,060."}}, {"@type": "Question", "name": "Is a 15% markup a 15% margin?", "acceptedAnswer": {"@type": "Answer", "text": "No. Markup is added to cost; margin is profit divided by price. A 15% markup on $4,400 adds $660 for a $5,060 price, which is a 13.04% margin. A 25% markup is needed for a 20% margin."}}, {"@type": "Question", "name": "Should delay cost be in a change order?", "acceptedAnswer": {"@type": "Answer", "text": "If the change extends the schedule and that extension costs you site overhead, supervision, rentals, or a pushed crew, it is a real cost of the change. Put the days and the daily cost in writing; your contract may define how time extensions and delay costs are handled."}}, {"@type": "Question", "name": "What if the customer will not sign?", "acceptedAnswer": {"@type": "Answer", "text": "Do not start changed work on a verbal okay if your contract requires written approval \u2014 unsigned extras are the hardest money to collect. Price it, state the schedule effect, and get approval in writing first. This page is general information, not legal advice."}}]}</script>
+</head><body>
+<header><div class="wrap"><p class="brand">Tailgate Post Co. — Free Calculators</p>
+<h1>Change order calculator: price the extra before you do it</h1>
+<p>Unsigned, unpriced extras are where job profit quietly dies. This calculator totals every cost a change causes — labor, materials, equipment, and the schedule delay it creates — then applies your markup so the number you quote is the number you meant.</p></div></header>
+<main><div class="wrap">
+<div class="card">
+<label for="hours">Extra labor (hours)</label><input id="hours" type="number" min="0" step="0.5" value="16">
+<label for="rate">Loaded labor rate ($/hour, burden included)</label><input id="rate" type="number" min="0" step="1" value="75">
+<label for="materials">Extra materials ($)</label><input id="materials" type="number" min="0" step="10" value="2400">
+<label for="equip">Equipment, rentals, permits, other direct cost ($)</label><input id="equip" type="number" min="0" step="10" value="300">
+<label for="days">Schedule extension caused by the change (days)</label><input id="days" type="number" min="0" step="0.5" value="2">
+<label for="daycost">Site overhead per extra day ($)</label><input id="daycost" type="number" min="0" step="10" value="250">
+<label for="markup">Markup on direct cost (%)</label><input id="markup" type="number" min="0" max="200" step="1" value="15">
+<div class="stats">
+<div class="stat"><b id="labor">—</b><span>labor cost</span></div>
+<div class="stat"><b id="delay">—</b><span>delay cost</span></div>
+<div class="stat"><b id="direct">—</b><span>total direct cost</span></div>
+<div class="stat"><b id="profit">—</b><span>markup amount</span></div>
+<div class="stat"><b id="price">—</b><span>change order price</span></div>
+<div class="stat"><b id="margin">—</b><span>true margin on price</span></div>
+</div>
+<p class="muted">Arithmetic from your inputs, not legal advice. Your contract controls approval, markup caps, and time-extension rules — check it before quoting.</p>
+</div>
+<h2>The worked example (the defaults above)</h2>
+<p>16 extra hours at a $75 loaded rate is $1,200 of labor. Add $2,400 materials, $300 equipment, and 2 extra days at $250 of site overhead ($500): direct cost is <strong>$4,400</strong>. At 15% markup the change order price is <strong>$5,060</strong>, the markup amount is $660, and the true margin is 13.04% — markup and margin are not the same number. Absorb this change for free to "keep the customer happy" and you have donated $4,400 of cost, not $660 of profit.</p>
+<h2>Markup sensitivity on the same $4,400</h2>
+<table><tr><th>Markup</th><th>Price</th><th>Markup amount</th><th>True margin</th></tr>
+<tr><td>10%</td><td>$4,840</td><td>$440</td><td>9.09%</td></tr>
+<tr><td>15%</td><td>$5,060</td><td>$660</td><td>13.04%</td></tr>
+<tr><td>20%</td><td>$5,280</td><td>$880</td><td>16.67%</td></tr>
+<tr><td>25%</td><td>$5,500</td><td>$1,100</td><td>20.00%</td></tr></table>
+<h2>Rules that get change orders paid</h2>
+<ul>
+<li><strong>Price before work, sign before start.</strong> A verbal okay on a $5,060 extra is a dispute waiting for the final invoice.</li>
+<li><strong>State the schedule effect in the same document.</strong> "Adds 2 working days" next to the price prevents the delay argument later.</li>
+<li><strong>Use the loaded rate, not the wage.</strong> Burden, insurance, and supervision ride along with every extra hour; the <a href="labor-burden-calculator.html">labor burden calculator</a> builds that rate.</li>
+<li><strong>Number every change order.</strong> CO-01, CO-02, each with its own price and approval, so the final contract sum reconciles line by line.</li>
+<li><strong>Bill approved changes on the next progress billing</strong> the way your contract treats them — including whether <a href="retainage-calculator.html">retainage</a> applies to the change.</li>
+</ul>
+<h2>Frequently asked questions</h2>
+<h3>How do you price a change order?</h3><p>Add every direct cost the change causes — extra labor hours at your loaded rate, materials, equipment, and any schedule-delay cost — then apply your markup. Example: $1,200 labor + $2,400 materials + $300 equipment + $500 delay cost = $4,400 direct; at 15% markup the price is $5,060.</p><h3>Is a 15% markup a 15% margin?</h3><p>No. Markup is added to cost; margin is profit divided by price. A 15% markup on $4,400 adds $660 for a $5,060 price, which is a 13.04% margin. A 25% markup is needed for a 20% margin.</p><h3>Should delay cost be in a change order?</h3><p>If the change extends the schedule and that extension costs you site overhead, supervision, rentals, or a pushed crew, it is a real cost of the change. Put the days and the daily cost in writing; your contract may define how time extensions and delay costs are handled.</p><h3>What if the customer will not sign?</h3><p>Do not start changed work on a verbal okay if your contract requires written approval — unsigned extras are the hardest money to collect. Price it, state the schedule effect, and get approval in writing first. This page is general information, not legal advice.</p>
+<h2>Related free tools</h2>
+<p><a href="material-markup-calculator.html">Material markup calculator</a> · <a href="job-profit-margin-calculator.html">Job profit margin calculator</a> · <a href="guides.html">All free guides</a> · <a href="./">All free calculators</a></p>
+</div></main>
+<footer><div class="wrap"><p>Tailgate Post Co. — practical templates and free tools for trades, hosts, landlords and makers. This page was prepared with AI assistance and reviewed for accuracy; it is general information, not legal or financial advice. Your contract controls change orders.</p></div></footer>
+<script>
+const $=id=>document.getElementById(id);
+const money=n=>'$'+n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
+function calc(){
+ const labor=Math.max(0,+$('hours').value||0)*Math.max(0,+$('rate').value||0);
+ const delay=Math.max(0,+$('days').value||0)*Math.max(0,+$('daycost').value||0);
+ const direct=labor+delay+Math.max(0,+$('materials').value||0)+Math.max(0,+$('equip').value||0);
+ const markup=Math.min(200,Math.max(0,+$('markup').value||0))/100;
+ const profit=direct*markup,price=direct+profit;
+ $('labor').textContent=money(labor);$('delay').textContent=money(delay);$('direct').textContent=money(direct);
+ $('profit').textContent=money(profit);$('price').textContent=money(price);
+ $('margin').textContent=price>0?(profit/price*100).toFixed(2)+'%':'—';
+}
+document.querySelectorAll('input').forEach(i=>i.addEventListener('input',calc));calc();
+</script>
+</body></html>
