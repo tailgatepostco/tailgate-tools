@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contractor Deposit &amp; Payment Schedule Calculator | Tailgate Post Co.</title>
+<meta name="description" content="Free deposit and payment schedule calculator for contractors: contract price, deposit, upfront materials, milestone payments, and final payment — with the cash gap you would finance. No signup, nothing stored.">
+<meta property="og:title" content="Deposit &amp; Payment Schedule Calculator for Contractors">
+<meta property="og:description" content="A 25% deposit on a $48,000 job is $12,000 — still $3,000 short of $15,000 in upfront materials. Split deposit, milestones, and final payment free.">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://tailgatepostco.github.io/tailgate-tools/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{--navy:#18202C;--orange:#D97720;--ink:#1c2430;--muted:#5a6572;--bg:#f7f5f1;--card:#fff;--line:#e3ded4}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
+header{background:var(--navy);color:#fff;padding:2.2rem 1.25rem}header .wrap,main .wrap{max-width:760px;margin:0 auto}
+header .brand{font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;color:#f0b27a;margin:0 0 .6rem}
+h1{font-size:2rem;line-height:1.2;margin:0 0 .8rem}header p{color:#cfd6df;margin:0}
+main{padding:2rem 1.25rem 3rem}h2{font-size:1.35rem;margin:2.2rem 0 .6rem;color:var(--navy)}h3{font-size:1.05rem;margin:1.4rem 0 .4rem}
+p,li{font-size:1.02rem}.muted{color:var(--muted)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1.1rem 1.25rem;margin:1rem 0}
+label{display:block;font-weight:600;margin:.9rem 0 .25rem}input{width:100%;padding:.65rem .75rem;border:1px solid var(--line);border-radius:8px;font-size:1rem}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.8rem;margin:1rem 0}
+.stat{background:#fbf7ef;border:1px solid var(--line);border-radius:10px;padding:.9rem}.stat b{display:block;font-size:1.45rem;color:var(--navy)}.stat span{font-size:.88rem;color:var(--muted)}
+table{width:100%;border-collapse:collapse;margin:1rem 0;background:var(--card)}th,td{border:1px solid var(--line);padding:.6rem .75rem;text-align:left;font-size:.98rem}th{background:var(--navy);color:#fff}
+a{color:#b35c12}.cta{display:inline-block;background:var(--orange);color:#fff;text-decoration:none;font-weight:600;padding:.75rem 1.2rem;border-radius:8px;margin:.4rem .5rem .4rem 0}
+.cta.secondary{background:var(--navy)}
+footer{border-top:1px solid var(--line);padding:1.5rem 1.25rem;color:var(--muted);font-size:.9rem}footer .wrap{max-width:760px;margin:0 auto}
+</style>
+<link rel="canonical" href="https://tailgatepostco.github.io/tailgate-tools/deposit-payment-schedule-calculator.html">
+<meta property="og:url" content="https://tailgatepostco.github.io/tailgate-tools/deposit-payment-schedule-calculator.html">
+<link rel="alternate" type="application/rss+xml" title="Tailgate Post Co. free tools" href="https://tailgatepostco.github.io/tailgate-tools/feed.xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much deposit should a contractor ask for?", "acceptedAnswer": {"@type": "Answer", "text": "There is no universal number, and some states and contract types cap deposits. A common planning test is whether the deposit covers what you must spend before the first progress payment. Example: on a $48,000 job, a 25% deposit is $12,000; if $15,000 of materials must be ordered first, you are financing a $3,000 gap yourself. Check your local rules and contract."}}, {"@type": "Question", "name": "How do you split progress payments?", "acceptedAnswer": {"@type": "Answer", "text": "Subtract the deposit and the final payment from the contract price, then divide the rest across milestones. Example: $48,000 minus a $12,000 deposit minus a $4,800 final payment leaves $31,200; across 3 milestones that is $10,400 each. Tie each milestone to observable completed work, not just dates."}}, {"@type": "Question", "name": "Should the final payment be large?", "acceptedAnswer": {"@type": "Answer", "text": "A final payment big enough to matter gives the customer leverage to get punch-list items finished, but too large a final means you finance the job. In the example the final is 10% ($4,800). What fits depends on job length, materials share, and your contract."}}, {"@type": "Question", "name": "What if deposit plus final exceeds the price?", "acceptedAnswer": {"@type": "Answer", "text": "The schedule is impossible: progress payments would be negative. Lower one of the percentages until deposit, progress payments, and final sum exactly to the contract price. This page is general information, not legal advice."}}]}</script>
+</head><body>
+<header><div class="wrap"><p class="brand">Tailgate Post Co. — Free Calculators</p>
+<h1>Deposit &amp; payment schedule calculator: stop financing the job</h1>
+<p>A deposit percentage picked by habit can still leave you fronting thousands for materials. This calculator splits a contract price into deposit, milestone progress payments, and a final payment — and shows the upfront cash gap the deposit does not cover.</p></div></header>
+<main><div class="wrap">
+<div class="card">
+<label for="price">Contract price ($)</label><input id="price" type="number" min="0" step="100" value="48000">
+<label for="dep">Deposit (% of price)</label><input id="dep" type="number" min="0" max="100" step="1" value="25">
+<label for="materials">Materials / special orders you must pay for before first progress payment ($)</label><input id="materials" type="number" min="0" step="100" value="15000">
+<label for="miles">Number of milestone progress payments</label><input id="miles" type="number" min="0" max="24" step="1" value="3">
+<label for="final">Final payment on completion (% of price)</label><input id="final" type="number" min="0" max="100" step="1" value="10">
+<div class="stats">
+<div class="stat"><b id="deposit">—</b><span>deposit due at signing</span></div>
+<div class="stat"><b id="gap">—</b><span>upfront materials gap you finance</span></div>
+<div class="stat"><b id="each">—</b><span>each milestone payment</span></div>
+<div class="stat"><b id="progtotal">—</b><span>progress payments total</span></div>
+<div class="stat"><b id="finalamt">—</b><span>final payment</span></div>
+<div class="stat"><b id="check">—</b><span>schedule total (must equal price)</span></div>
+</div>
+<p class="muted" id="warn">Arithmetic from your inputs, not legal advice. Deposit caps and payment rules vary by state and contract type — check yours before quoting a schedule.</p>
+</div>
+<h2>The worked example (the defaults above)</h2>
+<p>On a <strong>$48,000</strong> job, a 25% deposit is <strong>$12,000</strong>. If <strong>$15,000</strong> of materials must be ordered before the first progress payment, the deposit leaves a <strong>$3,000 gap</strong> you finance out of pocket — the percentage sounded fine and still fell short. A 10% final payment is $4,800, leaving $48,000 − $12,000 − $4,800 = <strong>$31,200</strong> of progress payments, or <strong>$10,400</strong> at each of 3 milestones. Deposit + progress + final reconciles to the full $48,000.</p>
+<h2>Deposit size vs. the same $15,000 upfront materials</h2>
+<table><tr><th>Deposit</th><th>Deposit amount</th><th>Gap vs. $15,000 materials</th></tr>
+<tr><td>10%</td><td>$4,800</td><td>$10,200 financed by you</td></tr>
+<tr><td>25%</td><td>$12,000</td><td>$3,000 financed by you</td></tr>
+<tr><td>33%</td><td>$15,840</td><td>$840 covered beyond materials</td></tr>
+<tr><td>50%</td><td>$24,000</td><td>$9,000 covered beyond materials</td></tr></table>
+<p class="muted">Bigger is not automatically allowed or wise: some jurisdictions cap residential deposits, and customers rightly balk at paying half before work starts. The point of the table is to see the gap before you sign, then solve it with schedule structure — a materials milestone, a shorter first milestone, or supplier terms — within your rules.</p>
+<h2>Rules for a schedule that protects both sides</h2>
+<ul>
+<li><strong>Tie milestones to observable work</strong> ("rough-in complete and inspected"), not calendar dates, so neither side argues about whether a payment is earned.</li>
+<li><strong>Front-load only what you actually front.</strong> Special-order materials justify an early milestone; padding the deposit beyond real upfront cost invites distrust and may break deposit caps.</li>
+<li><strong>Keep the final payment meaningful but financeable.</strong> It is the customer's punch-list leverage and your last collection risk at the same time.</li>
+<li><strong>Put change orders on the schedule.</strong> Approved extras from the <a href="change-order-calculator.html">change order calculator</a> should land in the next progress billing, not wait for the final.</li>
+<li><strong>Watch retainage separately.</strong> On commercial work, <a href="retainage-calculator.html">retainage</a> withholds part of each progress payment on top of this split.</li>
+</ul>
+<h2>Frequently asked questions</h2>
+<h3>How much deposit should a contractor ask for?</h3><p>There is no universal number, and some states and contract types cap deposits. A common planning test is whether the deposit covers what you must spend before the first progress payment. Example: on a $48,000 job, a 25% deposit is $12,000; if $15,000 of materials must be ordered first, you are financing a $3,000 gap yourself. Check your local rules and contract.</p><h3>How do you split progress payments?</h3><p>Subtract the deposit and the final payment from the contract price, then divide the rest across milestones. Example: $48,000 minus a $12,000 deposit minus a $4,800 final payment leaves $31,200; across 3 milestones that is $10,400 each. Tie each milestone to observable completed work, not just dates.</p><h3>Should the final payment be large?</h3><p>A final payment big enough to matter gives the customer leverage to get punch-list items finished, but too large a final means you finance the job. In the example the final is 10% ($4,800). What fits depends on job length, materials share, and your contract.</p><h3>What if deposit plus final exceeds the price?</h3><p>The schedule is impossible: progress payments would be negative. Lower one of the percentages until deposit, progress payments, and final sum exactly to the contract price. This page is general information, not legal advice.</p>
+<h2>Related free tools</h2>
+<p><a href="invoice-reminder-generator.html">Invoice reminder generator</a> · <a href="job-profit-margin-calculator.html">Job profit margin calculator</a> · <a href="guides.html">All free guides</a> · <a href="./">All free calculators</a></p>
+<p><a class="cta" href="https://tailgatepostco.gumroad.com/l/pzcvf">Free booked-call sample</a> <a class="cta secondary" href="https://tailgatepostco.gumroad.com/">Browse the Tailgate Post Co. store</a></p>
+</div></main>
+<footer><div class="wrap"><p>Tailgate Post Co. — practical templates and free tools for trades, hosts, landlords and makers. This page was prepared with AI assistance and reviewed for accuracy; it is general information, not legal or financial advice. Deposit and payment rules vary — check your contract and local rules.</p></div></footer>
+<script>
+const $=id=>document.getElementById(id);
+const money=n=>'$'+n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
+function calc(){
+ const price=Math.max(0,+$('price').value||0);
+ const depPct=Math.min(100,Math.max(0,+$('dep').value||0))/100;
+ const finPct=Math.min(100,Math.max(0,+$('final').value||0))/100;
+ const materials=Math.max(0,+$('materials').value||0);
+ const miles=Math.min(24,Math.max(0,Math.round(+$('miles').value||0)));
+ const deposit=price*depPct, finalamt=price*finPct;
+ const progtotal=price-deposit-finalamt;
+ const gap=Math.max(0,materials-deposit);
+ $('deposit').textContent=money(deposit);
+ $('gap').textContent=money(gap);
+ $('each').textContent=miles>0&&progtotal>=0?money(progtotal/miles):'—';
+ $('progtotal').textContent=money(progtotal);
+ $('finalamt').textContent=money(finalamt);
+ $('check').textContent=money(deposit+Math.max(0,progtotal)+finalamt);
+ $('warn').textContent=progtotal<0?'Deposit plus final exceeds the contract price — lower a percentage until progress payments are not negative. General information, not legal advice.':'Arithmetic from your inputs, not legal advice. Deposit caps and payment rules vary by state and contract type — check yours before quoting a schedule.';
+}
+document.querySelectorAll('input').forEach(i=>i.addEventListener('input',calc));calc();
+</script>
+</body></html>
