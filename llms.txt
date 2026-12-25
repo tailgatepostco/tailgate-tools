@@ -48,3 +48,4 @@
 - Material Markup Calculator: https://tailgatepostco.github.io/tailgate-tools/material-markup-calculator.html
 - Material Markup Guide: https://tailgatepostco.github.io/tailgate-tools/material-markup-guide.html
 - Retainage Calculator: https://tailgatepostco.github.io/tailgate-tools/retainage-calculator.html
+- Retainage Guide: https://tailgatepostco.github.io/tailgate-tools/retainage-guide.html
