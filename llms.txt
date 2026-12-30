@@ -60,3 +60,4 @@
 - Equipment Rent vs Buy Calculator: https://tailgatepostco.github.io/tailgate-tools/equipment-rent-vs-buy-calculator.html
 - Equipment Rent vs Buy Guide: https://tailgatepostco.github.io/tailgate-tools/equipment-rent-vs-buy-guide.html
 - Trip Charge & Drive Time Calculator: https://tailgatepostco.github.io/tailgate-tools/trip-charge-drive-time-calculator.html
+- Trip Charge Guide: https://tailgatepostco.github.io/tailgate-tools/trip-charge-guide.html
