@@ -61,3 +61,5 @@
 - Equipment Rent vs Buy Guide: https://tailgatepostco.github.io/tailgate-tools/equipment-rent-vs-buy-guide.html
 - Trip Charge & Drive Time Calculator: https://tailgatepostco.github.io/tailgate-tools/trip-charge-drive-time-calculator.html
 - Trip Charge Guide: https://tailgatepostco.github.io/tailgate-tools/trip-charge-guide.html
+- Customer Lifetime Value Calculator: https://tailgatepostco.github.io/tailgate-tools/customer-lifetime-value-calculator.html
+- Customer Lifetime Value Guide: https://tailgatepostco.github.io/tailgate-tools/customer-lifetime-value-guide.html

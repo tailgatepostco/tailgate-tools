@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Customer Lifetime Value Calculator for Home Services | Tailgate Post Co.</title>
+<meta name="description" content="Free customer lifetime value calculator: average ticket, jobs per year, years retained, gross margin, and acquisition cost in — lifetime revenue, gross profit, LTV:CAC, and payback out. No signup, nothing stored.">
+<meta property="og:title" content="Customer Lifetime Value Calculator for Home Services">
+<meta property="og:description" content="A $380 ticket at 1.8 jobs a year for 5 years is $3,420 revenue and $1,197 gross profit at 35% margin — 5.44x a $220 acquisition cost. Calculate yours free.">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://tailgatepostco.github.io/tailgate-tools/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{--navy:#18202C;--orange:#D97720;--ink:#1c2430;--muted:#5a6572;--bg:#f7f5f1;--card:#fff;--line:#e3ded4}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
+header{background:var(--navy);color:#fff;padding:2.2rem 1.25rem}header .wrap,main .wrap{max-width:760px;margin:0 auto}
+header .brand{font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;color:#f0b27a;margin:0 0 .6rem}
+h1{font-size:2rem;line-height:1.2;margin:0 0 .8rem}header p{color:#cfd6df;margin:0}
+main{padding:2rem 1.25rem 3rem}h2{font-size:1.35rem;margin:2.2rem 0 .6rem;color:var(--navy)}h3{font-size:1.05rem;margin:1.4rem 0 .4rem}
+p,li{font-size:1.02rem}.muted{color:var(--muted)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1.1rem 1.25rem;margin:1rem 0}
+label{display:block;font-weight:600;margin:.9rem 0 .25rem}input{width:100%;padding:.65rem .75rem;border:1px solid var(--line);border-radius:8px;font-size:1rem}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.8rem;margin:1rem 0}
+.stat{background:#fbf7ef;border:1px solid var(--line);border-radius:10px;padding:.9rem}.stat b{display:block;font-size:1.45rem;color:var(--navy)}.stat span{font-size:.88rem;color:var(--muted)}
+table{width:100%;border-collapse:collapse;margin:1rem 0;background:var(--card)}th,td{border:1px solid var(--line);padding:.6rem .75rem;text-align:left;font-size:.98rem}th{background:var(--navy);color:#fff}
+a{color:#b35c12}.cta{display:inline-block;background:var(--orange);color:#fff;text-decoration:none;font-weight:600;padding:.75rem 1.2rem;border-radius:8px;margin:.4rem .5rem .4rem 0}
+.cta.secondary{background:var(--navy)}
+footer{border-top:1px solid var(--line);padding:1.5rem 1.25rem;color:var(--muted);font-size:.9rem}footer .wrap{max-width:760px;margin:0 auto}
+</style>
+<link rel="canonical" href="https://tailgatepostco.github.io/tailgate-tools/customer-lifetime-value-calculator.html">
+<meta property="og:url" content="https://tailgatepostco.github.io/tailgate-tools/customer-lifetime-value-calculator.html">
+<link rel="alternate" type="application/rss+xml" title="Tailgate Post Co. free tools" href="https://tailgatepostco.github.io/tailgate-tools/feed.xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do you calculate customer lifetime value for a home service business?", "acceptedAnswer": {"@type": "Answer", "text": "Multiply average ticket by jobs per year by years retained for lifetime revenue, then apply gross margin for lifetime gross profit. Example: $380 x 1.8 jobs a year x 5 years = $3,420 revenue; at 35% gross margin that is $1,197 of gross profit per customer."}}, {"@type": "Question", "name": "What is a good LTV to CAC ratio?", "acceptedAnswer": {"@type": "Answer", "text": "A common planning benchmark is at least 3 to 1 lifetime gross profit to acquisition cost, but it is a rule of thumb, not a law. In the example, $1,197 / $220 = 5.44 to 1, and a 3 to 1 ceiling would allow up to $399 of acquisition cost per customer."}}, {"@type": "Question", "name": "Should lifetime value use revenue or profit?", "acceptedAnswer": {"@type": "Answer", "text": "Use gross profit for spending decisions. Revenue overstates what you can afford: the $3,420 lifetime revenue above leaves $1,197 after direct job costs at 35% margin, and acquisition, overhead, and callbacks still have to come out of that."}}, {"@type": "Question", "name": "How long does it take to earn back acquisition cost?", "acceptedAnswer": {"@type": "Answer", "text": "Divide acquisition cost by gross profit per job. At $380 and 35% margin each job leaves $133, so a $220 acquisition cost takes about 1.65 jobs \u2014 roughly 11 months at 1.8 jobs a year."}}]}</script>
+</head><body>
+<header><div class="wrap"><p class="brand">Tailgate Post Co. · Free Tools</p>
+<h1>Customer Lifetime Value Calculator</h1>
+<p>What one customer is actually worth over the whole relationship — and what you can afford to spend to get and keep them. Runs in your browser; nothing is stored or sent.</p></div></header>
+<main><div class="wrap">
+<div class="card">
+<label for="ticket">Average ticket ($)</label><input id="ticket" type="number" value="380" min="0" step="1">
+<label for="jobs">Jobs per customer per year</label><input id="jobs" type="number" value="1.8" min="0" step="0.1">
+<label for="years">Years a customer stays</label><input id="years" type="number" value="5" min="0" step="0.5">
+<label for="margin">Gross margin (%)</label><input id="margin" type="number" value="35" min="0" max="100" step="1">
+<label for="cac">Cost to acquire one customer ($, ads + lead fees + sales time)</label><input id="cac" type="number" value="220" min="0" step="1">
+<div class="stats">
+<div class="stat"><b id="lifeRev">$3,420.00</b><span>lifetime revenue</span></div>
+<div class="stat"><b id="lifeGross">$1,197.00</b><span>lifetime gross profit</span></div>
+<div class="stat"><b id="net">$977.00</b><span>gross profit after acquisition</span></div>
+<div class="stat"><b id="ratio">5.44 : 1</b><span>LTV gross profit : CAC</span></div>
+<div class="stat"><b id="maxCac">$399.00</b><span>max CAC at 3 : 1</span></div>
+<div class="stat"><b id="payback">11.0 mo</b><span>to earn back CAC</span></div>
+</div>
+<p class="muted" id="warn"></p>
+</div>
+<h2>The worked example</h2>
+<p>A customer who spends a $380 average ticket, books 1.8 jobs a year, and stays 5 years is worth $380 × 1.8 = <strong>$684 a year</strong>, or <strong>$3,420</strong> over the relationship. At a 35% gross margin, $1,197 of that is gross profit. Against a $220 acquisition cost, that leaves <strong>$977</strong> before overhead and callbacks, a 5.44 : 1 ratio. Each job leaves $133 of gross profit, so the acquisition cost is earned back in about 1.65 jobs — roughly 11 months.</p>
+<h2>Retention is the lever most owners underprice</h2>
+<table><tr><th>Years retained</th><th>Lifetime revenue</th><th>Gross profit at 35%</th></tr>
+<tr><td>2</td><td>$1,368.00</td><td>$478.80</td></tr>
+<tr><td>3</td><td>$2,052.00</td><td>$718.20</td></tr>
+<tr><td>5</td><td>$3,420.00</td><td>$1,197.00</td></tr>
+<tr><td>7</td><td>$4,788.00</td><td>$1,675.80</td></tr>
+<tr><td>10</td><td>$6,840.00</td><td>$2,394.00</td></tr></table>
+<p>One extra year from this customer is $684 of revenue and $239.40 of gross profit — more than the entire $220 it cost to acquire them. Across 100 customers kept one extra year, that is $23,940 of gross profit. Adding half a job a year instead (1.8 to 2.3) over 5 years adds $950 of revenue and $332.50 of gross profit per customer. That is why <a href="maintenance-plan-pricing-guide.html">maintenance plans</a> and <a href="win-back-guide.html">win-back messages</a> exist: they buy years and frequency, the two multipliers in this formula.</p>
+<h2>How to use the number</h2>
+<ul>
+<li><strong>Cap acquisition spending with margin, not revenue.</strong> At a 3 : 1 planning ratio this customer justifies up to $399 of acquisition cost — not the $1,140 a revenue-based 3 : 1 would suggest.</li>
+<li><strong>Check margin first.</strong> The same $3,420 lifetime revenue is $855 of gross profit at 25% margin and $1,539 at 45%. If you do not know yours, run the <a href="job-profit-margin-calculator.html">job profit margin calculator</a>.</li>
+<li><strong>Segment before you average.</strong> Maintenance members, one-off emergency callers, and commercial accounts have different tickets, frequency, and retention. One blended average can hide a segment that loses money.</li>
+<li><strong>Count referrals separately.</strong> This calculator does not model referral value, price increases, or discounting future years. Treat those as upside you verify, not value you assume.</li>
+</ul>
+<h2>Frequently asked questions</h2>
+<h3>How do you calculate customer lifetime value for a home service business?</h3><p>Multiply average ticket by jobs per year by years retained for lifetime revenue, then apply gross margin for lifetime gross profit. Example: $380 x 1.8 jobs a year x 5 years = $3,420 revenue; at 35% gross margin that is $1,197 of gross profit per customer.</p><h3>What is a good LTV to CAC ratio?</h3><p>A common planning benchmark is at least 3 to 1 lifetime gross profit to acquisition cost, but it is a rule of thumb, not a law. In the example, $1,197 / $220 = 5.44 to 1, and a 3 to 1 ceiling would allow up to $399 of acquisition cost per customer.</p><h3>Should lifetime value use revenue or profit?</h3><p>Use gross profit for spending decisions. Revenue overstates what you can afford: the $3,420 lifetime revenue above leaves $1,197 after direct job costs at 35% margin, and acquisition, overhead, and callbacks still have to come out of that.</p><h3>How long does it take to earn back acquisition cost?</h3><p>Divide acquisition cost by gross profit per job. At $380 and 35% margin each job leaves $133, so a $220 acquisition cost takes about 1.65 jobs — roughly 11 months at 1.8 jobs a year.</p>
+<h2>Related free tools</h2>
+<p><a href="customer-lifetime-value-calculator.html">Customer lifetime value calculator</a> · <a href="customer-lifetime-value-guide.html">Customer lifetime value guide</a> · <a href="maintenance-plan-pricing-guide.html">Maintenance plan pricing guide</a> · <a href="win-back-guide.html">Win-back guide</a> · <a href="job-profit-margin-calculator.html">Job profit margin calculator</a> · <a href="guides.html">All free guides</a> · <a href="./">All free calculators</a></p>
+<p><a class="cta" href="https://tailgatepostco.gumroad.com/l/aknhb">Retention Bundle — $69 (Maintenance-Plan + Win-Back)</a> <a class="cta secondary" href="https://tailgatepostco.gumroad.com/">Browse the store</a></p>
+</div></main>
+<footer><div class="wrap"><p>Tailgate Post Co. — practical templates and free tools for trades, hosts, landlords and makers. This page was prepared with AI assistance and reviewed for accuracy; it is general information, not financial or tax advice. Retention and margins vary — test your own numbers, and no outcome is promised.</p></div></footer>
+<script>
+const $=id=>document.getElementById(id);
+const money=n=>'$'+n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
+function calc(){
+ const ticket=Math.max(0,+$('ticket').value||0), jobs=Math.max(0,+$('jobs').value||0);
+ const years=Math.max(0,+$('years').value||0), margin=Math.min(100,Math.max(0,+$('margin').value||0))/100;
+ const cac=Math.max(0,+$('cac').value||0);
+ const lifeRev=ticket*jobs*years, lifeGross=lifeRev*margin, perJob=ticket*margin;
+ $('lifeRev').textContent=money(lifeRev); $('lifeGross').textContent=money(lifeGross);
+ $('net').textContent=money(lifeGross-cac);
+ $('ratio').textContent=cac>0?(lifeGross/cac).toFixed(2)+' : 1':'—';
+ $('maxCac').textContent=money(lifeGross/3);
+ $('payback').textContent=(perJob>0&&jobs>0)?(cac/perJob/jobs*12).toFixed(1)+' mo':'—';
+ $('warn').textContent=lifeRev===0?'Enter a ticket, jobs per year, and years retained to see lifetime value. Estimate only.':'Estimate only: referrals, price increases, callbacks, overhead, and discounting are not modeled. Use your own ticket, frequency, retention, and margin.';
+}
+document.querySelectorAll('input').forEach(i=>i.addEventListener('input',calc));calc();
+</script>
+</body></html>
